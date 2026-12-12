@@ -86,36 +86,38 @@ Häuserverzeichnis; `python -m unittest discover -s tests`.
 
 ## Rues et maisons (1907)
 
-`python scripts/05_rues.py` → `data/csv/05_rues_1907.csv`, aus der vorhandenen Lesung (`data/qwen/1907/entries.csv`,
-S. 429–562), ohne neuen Modelllauf. Vorbild: `04_entries.csv` und `scripts/05_haeuser.py` in adressbuecher-bern.
+`python scripts/05_rues.py` → `data/csv/05_rues_1907.csv`, aus einer eigenen Gemini-Lesung der S. 429–562
+(`scripts/02g_gemini_rues.py` → `data/gemini/rues_1907/<Bild>.json`, gemini-3.5-flash, 2,04 $ am 12.12.2026). Die
+qwen-Lesung des Bandes kennt keinen Fettdruck und liess auf manchen Seiten die fetten Eigentümerzeilen ganz aus
+(S. 459: 22 Zeilen, S. 443 und 497 fast die ganze Seite). Vorbild: `scripts/05_haeuser.py` in adressbuecher-bern.
 
 - **Aufbau im Buch:** «Classement par rues», die Strassen alphabetisch («ACADÉMIE (rue de l')»), darunter die Häuser
   mit Nummer oder Hausname (kursiv), dahinter der Eigentümer (fett), eingerückt die Bewohner. Legende auf S. 429:
   Ap. Appartement, At. Atelier, B. Bureau, M. Magasin, G. Gérant, O. Occupant la maison entière.
-- **Eine Zeile je Person:** `role` = `proprietaire` für die Hauszeile (Nummer oder Hausname vorne), sonst `habitant`.
-  Bewohner erben Strasse, Nummer, Hausname, Eigentümer (`owner_text`) und Gérant. Steht in einer Häusergruppe
-  («5-6-7») eine Unternummer vor einem Bewohner, gilt sie für ihn und die folgenden (`nummer_in_gruppe`).
-  Ein Bindestrich zählt Nummern auf («15-16» = 15 und 16), nur «7 à 12» ist eine Spanne (`nos`).
+- **Eigentümer:** Gemini markiert Fettdruck, Kursiv (Hausnamen) und Einrückung. `role` = `proprietaire`, wenn der
+  Name fett ist, sonst `habitant`; so zählt auch ein Eigentümer ohne Nummer und Hausname («**Eugster** Jacob»,
+  S. 459) als eigenes Haus. Auf 7 Seiten (431, 440, 444, 445, 452, 460, 510) hat Gemini fast jeden Namen fett
+  gesetzt; dort entscheidet die Einrückung (bündig = Eigentümer, `rolle_aus_einrueckung`, 816 Zeilen; S. 510 am
+  Bild geprüft, 30 von 30 richtig). Ein Haus mit Nummer oder Hausname ohne fetten Namen: `haus_ohne_eigentuemer`.
+- **Eine Zeile je Person:** Bewohner erben Strasse, Nummer, Hausname, Eigentümer (`owner_text`) und Gérant. Steht in
+  einer Häusergruppe («5-6-7») eine Unternummer vor einem Bewohner, gilt sie für ihn und die folgenden
+  (`nummer_in_gruppe`). Ein Bindestrich zählt Nummern auf («15-16» = 15 und 16), nur «7 à 12» ist eine Spanne (`nos`).
 - **Strasse:** `street_raw` ist der gedruckte Kopf, `street_label` ausgeschrieben («avenue de Chailly»); Köpfe ohne
-  Klammer bekommen den Typ aus dem Strassenregister (S. 423–427). Unterorte bleiben getrennt («Ouchy, Place du Port»,
-  «Chailly, Chemin des Mayoresses»).
-- **Köpfe von Hand:** Das Modell hat Köpfe vor «TRAMWAY.» oft weggelassen. 52 fehlende Köpfe sind am Seitenbild
-  nachgetragen (`data/ref/rues_1907_koepfe.csv`, Seite, Zeile, Kopf, erste Zeile). Alle 229 Köpfe der 134 Seiten
-  wurden am Bild gelesen und mit der Ausgabe verglichen; offen bleiben der Chemin des Délices (S. 459, fehlt in der
-  Lesung ganz) und der Zwischenkopf Vuillettaz (S. 447, unter «Chalet à Gobet et Vuillettaz»).
-- **Zahlen:** 15 521 Zeilen (2 846 Eigentümer, 12 675 Bewohner) in 212 Strassen; 2 062 mit Lokal (M., Ap. …),
-  3 737 mit Gérant. Auf der Seite haben 81 % eine Strasse mit Punkt, die übrigen liegen in Strassen ohne Punkt in
-  `web/geo/` (Martheray, Halle, Pré, Bugnion, rue d'Échallens …).
-- **Geprüft am Seitenbild:** S. 430 Zeile für Zeile (danach ergänzt: Kopf Chemin des Alpes; Unternummern 5/6/7) und
-  eine Stichprobe von 20 Zeilen (Zufall, Seed 2026): Strasse, Nummer, Haus und Rolle stimmten bei 17. Behoben: die
-  Strasse auf S. 508 (Kopf «MORGES (route de)» fehlte, nachgetragen) und «Hangar.» als Person (S. 550, jetzt an
-  die vorige Zeile gehängt). Offen: S. 447 «Cherbuin Jeanne» steht unter dem Eigentümer «Gindroz Isaac» (fett,
-  ohne Haus), nicht unter «La Tabenière» (siehe Grenzen). Lesefehler des Modells (Pilato statt Pilate, Bébout statt Béboux) bleiben.
-- **Grenzen:** Der Fettdruck ist nicht gelesen. Ein Eigentümer ohne Nummer und Hausname (fett, ausgerückt, z. B.
-  «Gindroz Isaac» S. 447) zählt als Bewohner des vorigen Hauses. Das Modell hat manchmal mehrere Zeilen in eine
-  gefasst (S. 443 «1-2 Pache Ch., veuve … Rod-Duclox Louis. Guex-Feyler …»); die Zeile bleibt dann eine.
-  Hinweise in `qa_flags`: `name_selbst` (Name vom Skript getrennt), `heading_zeile` (Hauszeile stand im Kopf),
-  `ohne_haus`, `nummer_im_hausnamen`, `zeile_geteilt`.
+  Klammer bekommen den Typ aus dem Strassenregister (S. 423–427). Köpfe in gemischter Schreibung sind Unterorte der
+  laufenden Strasse («Ouchy, Place du Port», «Vernand, Taulard»). Lesefehler von Gemini in Köpfen («GRANCI»,
+  «CHAUGRAU» …) korrigiert `HEAD_FIX`; ein Kopf, der nur den folgenden fetten Namen wiederholt («## GRENIER» vor
+  «38 **Grenier** Louis», S. 449), fällt weg.
+- **Zahlen:** 15 896 Zeilen (3 137 Eigentümer, 12 759 Bewohner) in 215 Strassen; 2 130 mit Lokal (M., Ap. …),
+  3 426 mit Gérant. 81 % liegen in einer Strasse mit Punkt in `web/geo/`; die übrigen in Strassen ohne Punkt
+  (Martheray, Halle, Pré, Bugnion, rue d'Échallens …). Gegenüber der qwen-Fassung: +375 Zeilen, +291 Eigentümer,
+  dazu der Chemin des Délices und der Unterkopf Vuillettaz.
+- **Geprüft am Seitenbild:** S. 459 (alle 22 fehlenden Eigentümer mit Hausnamen da, «1 Gavillet» unter «Grand
+  Souvenir 1, 2, 3 et 4»), S. 447 (Gindroz Isaac jetzt eigenes Haus, Cherbuin Jeanne darunter), S. 449, S. 510.
+  Abgleich mit der qwen-Lesung: von 14 982 qwen-Zeilen fehlen in der Gemini-Lesung höchstens 118 (0,8 %, darin
+  auch Inserattext und Schreibvarianten; S. 457 mit 6 am meisten).
+- **Grenzen:** Gemini lässt vereinzelt Zeilen aus (siehe oben) und liest Namen falsch wie jedes Modell. Wo der
+  Fettdruck auf einer Seite nicht unterschieden ist, kann ein bündig gesetzter Bewohner am Spaltenanfang als
+  Eigentümer zählen.
 
 ## Nicht übernommen
 

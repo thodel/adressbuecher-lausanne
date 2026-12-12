@@ -1,0 +1,18 @@
+{
+ "model": "gemini-3.5-flash",
+ "model_version": "gemini-3.6-flash",
+ "image": "1907_0429.jpg",
+ "text": "CLASSEMENT PAR RUES\n7\n\nINDICATION, PAR RUES,\nDES\nIMMEUBLES DE LA VILLE DE LAUSANNE\nET DES ENVIRONS\navec les noms des propriétaires ou gérants\nET DES HABITANTS\n\nLes rues, ruelles, places, etc., sont rangées par ordre alphabétique.\n\nVoici les abréviations employées\nAp. = Appartement.\nAt. = Atelier.\nB. = Bureau.\nM. = Magasin.\nG. = Gérant.\nO. = Occupant la maison entière.\n\n## ACACIAS (avenue des).\n(Voir Avenue d'Ouchy. Nos impairs 53 à 63)\n\n## ACADÉMIE (rue de l').\n**1 Michoud hoirie.**\n> Doy Marie, veuve.\n> Desponds Emilie, journalière.\n> Aguet François, manœuvre.\n> Liniger Pierre, ouvrier.\n> Folmer Samuel, bûcheron.\n**2 Hurni Hoirie (Krayenbuhl, not., G.).**\n> Hurni Alfred.\n> Michoud Louis, coiffeur. M.\n> Zimmermann Jean, menuisier.\n> Boulenaz Louis, comptable.\n> Köhler Jean, cordonnier. At. et M.\n> Ducret Louis, employé.\n> Mourlevat-Buffe, veuve.\n> Geymet Umberto, tailleur.\n> Blanc Marius, mécanicien-dentiste.\n> Tanniger Frantz, employé.\n> Grobéty Marie, épicerie. M.\n> Gallaz Robert, dessinateur.\n> Nicolas, veuve.\n> Girard François, menuisier.\n> Regamey Louis, baigneur.\n**3 Duboux hoirie (Duboux Th. G.).**\n> Clerget Constant, menuisier.\n> Duboux - Rithner Théodore, serrurier. Ap. et At.\n> Desoches Jean, tanneur.\n**4 Girardet Henri, Prilly.**\n> Maire Louis relieur.\n> Masson Eugène.\n\n> Lafond Marie, mercerie. M.\n> Roth, veuve d'Ulrich.\n> Valla Daniel, musicien.\n**5 Du Plessis Théophile, rentier, Cité Derrière 2.**\n> Pilet Eugène, cordonnier.\n**6 Tesse veuve, menuisier. At. et Ap.**\n> Wintsch, veuve, ménagère.\n\n## AGASSIZ (avenue).\n**1 Verrey Henri, architecte.**\n> Verrey & Heydel, architectes. B.\n> Verrey Louis, docteur.\n> Rouge Fernand, journalier.\n> Dupraz, Correvon & Pellis, avocats. B.\n> Bory-Hollard, veuve, rentière.\n> Pellis Georges, avocat.\n> Trenca Anna-Louise, veuve, rentière.\n**2 Secretan, veuve, Longeraie.**\n> Demiéville Paul, médecin.\n> Soutter-Guisan, dame, rentière.\n> Secretan Eugène, représentant.\n**3 Carey Aimée.**\n> Carey Arthur.\n> Duvoisin H.-L., électricien.\n**4-5 Bellenot Alice, pension.**\n> Siegrist Elise.\n\n## ALPES (avenue des).\n(Voir aussi av. de Florimont).\n_Villa Decker._ **Guex François, directeur.**\n> Bonnard Edmond, pasteur.\n> Secretan-Sträuli, veuve.\n> Mercanton, juge cantonal.",
+ "truncated": false,
+ "finish": "FinishReason.STOP",
+ "timing_ms": 4272,
+ "usage": {
+  "input": 1494,
+  "output": 808,
+  "thoughts": 0
+ },
+ "cost_usd": 0.00951,
+ "settings": "prompt-02g-rues-v2+think-low|max24000",
+ "recognised_at": "2026-12-12T13:53:56+0100",
+ "page": 429
+}

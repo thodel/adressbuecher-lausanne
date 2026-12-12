@@ -3,10 +3,11 @@ propriétaires ou gérants et des habitants», Bild 429–562) → data/csv/05_r
 
     python scripts/05_rues.py
 
-Liest die Lesung von qwen3.8 (data/qwen/1907/entries.csv, ganzer Band gelesen) und schreibt je Bewohner und je
-Eigentümer eine Zeile: Strasse (Kopf), Nummer wie gedruckt und aufgelöst, Hausname, Eigentümer (mit Gérant),
-Rolle, Namensfelder, Zusätze. Die Lesung bleibt unverändert; Vorbild ist scripts/05_haeuser.py in
-adressbuecher-bern.
+Liest die Gemini-Lesung (data/gemini/rues_1907/<Bild>.json, scripts/02g_gemini_rues.py) mit Fettdruck **…**,
+Kursiv _…_ (Hausnamen), Einrückung «> » (Bewohner) und Köpfen «## …», und schreibt je Bewohner und je Eigentümer
+eine Zeile: Strasse (Kopf), Nummer wie gedruckt und aufgelöst, Hausname, Eigentümer (mit Gérant), Rolle,
+Namensfelder, Zusätze. Vorbild ist scripts/05_haeuser.py in adressbuecher-bern. Die frühere qwen-Lesung liess die
+fetten Eigentümerzeilen auf manchen Seiten ganz aus (Bild 459: 22 Zeilen; Bild 443 und 497: fast die ganze Seite).
 
 Aufbau im Buch (Bild 429, am Bild geprüft):
 
@@ -22,15 +23,12 @@ Aufbau im Buch (Bild 429, am Bild geprüft):
 Legende (Bild 429): Ap. = Appartement, At. = Atelier, B. = Bureau, M. = Magasin, G. = Gérant,
 O. = Occupant la maison entière. Die Zusätze am Zeilenende stehen in `marks` («Ap;M»).
 
-Die Lesung ist von Seite zu Seite anders gegliedert: Strassenköpfe, Hauszeilen und Hausnamen stehen mal in
-`heading`, mal im `text`, mal (Strassenkopf) nur im Feld `street`. Darum zählt ein `heading` nur dort, wo es sich
-ändert (eine neue gedruckte Zeile); steht im Kopf eine Hauszeile mit Eigentümer, wird sie als eigene Zeile
-ausgegeben (entry_id mit «h»), denn der `text` der ersten Zeile darunter ist dann schon ein Bewohner.
-
-Wer Eigentümer ist, sagt im Buch der Fettdruck, den die Lesung nicht hat. Die Regel hier: die erste Person einer
-Hauszeile (Nummer vorn oder Hausname vorn) ist Eigentümer oder Gérant (`role` = proprietaire), alle folgenden
-sind Bewohner (habitant). Ausnahme: eine einzelne Nummer innerhalb der Nummern der vorigen Hauszeile («5» unter
-«5-6-7») beginnt keine neue Hauszeile; die Person dort ist Bewohnerin des Hauses 5.
+Wer Eigentümer ist, sagt im Buch der Fettdruck (Legende: «noms des propriétaires ou gérants» fett). Hat Gemini auf
+einer Seite fast jeden Namen fett gesetzt (mehr als 70 % der Zeilen), entscheidet dort die Einrückung: bündig =
+Eigentümer (Hinweis `rolle_aus_einrueckung`). Eine einzelne Nummer innerhalb der Nummern der vorigen Hauszeile
+(«5» unter «5-6-7») beginnt kein neues Haus; die Person dort wohnt im Haus 5 (`nummer_in_gruppe`). Ein Haus mit
+Nummer oder Hausname, aber ohne fetten Eigentümer, hat `haus_ohne_eigentuemer`. Köpfe in gemischter Schreibung
+(«Chemin des Plaines.» unter COUR) sind Unterköpfe der laufenden Strasse.
 
 Bild 423–428 sind das Strassenregister mit Planquadraten, «Partant de / Aboutissant à», Tramway und die
 «Localités rurales»; aus dem Register kommt hier nur die Strassenart für Köpfe ohne Klammer («BARRE» →
@@ -40,6 +38,7 @@ Bild 589 folgen die Behörden; beides gehört nicht zum Häuserverzeichnis.
 from __future__ import annotations
 
 import csv
+import json
 import re
 import sys
 import unicodedata
@@ -55,18 +54,7 @@ CSV_DIR = ROOT / "data" / "csv"
 VOLUME = "1907"
 PAGES = (429, 562)  # am Bild geprüft: 429 Titel und Legende, 562 letzte Seite (danach Liste der Landhäuser)
 INDEX_PAGES = (423, 427)  # Strassenregister mit Planquadraten
-HEADS_CSV = ROOT / "data" / "ref" / "rues_1907_koepfe.csv"  # von der Lesung ausgelassene Köpfe, am Bild nachgetragen
 
-
-def load_missing_heads() -> dict[tuple[int, int], str]:
-    """(Bild, seq der ersten Zeile unter dem Kopf) → Kopf wie gedruckt."""
-    if not HEADS_CSV.exists():
-        return {}
-    with HEADS_CSV.open(encoding="utf-8") as fh:
-        return {(int(r["page"]), int(r["seq"])): r["head"] for r in csv.DictReader(fh)}
-
-
-MISSING_HEADS = load_missing_heads()
 
 FIELDS = ["entry_id", "volume", "page", "section", "line_from", "line_to", "street_raw", "street_name", "street_type",
           "street_label", "building_no", "nos", "house_name", "owner_text", "gerant", "role", "entry_type", "surname",
@@ -233,37 +221,6 @@ def split_nos(text: str) -> tuple[str, str]:
 
 # ----------------------------------------------------------------------------------------------- Zeilen
 
-def house_prefix(rest: str, model_street: str = "", model_surname: str = "") -> tuple[str, str]:
-    """«Villa Cyrano. Ferraris & Brunschwig.» → («Villa Cyrano», «Ferraris & Brunschwig.»); sonst («», rest).
-    «Les Bégonias 1 et 2. Favre-Bovard» → Hausname mit Nummern."""
-    m = re.match(r"^(?P<h>[^.,;()&]{2,48}?)(?:,\s*(?P<n>[\d, eta-dbis]+))?\.\s+(?P<r>\S.*)$", rest)
-    if not m:
-        return "", rest
-    h, r = m.group("h").strip(), m.group("r").strip()
-    if m.group("n"):
-        h = f"{h} {m.group('n').strip()}"
-    if re.fullmatch(r"(?:(?:Ap|At|M|B|O|A|G)\.?\s*(?:et|,)?\s*)+|Café.*|Epicerie.*|Fab\..*|&.*", r):
-        return "", rest  # «Pittet Lucien et Henri. M. et Ap.»: Zusätze, kein Haus
-    words = h.split()
-    last = re.sub(r"[^\wÀ-ÿ]", "", words[-1])
-    ms = clean(model_street).rstrip(".")
-    if ms and fold(ms) == fold(h):
-        return h, r
-    if ". " in model_surname and fold(model_surname.split(". ")[0]) == fold(h):  # «Villamont. de Puckler»
-        return h, r
-    if HOUSE_WORD.match(h) and not (len(words) == 2 and len(last) <= 2):
-        return h, r
-    if len(words) == 1 and len(last) >= 4 and r[:1].isupper() and fold(model_surname) != fold(h) \
-            and not re.match(r"^(?:Confiserie|Café|Epicerie|Boulangerie|Pension|Hôtel|Salle|Remise|Hangar)\b", r):
-        return h, r  # «Verdonnet. Paschoud & Dessemontet»
-    if re.search(r"\d", h) and HOUSE_WORD.match(h):
-        return h, r
-    if len(words) >= 2 and re.search(r"\s(?:d['’]|de |du |des |la |le |aux? )", h) and not SURNAME_PARTICLE.match(h) \
-            and r[:1].isupper():
-        return h, r  # «Bouton d'Or. Hahnemann», «Clos de Bulle»
-    return "", rest
-
-
 def take_marks(s: str) -> tuple[str, list[str]]:
     """Zusätze am Ende («… épicier. Ap. et M.») → (Text ohne Zusätze, [Ap, M])."""
     s = clean(s)
@@ -354,184 +311,231 @@ def load_rows() -> list[dict]:
     return rows
 
 
-def convert_rues(rows: list[dict] | None = None) -> tuple[list[dict], Counter]:
-    rows = load_rows() if rows is None else rows
-    index = street_index([r for r in rows if INDEX_PAGES[0] <= int(r["page"]) <= INDEX_PAGES[1]])
-    rows = [r for r in rows if PAGES[0] <= int(r["page"]) <= PAGES[1]]
+# ----------------------------------------------------------------------------------------------- Gemini-Lesung
+
+GEMINI = ROOT / "data" / "gemini" / "rues_1907"  # scripts/02g_gemini_rues.py: fett **…**, kursiv _…_, eingerückt «> »
+BOLD_SHARE_MAX = 0.7  # mehr fette Zeilen auf einer Seite: Gemini hat jeden Namen fett gesetzt, Einrückung entscheidet
+FLUSH_SHARE_MAX = 0.85  # mehr bündige Zeilen: Gemini hat die Einrückung nicht gesehen
+
+
+def load_gemini() -> list[tuple[int, str, str]]:
+    """[(Bild, Text, Modell)] für Bild 429–562; leer, wenn eine Seite fehlt."""
+    out = []
+    for p in range(PAGES[0], PAGES[1] + 1):
+        f = GEMINI / f"{p:04d}.json"
+        if not f.exists():
+            return []
+        d = json.loads(f.read_text(encoding="utf-8"))
+        out.append((p, d["text"], d["model"]))
+    return out
+
+
+def plain(s: str) -> str:
+    return clean(s.replace("**", "").replace("_", ""))
+
+
+def gemini_line(line: str) -> dict:
+    """«2-3 _Villa X._ **Dupont** Jean» → {indent, no, house, rest (mit Markierungen), bold}."""
+    s = line.strip()
+    indent = False
+    if s.startswith(">"):
+        indent, s = True, s[1:].strip()
+    if m := re.match(r"^(\S{1,12})\s+>\s+(.*)$", s):  # «1 > Decrè Jules»
+        indent, s = True, f"{m.group(1)} {m.group(2)}"
+    s = re.sub(rf"^\*\*({NUM}(?:\s*(?:-|à|,|et)\s*{NUM})*)\*\*\s*", r"\1 ", s)  # fette Nummer
+    no, rest = split_nos(s)
+    house = ""
+    if m := re.match(r"^_([^_]+)_\s*(.*)$", rest):
+        house, rest = m.group(1).strip(" ."), m.group(2)
+    return {"indent": indent, "no": no, "house": house, "rest": rest.strip(), "bold": rest.lstrip().startswith("**")}
+
+
+# Lesefehler von Gemini in Köpfen, am Bild geprüft (12.12.2026)
+HEAD_FIX = {"BEALIEU": "BEAULIEU", "GRANCI": "GRANCY", "CHAUGRAU": "CHAUCRAU", "THÉATRE": "THÉÂTRE",
+            "SAINT-PÂUL": "SAINT-PAUL"}
+RUNNING_TITLE = re.compile(r"^(?:annuaire lausannois|classement par rues|indication par rues|des|immeubles de la ville)",
+                           re.I)
+
+
+def head_kind(h: str) -> str:
+    """Was Gemini als «## …» markiert: kopf, unterkopf (gemischte Schreibung: «Chemin des Plaines.» unter COUR),
+    zusatz («(Avenue de).»), titel (Kolumnentitel), verweis oder eintrag (eine Zeile, die nur fett und zentriert aussah)."""
+    if RUNNING_TITLE.match(h) or not re.search(r"[A-Za-zÀ-ÿ]", h):
+        return "titel"
+    if h.startswith("("):
+        return "zusatz"
+    if re.search(r"\bvoir\b", h, re.I):
+        return "verweis"
+    caps = re.match(r"^(?:St-|Ste-|W\. )?[A-ZÀ-Ý'’-]{3,}\b", h) is not None
+    if GERANT.search(h):
+        return "eintrag"  # «SOCIÉTÉ DE L'HÔTEL GIBBON (Bergier, notaire. G.)»
+    if not caps and (re.search(r"\.\s+\S", h.rstrip(".")) or PUBLIC.match(h) or re.match(r"^Chemins? de fer", h)):
+        return "eintrag"
+    name = re.split(r"\s*\(", h)[0]
+    if re.search(r"[a-zà-ÿ]{2}", re.sub(r"\b(?:et|à|de|du|des|la|le|les|environs|sous|sur)\b", "", name)):
+        return "unterkopf"
+    return "kopf"
+
+
+def convert_gemini(pages: list[tuple[int, str, str]]) -> tuple[list[dict], Counter]:
+    rows = load_rows()
+    reg = [r for r in rows if INDEX_PAGES[0] <= int(r["page"]) <= INDEX_PAGES[1]]
+    index = street_index(reg)
+    parent: dict | None = None  # letzter Kopf in Grossbuchstaben; Unterköpfe hängen an ihm
     out: list[dict] = []
     stats: Counter = Counter()
     street: dict | None = None
     house = {"no": "", "nos": [], "name": "", "owner": "", "gerant": "", "sub": ""}
-    pending: dict | None = None  # Hausname oder Nummer aus dem Kopf; die nächste Textzeile ist der Eigentümer
-    prev_head, page_seen = None, None
     last_owner: dict | None = None
 
-    def emit(r: dict | None, page: int, seq: str, text: str, rest: str, role: str, flags: list[str], heading: str,
-             sub_no: str = "") -> dict:
+    def new_house(no: str, name: str) -> None:
+        nos = expand_nos(no) if re.search(r"\d", no) else ([no] if no else [])
+        if not no and (m := re.search(r"(?:,?\s+(?:N[o°]s?\s+)?)(\d[\d, et]*|[A-E](?:,\s*[A-E])*(?:,?\s*et\s+[A-E])?)$", name)):
+            nos = expand_nos(m.group(1)) if re.search(r"\d", m.group(1)) else re.findall(r"[A-E]", m.group(1))
+        house.update({"no": no, "nos": nos, "name": name, "owner": "", "gerant": "", "sub": ""})
+
+    def emit(page: int, seq: str, line: str, rest: str, role: str, flags: list[str], method: str,
+             sub_no: str = "") -> None:
         nonlocal last_owner
         rest_ng, ger = take_gerant(rest)
         _, marks = take_marks(rest_ng)
-        fields, f2 = person_fields(r, rest)
-        flags = flags + f2
-        if r is not None:
-            flags += [f for f in r["qa_flags"].replace(";", " ").split()
-                      if f in ("hyphen", "dehyphen", "surname_split", "triple", "unreadable")]
+        fields = split_name(rest)
         if not street:
-            flags.append("ohne_strasse")
+            flags = flags + ["ohne_strasse"]
         if role == "proprietaire":
             house["owner"], house["gerant"] = clean(rest_ng).rstrip("."), ger
         if sub_no:
-            house["sub"] = sub_no  # die Bewohner darunter gehören zu dieser Nummer, bis die nächste kommt
+            house["sub"] = sub_no
         sub_no = sub_no or house["sub"]
-        no = sub_no or house["no"]
         row = {
             "entry_id": f"{VOLUME}-rues-{page:03d}-{seq}", "volume": VOLUME, "page": page, "section": "rues",
-            "line_from": seq.rstrip("h"), "line_to": seq.rstrip("h"),
+            "line_from": seq, "line_to": seq,
             "street_raw": street["raw"] if street else "", "street_name": street["name"] if street else "",
             "street_type": street["type"] if street else "", "street_label": street["label"] if street else "",
-            "building_no": no, "nos": ";".join(expand_nos(sub_no) if sub_no else house["nos"]),
+            "building_no": sub_no or house["no"], "nos": ";".join(expand_nos(sub_no) if sub_no else house["nos"]),
             "house_name": house["name"], "owner_text": house["owner"], "gerant": house["gerant"], "role": role,
             "entry_type": entry_type(fields["surname"], rest), **fields, "marks": ";".join(marks),
-            "heading": heading, "parse_method": convert.METHOD,
-            "parse_confidence": "medium" if set(flags) - {"heading_zeile"} else "high",
-            "text": text, "municipality": "Lausanne", "qa_flags": ";".join(dict.fromkeys(flags)),
+            "heading": street["raw"] if street else "", "parse_method": method,
+            "parse_confidence": "medium" if flags else "high",
+            "text": line, "municipality": "Lausanne", "qa_flags": ";".join(dict.fromkeys(flags)),
         }
         out.append(row)
         if role == "proprietaire":
             last_owner = row
-        return row
 
-    def new_house(no: str, name: str) -> None:
-        nos = expand_nos(no) if no else []
-        if not no and (m := re.search(r"(?:,?\s+(?:N[o°]s?\s+)?)(\d[\d, et]*|[A-E](?:,\s*[A-E])*(?:,?\s*et\s+[A-E])?)$", name)):
-            # «Béthesda 1 et 2», «Coquelicots A, B, C»: die Teile des Hauses; «2. Wicky Paul» darunter wohnt im Teil 2
-            nos = expand_nos(m.group(1)) if re.search(r"\d", m.group(1)) else re.findall(r"[A-E]", m.group(1))
-        house.update({"no": no, "nos": nos, "name": name, "owner": "", "gerant": "", "sub": ""})
-
-    def house_line(r: dict | None, page: int, seq: str, line: str, heading: str, flags: list[str]) -> bool:
-        """Hauszeile (Nummer oder Hausname vorn). False, wenn line keine ist."""
-        no, rest = split_nos(line)
-        if not no and (lm := LETTER.match(line)) and re.search(r"\b[A-E]\b(?:,| et)", house["name"]):
-            no, rest = lm.group("n"), line[lm.end():]  # «Coquelicots A, B, C.» → «A Zumbrunnen frères»
-        name, rest2 = house_prefix(rest, r["street"] if r else "", r["surname"] if r else "")
-        if not no and not name:
-            return False
-        nos = expand_nos(no) if re.search(r"\d", no) else ([no] if no else [])
-        if no and not name and house["nos"] and len(house["nos"]) > 1 and set(nos) <= set(house["nos"]) \
-                and len(nos) < len(house["nos"]):
-            emit(r, page, seq, line, rest, "habitant",
-                 flags + ["nummer_in_gruppe" if house["no"] else "nummer_im_hausnamen"], heading, sub_no=no)
-            return True
-        new_house(no, name)
-        if not rest2.strip(" ."):
-            nonlocal pending
-            pending = {"page": page}
-            stats["Hauszeile ohne Eigentümer"] += 1
-            return True
-        emit(r, page, seq, line, rest2, "proprietaire", flags, heading)
-        stats["Häuser"] += 1
-        return True
-
-    def set_street(st: dict, how: str) -> None:
-        """Neuer Kopf; dieselbe Strasse in anderer Schreibung («BETHUSY (avenue de)» / «BÉTHUSY») führt sie fort."""
-        nonlocal street, pending
-        if street and (fold(st["label"]) == fold(street["label"])
+    def set_street(st: dict) -> None:
+        nonlocal street
+        if street and st is not street and (fold(st["label"]) == fold(street["label"])
                        or not st["typed"] and fold(st["name"]) == fold(street["name"])):
             return
         street = st
         new_house("", "")
-        pending = None
-        stats[how] += 1
+        stats["Strassenköpfe"] += 1
 
-    for i, r in enumerate(rows):
-        page, seq = int(r["page"]), f"{int(float(r['seq'])):03d}"
-        text, heading = clean(r["text"]), clean(r["heading"])
-        if page != page_seen:
-            prev_head, page_seen = None, page
-        flags: list[str] = []
-
-        # 0) Köpfe, die die Lesung ausgelassen hat (am Bild nachgetragen, data/ref/rues_1907_koepfe.csv)
-        if (page, int(seq)) in MISSING_HEADS:
-            head = MISSING_HEADS[(page, int(seq))]
-            set_street(parse_head(head, index), "Strassenköpfe (von Hand)")
-            if heading and fold(heading) in fold(head):
-                prev_head = heading  # «Rue du Lac.»: der Unterkopf steht in heading, ist kein Hausname
-
-        # 1) Strassenkopf nur im Feld street («9 Wannaz» unter «PRÉ (rue du)», «TRAMWAY.» über «RIPONNE»)
-        st = parse_head(r["street"], index) if r["street"] and HEAD.match(clean(r["street"])) else None
-        if st and not text.startswith(r["street"]):
-            set_street(st, "Strassenköpfe (Feld street)")
-
-        # 2) Kopf, wo er sich ändert
-        if heading and heading != prev_head:
-            st = parse_head(heading, index)
-            if st:
-                set_street(st, "Strassenköpfe")
-            elif NOT_STREET.match(heading) or heading.startswith("("):
-                pass  # «TRAMWAY.», «(sous Montagibert).»: Zusatz zum Kopf
-            elif re.fullmatch(rf"{NUM}|[A-E]", heading.strip(" .")):
-                h = heading.strip(" .")
-                new_house(h, house["name"] if re.fullmatch(r"[A-E]", h) else "")
-                pending = {"page": page}
-            else:
-                head_line = heading
-                tail = split_nos(heading)[1] or heading
-                if not re.search(r"[.)]$", heading) and text and not NUMS.match(text) \
-                        and (heading.endswith(",") or ("," not in tail and len(tail.split()) <= 2)):
-                    # «9 Wannaz» + «Elise, veuve, nég.»: eine gedruckte Zeile auf heading und text verteilt
-                    head_line = f"{heading} {text}"
-                    if house_line(r, page, seq, head_line, heading, ["zeile_geteilt"]):
-                        prev_head = heading
-                        continue
-                no, rest = split_nos(heading)
-                name, owner = house_prefix(rest, "", "")
-                if not no and not name:
-                    if PUBLIC.match(rest) or convert.FIRM.search(rest) or re.search(r"\bhoir", rest):
-                        owner = rest  # «Commune de Lausanne.»: Eigentümer ohne Nummer und Namen
-                    else:
-                        name, owner = rest.rstrip(". "), ""  # «Pierrefonds.»: nur der Hausname
-                new_house(no, name)
-                if owner.strip(" ."):
-                    emit(None, page, seq + "h", heading, owner, "proprietaire", ["heading_zeile"], heading)
-                    stats["Häuser"] += 1
-                    pending = None
+    for page, text, model in pages:
+        method = f"{model}, 02g"
+        lines = [l for l in text.splitlines() if l.strip()]
+        entries = [gemini_line(l) for l in lines if not l.startswith("##")]
+        n = max(len(entries), 1)
+        bold_ok = sum(e["bold"] for e in entries) / n <= BOLD_SHARE_MAX
+        flush_ok = sum(not e["indent"] for e in entries) / n <= FLUSH_SHARE_MAX
+        stats["Seiten Fettdruck" if bold_ok else "Seiten Einrückung" if flush_ok else "Seiten ohne Merkmal"] += 1
+        seq_n = 0
+        for raw in lines:
+            if raw.startswith("#"):
+                h = raw.lstrip("#").strip()
+                for a, b in HEAD_FIX.items():
+                    h = re.sub(rf"^{a}\b", b, h)
+                nxt = next((l for l in lines[lines.index(raw) + 1:] if l.strip()), "")
+                nxt = "" if nxt.startswith("#") else plain(nxt)
+                if fold(h) and fold(split_nos(nxt)[1]).startswith(fold(h) + " "):
+                    stats["Kopf = folgender Name"] += 1  # «## GRENIER» vor «38 **Grenier** Louis» (Bild 449)
+                    continue
+                kind = head_kind(h)
+                if kind == "eintrag":  # «Sous la Grangette. Corbaz Daniel, …», «Chemins de fer fédéraux.»
+                    hn, _, own = h.partition(". ")
+                    raw = f"_{hn}._ **{own}**" if own and not PUBLIC.match(h) else f"**{h}**"
+                    stats["Kopf als Eintrag"] += 1
                 else:
-                    pending = {"page": page}
-        prev_head = heading or prev_head
-
-        # 3) Text
-        if not text:
-            continue
-        if (st := parse_head(text, index)) and not NUMS.match(text):
-            set_street(st, "Strassenköpfe (text)")
-            continue
-        if SKIP.search(text) or re.search(r"\(Voir\b", text) and not NUMS.match(text):
-            stats["Verweis oder Zusatz"] += 1
-            continue
-        if CONT.match(text) and out:
-            # «Hangar.» schliesst die vorige Zeile ab (550: «Francillon & Cie, … Hangar.»)
-            out[-1]["text"] += " " + text
-            stats["Zusatz angehängt"] += 1
-            continue
-        if (g := GERANT_ONLY.match(text)) and last_owner is not None:
-            last_owner["gerant"] = last_owner["gerant"] or clean(g.group("g")).rstrip(" G.)").strip(" ,.")
-            last_owner["text"] += " " + text
-            house["gerant"] = last_owner["gerant"]
-            stats["Gérant angehängt"] += 1
-            continue
-        if house_line(r, page, seq, text, heading, flags):
-            pending = None
-            continue
-        if pending is not None:
-            emit(r, page, seq, text, text, "proprietaire", flags + (["kopf_vorseite"] if pending["page"] != page else []),
-                 heading)
-            stats["Häuser"] += 1
-            pending = None
-            continue
-        if not house["no"] and not house["name"]:
-            flags.append("ohne_haus")
-        emit(r, page, seq, text, text, "habitant", flags, heading)
-        stats["Bewohner"] += 1
+                    if kind in ("titel", "verweis") or NOT_STREET.match(h.upper()):
+                        stats[f"Kopf: {kind}"] += 1
+                        continue
+                    base = parent["raw"].split(" (")[0] if parent else ""
+                    if kind == "zusatz":  # «CHAILLY» + «(Avenue de).»
+                        st = parse_head(f"{base} {h}", index) if base else None
+                    elif kind == "unterkopf":
+                        st = parse_head(f"{base} ({h.rstrip('.')})", index) if base else None
+                    else:
+                        h = re.sub(r"[!*]", "", h)
+                        st = parse_head(h, index) or parse_head(h.upper(), index)
+                    if st:
+                        set_street(st)
+                        if kind == "kopf":
+                            parent = st
+                    else:
+                        stats["Kopf nicht erkannt"] += 1
+                    continue
+            seq_n += 1
+            seq = f"{seq_n:03d}"
+            e = gemini_line(raw)
+            line, rest = plain(raw.lstrip("> ")), plain(e["rest"])
+            if SKIP.search(line) or re.search(r"\(Voir\b", line) and not e["no"] and not e["house"] and not rest:
+                stats["Verweis oder Zusatz"] += 1
+                continue
+            if street is None:
+                stats["Vorspann (Bild 429)"] += 1  # Titel und Legende vor dem ersten Kopf
+                continue
+            if re.fullmatch(r"\((?:Chemin|Avenue|Rue|Route|Place|Sentier|Passage|Ruelle)\b[^()]*\)\.?", line) and parent:
+                # «(Chemin du Ravin).» unter BÉTHUSY
+                if st := parse_head(f"{parent['raw'].split(' (')[0]} ({line.strip('(). ')})", index):
+                    set_street(st)
+                    continue
+            if CONT.match(line) and out:
+                out[-1]["text"] += " " + line
+                stats["Zusatz angehängt"] += 1
+                continue
+            if (g := GERANT_ONLY.match(line)) and last_owner is not None:
+                last_owner["gerant"] = last_owner["gerant"] or clean(g.group("g")).rstrip(" G.)").strip(" ,.")
+                last_owner["text"] += " " + line
+                house["gerant"] = last_owner["gerant"]
+                stats["Gérant angehängt"] += 1
+                continue
+            flags: list[str] = []
+            if bold_ok:
+                owner = e["bold"]
+            elif flush_ok:
+                owner = not e["indent"]
+                flags.append("rolle_aus_einrueckung")
+            else:
+                owner = bool(e["no"] or e["house"])
+                flags.append("rolle_geraten")
+            no = e["no"]
+            if not no and (lm := LETTER.match(rest)) and re.search(r"\b[A-E]\b(?:,| et)", house["name"]):
+                no, rest = lm.group("n"), rest[lm.end():]  # «Coquelicots A, B, C.» → «A Zumbrunnen frères»
+            if owner:
+                if not rest:
+                    new_house(no, e["house"])
+                    stats["Hauszeile ohne Eigentümer"] += 1
+                    continue
+                new_house(no, e["house"])
+                emit(page, seq, line, rest, "proprietaire", flags, method)
+                stats["Häuser"] += 1
+                continue
+            if no and not e["house"]:
+                nos = expand_nos(no) if re.search(r"\d", no) else [no]
+                if house["nos"] and set(nos) <= set(house["nos"]) and len(nos) < len(house["nos"]):
+                    emit(page, seq, line, rest, "habitant", flags + ["nummer_in_gruppe"], method, sub_no=no)
+                    stats["Bewohner"] += 1
+                    continue
+            if no or e["house"]:
+                new_house(no, e["house"])
+                flags.append("haus_ohne_eigentuemer")
+                if not rest:
+                    continue
+            elif not house["no"] and not house["name"] and not house["owner"]:
+                flags.append("ohne_haus")
+            emit(page, seq, line, rest, "habitant", flags, method)
+            stats["Bewohner"] += 1
     return out, stats
 
 
@@ -543,7 +547,10 @@ def write(path: Path, rows: list[dict]) -> None:
 
 
 def main() -> None:
-    rows, stats = convert_rues()
+    pages = load_gemini()
+    if not pages:
+        raise SystemExit("Gemini-Lesung unvollständig: scripts/02g_gemini_rues.py --all")
+    rows, stats = convert_gemini(pages)
     write(CSV_DIR / f"05_rues_{VOLUME}.csv", rows)
     flags = Counter(f for r in rows for f in r["qa_flags"].split(";") if f)
     roles = Counter(r["role"] for r in rows)

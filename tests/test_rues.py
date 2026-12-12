@@ -8,17 +8,6 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "scripts"))
 R = importlib.import_module("05_rues")
 
-FIELDS = ("entry_id,volume,page,seq,heading,text,dash_prefix,surname,alliance_name,forename,title,"
-          "civil_status,occupation,origin,street,building_no,district,phone,old_no,new_no,qa_flags").split(",")
-
-
-def row(seq, heading, text, surname="", forename="", occupation=""):
-    r = dict.fromkeys(FIELDS, "")
-    r.update(entry_id=f"t-{seq}", page="561", seq=str(seq), heading=heading, text=text,
-             surname=surname, forename=forename, occupation=occupation)
-    return r
-
-
 class Heads(unittest.TestCase):
     def test_typed_heads(self):
         for head, label, typ in [
@@ -58,12 +47,6 @@ class Numbers(unittest.TestCase):
 
 
 class Parts(unittest.TestCase):
-    def test_house_prefix(self):
-        self.assertEqual(R.house_prefix("Villa Marnier. Marnier, propriétaire"),
-                         ("Villa Marnier", "Marnier, propriétaire"))
-        self.assertEqual(R.house_prefix("Les Tilleuls. Peneveyre L."), ("Les Tilleuls", "Peneveyre L."))
-        self.assertEqual(R.house_prefix("Gonvers Henri, fils"), ("", "Gonvers Henri, fils"))
-
     def test_marks(self):
         self.assertEqual(R.take_marks("Grandjean Louis, épicerie. Ap. et M."),
                          ("Grandjean Louis, épicerie.", ["Ap", "M"]))
@@ -73,39 +56,48 @@ class Parts(unittest.TestCase):
         self.assertEqual(R.take_gerant("Peneveyre L. (Golay, notaire, G.)."), ("Peneveyre L.", "Golay, notaire"))
 
 
-class Convert(unittest.TestCase):
-    def setUp(self):
-        h = "VALLON (rue du)."
-        self.out, _ = R.convert_rues([
-            row(1, h, "1 Roseng Louis, av. Vulliemin 4", "Roseng", "Louis"),
-            row(2, h, "Jaccard Louise, veuve.", "Jaccard", "Louise"),
-            row(3, h, "2-3 Dupont Jean (Golay, not. G.).", "Dupont", "Jean"),
-            row(4, h, "3 Muller Anna, couturière. Ap.", "Muller", "Anna", "couturière"),
-            row(5, h, "Les Roses. Favre Paul, rentier.", "Favre", "Paul", "rentier"),
-            row(6, h, "Hangar."),
-            row(7, "VUACHÈRE (chemin de la).", "Blanc Emile, agriculteur.", "Blanc", "Emile", "agriculteur"),
-        ])
+class Gemini(unittest.TestCase):
+    """Lesung mit Fettdruck und Einrückung (scripts/02g_gemini_rues.py)."""
 
-    def test_rows(self):
-        got = [(o["street_label"], o["building_no"], o["house_name"], o["role"], o["surname"]) for o in self.out]
+    def test_line(self):
+        e = R.gemini_line("_Villa Léman._ **Desponds** Louise, veuve.")
+        self.assertEqual((e["house"], e["bold"], e["indent"]), ("Villa Léman", True, False))
+        e = R.gemini_line("> Dœbeli Rodolphe, forgeron.")
+        self.assertEqual((e["indent"], e["bold"], e["no"]), (True, False, ""))
+        e = R.gemini_line("**2-3** **Welty & Chavannes** E., ing.")
+        self.assertEqual((e["no"], e["bold"]), ("2-3", True))
+        self.assertEqual(R.gemini_line("1 > Decrè Jules, voiturier.")["no"], "1")
+
+    def test_owner_by_bold(self):
+        text = "\n".join([
+            "## DÉLICES (chemin des).",
+            "_Les Délices._ **Arn-Roux** A.",
+            "> Reuss Georges, ingénieur.",
+            "**Eugster** Jacob, commissionnaire.",
+            "_Grand Souvenir 1, 2 et 3._ **Trummer** Ab., voiturier.",
+            "1 Gavillet, facteur.",
+            "_Passage à niveau._ Bolomey Vincent, cantonnier.",
+            "(Krayenbuhl **G.**)",
+        ])
+        out, _ = R.convert_gemini([(459, text, "gemini-test")])
+        got = [(o["street_label"], o["building_no"], o["house_name"], o["role"], o["surname"]) for o in out]
         self.assertEqual(got, [
-            ("rue du Vallon", "1", "", "proprietaire", "Roseng"),
-            ("rue du Vallon", "1", "", "habitant", "Jaccard"),
-            ("rue du Vallon", "2-3", "", "proprietaire", "Dupont"),
-            ("rue du Vallon", "3", "", "habitant", "Muller"),  # Unternummer in der Gruppe 2-3
-            ("rue du Vallon", "", "Les Roses", "proprietaire", "Favre"),
-            ("chemin de la Vuachère", "", "", "habitant", "Blanc"),
+            ("chemin des Délices", "", "Les Délices", "proprietaire", "Arn"),
+            ("chemin des Délices", "", "Les Délices", "habitant", "Reuss"),
+            ("chemin des Délices", "", "", "proprietaire", "Eugster"),  # Eigentümer ohne Nummer und Hausname
+            ("chemin des Délices", "", "Grand Souvenir 1, 2 et 3", "proprietaire", "Trummer"),
+            ("chemin des Délices", "1", "Grand Souvenir 1, 2 et 3", "habitant", "Gavillet"),
+            ("chemin des Délices", "", "Passage à niveau", "habitant", "Bolomey"),  # nicht fett: kein Eigentümer
         ])
+        self.assertEqual(out[1]["owner_text"], "Arn-Roux A")
+        self.assertIn("haus_ohne_eigentuemer", out[5]["qa_flags"])
 
-    def test_details(self):
-        dupont, muller = self.out[2], self.out[3]
-        self.assertEqual(dupont["nos"], "2;3")
-        self.assertTrue(dupont["gerant"].startswith("Golay"))
-        self.assertEqual(muller["owner_text"], "Dupont Jean")
-        self.assertEqual(muller["marks"], "Ap")
-        self.assertIn("nummer_in_gruppe", muller["qa_flags"])
-        self.assertTrue(self.out[4]["text"].endswith("Hangar."))  # Zusatzzeile, keine Person
-        self.assertIn("ohne_haus", self.out[5]["qa_flags"])
+    def test_indent_when_bold_fails(self):
+        lines = ["## VALLON (rue du)."] + ["**Dupont** Jean."] + [f"> **Muller{i}** Anna." for i in range(5)]
+        out, st = R.convert_gemini([(500, "\n".join(lines), "gemini-test")])
+        self.assertEqual([o["role"] for o in out], ["proprietaire"] + ["habitant"] * 5)
+        self.assertEqual(st["Seiten Einrückung"], 1)
+        self.assertIn("rolle_aus_einrueckung", out[0]["qa_flags"])
 
 
 if __name__ == "__main__":

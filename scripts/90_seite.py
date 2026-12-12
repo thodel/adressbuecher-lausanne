@@ -313,7 +313,7 @@ __CITYBAR__
         <h2>Pas inclus</h2>
         <ul>
           <li>1907 : registre des rues avec les carrés du plan (images 423–427), liste des campagnes et villas (images 563–588), autorités, sociétés, tarifs, annonces.</li>
-          <li>Rues et maisons 1907 : le gras n'est pas lu ; un propriétaire sans numéro ni nom de maison compte comme habitant. Les titres de rue que le modèle n'a pas lus sont repris de l'image (data/ref/rues_1907_koepfe.csv) ; le chemin des Délices (image 459) manque dans la lecture.</li>
+          <li>Rues et maisons 1907 : lecture propre (Gemini) avec le gras ; propriétaire = nom en gras. Sur 7 pages où le gras n'est pas distingué, le rôle suit l'alinéa (indication « rolle_aus_einrueckung »).</li>
         </ul>
       </div>
       <div>

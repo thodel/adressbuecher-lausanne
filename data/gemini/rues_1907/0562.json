@@ -1,0 +1,18 @@
+{
+ "model": "gemini-3.5-flash",
+ "model_version": "gemini-3.6-flash",
+ "image": "1907_0562.jpg",
+ "text": "12 Bassin Augustine, veuve.\n> Giudicetti Richard, vitrier.\n> Cottens Maurice, greffier\n> Delacrausaz Henri, empl. postal.\n14 et 16 **Dufaux** Emma, veuve. (Jaton, notaire. G.)\n> Cottens Cécile, ménagère.\n> Marolf Charles, typo.\n> de Büren Alfred, manœuvre.\n16 Nicod Jules, journalier.\n> Gutknecht L.-Henriette, ménagère.\n_Grande Borde._ **Commune de Lausanne.**\n> Cellier, veuve.\n20 Les Crétels. **Aigroz** Emile-Charles, facteur.\n> Rubattel Auguste, empl. C. F. F.\n22 **Freiss** Henri, maçon.\n> Zoffini Luciano, maçon.\n> Pache Julie, veuve.\n_Haut Séjour._ **Chatelanaz** Suzanne, Vve.\n> Augsburger Charles, empl. téléph.\n> Roulet Jonas, mécanicien.\n> Chappuis Louis, empl. au gaz.\n> Post Victor, empl. de bureau.\n> Desarzens Alfred, ag. de sûreté.\n> Tzaut Jules, ouv. de ville,\n> Bozier Louis, artiste peintre.\n_Haut Séjour._ **Buffat**, hoirie. Vallon 11.\n> Freymond Albert, carrier.\n_Le Rocher._ **Diserens** Gustave, employé.\n> Cassat Charles, pêcheur.\n\nDuvoisin Henri, peintre.\nFavez Emile, ferblantier.\n_Clos Montana._ **Wüst** Louis, charpentier.\nBron Paul, boulanger.\nFavre Auguste, gendarme.\n_Brillant Site._ **Doxat**, dame, Clos Mont, Valentin.\n> Florian Louis, m. de mathématiques.\n_Chalet Bénéfiac._ **Twedie** Anna, rent. O.\n_St-Hubert._ **Bastian** Oscar, professeur. O.\n_Villaret._ **Meylan** Paul, avocat, président du Tribunal de District. O.\n_Villa Beau-Mont._ **Luquiens** Auguste, rentier.\n> Coigny Aline, veuve, pension.\n> Jaccard Ernest, professeur.\n_Petit Château._ **Roseng** Louis, Les Galeries. (Durussel, not. G.)\n> Georget Pierre-Eugène, fumiste.\n> Jenny Emile, empl. C. F. F.\n_Petit Château._ **Gruffel** Charles, peintre, place du Tunnel 3.\n> Arnold Emile, négociant.\n> Gay Edouard, menuisier.\n> Foglio Jean, menuisier.\n_Le Jardin._ **Bugnion** Ch., l'Hermitage.\n> Reichel Henri, pasteur.\n_L'Hermitage._ **Bugnion** Ch., banquier.\n_Petite maison._ Marmet Henri, jardinier.\n_Grande maison._ Rochat Alex., cocher.\n\nALTITUDES:\n\nLac Léman . . . . . . . 375.\nCour. . . . . . . . . . 420.\nRond-point de Villars . . . . 432.\nCrèt de Montriond . . . . . 451.\nGare Centrale . . . . . . 447.\nPalud . . . . . . . . . 491.\nRiponne. . . . . . . . 501.\nSt-François, place . . . . . 494.\nRue Centrale . . . . . . 482.\nSt-Pierre . . . . . . . 509.\nChamp-de-l'Air . . . . . . 523.50\n\nCathédrale, place . . . . . 526.\nChâteau, terrasse . . . . . 541.\nPont de Chailly . . . . . 565.\nCasernes . . . . . . . 577.\nLa Sallaz . . . . . . . 620.\nSignal . . . . . . . . 644.\nCroisettes . . . . . . . 719.\nClef-aux-Moines . . . . . 807.\nMarin . . . . . . . . 836.\nVers-chez-les-Blanc . . . . 835.\nChalet-à-Gobet . . . . . 863.",
+ "truncated": false,
+ "finish": "FinishReason.STOP",
+ "timing_ms": 5300,
+ "usage": {
+  "input": 1494,
+  "output": 1052,
+  "thoughts": 0
+ },
+ "cost_usd": 0.01171,
+ "settings": "prompt-02g-rues-v2+think-low|max24000",
+ "recognised_at": "2026-12-12T14:32:18+0100",
+ "page": 562
+}
