@@ -33,9 +33,8 @@ diese Daten per Commit pinnt. Neue Konvertierungen (Punkte 4 und 5) brauchen ein
    - Die Nutzungsbedingungen sind ungeklärt (das Manifest hat keine `rights`-Angabe). Darum nur auf
      Scriptorium verlinken und nichts einbetten oder spiegeln, bis die BCU Lausanne antwortet. Danach
      wäre eine Vorschau beim Darüberfahren möglich.
-4. **Rues et places / répertoire des rues** (1907 ab S. 422): nicht konvertiert. Der Teil würde ein
-   Reiter «Rues» (Strasse → Hausnummer → Bewohner bzw. Eigentümer) wie «Gebäude/Bewohner» bei Aarau.
-   Das ist eine Datenänderung mit neuem Pin. Bis dahin gibt es einen Filter Strasse aus `street_raw`.
+4. **Rues et places / répertoire des rues** (1907 S. 429–562): erledigt (Issue #2), Reiter «Rues et maisons 1907»
+   aus `data/csv/05_rues_1907.csv` (`scripts/05_rues.py`). Für Vernetzte Schweiz bräuchte es einen neuen Pin.
 5. **Communes vaudoises** (1907 S. 664–960, rund 300 Seiten): noch nicht übernommen. Wenn sie
    übernommen werden, wie der Bezirk Baden 1910: die Gemeinde je Abschnitt am Kopf festmachen, Spalte
    `municipality`, und auf der Seite den Filter Gemeinde von Baden verwenden. Bis dahin sagt die

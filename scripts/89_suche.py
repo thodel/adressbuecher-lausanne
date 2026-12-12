@@ -28,7 +28,7 @@ K = importlib.import_module("90_seite")
 CITY = {
     "key": "lausanne", "name": "Lausanne", "span": "1896–1907", "lang": "fr",
     "title": "Indicateur vaudois 1896 et 1907 : Lausanne et communes vaudoises",
-    "lead": "Habitants, registre professionnel et autres communes du canton de Vaud, d'après l'Indicateur vaudois 1896 "
+    "lead": "Habitants, registre professionnel, autres communes du canton de Vaud et, pour 1907, rues et maisons, d'après l'Indicateur vaudois 1896 "
             "et 1907, lus par machine et découpés en champs. La recherche porte sur tous les volumes.",
     "tagline": "Indicateur vaudois · Habitants · Professions · Communes",
     "repo": K.REPO_URL, "center": [46.5226, 6.6332],
@@ -116,7 +116,7 @@ def main() -> None:
                 muni = r.get("municipality") or "Lausanne"
                 sk = r.get("street_key", "")
                 g = streets.get((muni, sk)) if sk else None
-                street = sk or r.get("street_raw", "")
+                street = r.get("street_raw", "") if key == "rues" else sk or r.get("street_raw", "")
                 if key == "gemeinden":
                     if street:
                         street = f"{street} ({muni})"
@@ -124,7 +124,7 @@ def main() -> None:
                 links, related = links_of(r, vol)
                 page = r.get("page", "")
                 fields = [(c, r.get(c, "")) for c in cols if c not in CORE]
-                if r.get("street_raw") and r["street_raw"] != sk:
+                if r.get("street_raw") and r["street_raw"] != sk and key != "rues":
                     fields.insert(0, ("street_raw", r["street_raw"]))
                 if key == "berufe" and r.get("origin_raw"):  # hier «Complément», keine Herkunft
                     fields.insert(0, ("origin_raw", r["origin_raw"]))

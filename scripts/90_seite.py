@@ -49,6 +49,9 @@ TABS = [
      ["entry_id", "volume", "page", "municipality", "heading", "surname", "alliance_name", "forename", "title",
       "civil_status", "occupation_raw", "street_raw", "building_no", "phone_flag", "telefon", "other_volume", "authority",
       "zeitreise", "entry_type", "parse_confidence", "qa_flags", "text", "street_key"]),
+    ("rues", "Rues et maisons 1907", "05_rues_1907.csv",  # scripts/05_rues.py; «Rue» = Strasse ausgeschrieben
+     ["entry_id", "volume", "page", "street_raw", "building_no", "house_name", "owner_text", "role", "surname",
+      "alliance_name", "forename", "civil_status", "occupation_raw", "marks", "phone_flag", "zeitreise", "entry_type", "parse_confidence", "qa_flags", "text", "street_key", "street_head"]),
 ]
 
 LABELS = {"entry_id": "ID", "volume": "Vol.", "page": "Page", "surname": "Nom", "alliance_name": "Alliance",
@@ -56,7 +59,11 @@ LABELS = {"entry_id": "ID", "volume": "Vol.", "page": "Page", "surname": "Nom", 
           "origin_raw": "Complément", "street_raw": "Rue", "building_no": "N°", "phone_flag": "Tél.",
           "entry_type": "Type", "parse_confidence": "Confiance", "qa_flags": "Indices", "heading": "Rubrique",
           "text": "Ligne lue", "municipality": "Commune", "telefon": "Annuaire téléphonique",
-          "other_volume": "Autre volume", "authority": "Notices d'autorité (non vérifiées)", "zeitreise": "Carte d'époque"}
+          "other_volume": "Autre volume", "authority": "Notices d'autorité (non vérifiées)", "zeitreise": "Carte d'époque",
+          "house_name": "Maison", "owner_text": "Propriétaire (ligne de la maison)", "role": "Rôle",
+          "marks": "Locaux (M., Ap., At., B.)", "gerant": "Gérant", "street_head": "Titre de rue imprimé",
+          "nos": "Numéros", "street_name": "Nom de rue", "street_type": "Type de voie", "street_label": "Rue (complète)",
+          "section": "Partie", "line_from": "Ligne", "line_to": "Jusqu'à la ligne"}
 
 QA = {"street_rare": "rue présente une seule fois dans le volume",
       "dehyphen": "coupure de fin de ligne rejointe",
@@ -66,7 +73,15 @@ QA = {"street_rare": "rue présente une seule fois dans le volume",
       "alliance_from_forename": "nom d'alliance lu dans le prénom",
       "alliance_from_text": "nom d'alliance complété d'après le texte",
       "unreadable": "passage illisible [?]",
-      "aus_liste": "repris d'une liste"}
+      "aus_liste": "repris d'une liste",
+      # Rues et maisons 1907 (scripts/05_rues.py)
+      "name_selbst": "nom découpé par le script, pas par le modèle",
+      "heading_zeile": "ligne de maison lue comme titre par le modèle",
+      "ohne_haus": "habitant sans numéro ni nom de maison",
+      "nummer_in_gruppe": "numéro d'une maison groupée (p. ex. 5 dans 5-6-7)",
+      "nummer_im_hausnamen": "numéro dans le nom de la maison (p. ex. Béthesda 1 et 2)",
+      "zeile_geteilt": "ligne coupée par le modèle, rejointe",
+      "kopf_vorseite": "maison commencée à la page précédente"}
 
 REASONS = ["Erreur de lecture", "Champ erroné", "Entrée mal découpée", "Rubrique erronée", "Source : faute d'impression",
            "Doublon", "Autre"]
@@ -127,6 +142,23 @@ def load_geo() -> dict[str, list[int]]:
 
 
 GEO = load_geo()
+_LOOSE = {loose(k.split("|", 1)[1]): k.split("|", 1)[1] for k in sorted(GEO, reverse=True)
+          if k.startswith("Lausanne|") and k != "Lausanne|"}
+
+
+def rues_key(r: dict) -> str:
+    """Strasse des Häuserverzeichnisses → Schlüssel in GEO: «avenue de Chailly» → «Avenue de Chailly», sonst
+    lose (ohne Artikel und Akzente), sonst der blosse Name («Martheray»), der gilt, sobald die Strasse einen Punkt hat.
+    Bei Unterorten («Chailly, Chemin des Mayoresses») zuerst der Teil nach dem Komma."""
+    label, name = r.get("street_label", ""), r.get("street_name", "")
+    cands = ([label.split(", ", 1)[1]] if ", " in label else []) + [label, name]
+    for c in cands:
+        k = norm_street(c) if c else ""
+        if k and "Lausanne|" + k in GEO:
+            return k
+        if k and loose(k) in _LOOSE:
+            return _LOOSE[loose(k)]
+    return norm_street(name) if name else ""
 
 
 def load_rows() -> dict[str, dict[str, list[list[str]]]]:
@@ -140,7 +172,11 @@ def load_rows() -> dict[str, dict[str, list[list[str]]]]:
         for r in csv_rows:
             r["qa_flags"] = " ".join(r.get("qa_flags", "").replace(";", " ").split())
             r["telefon"] = PHONE.get(r["entry_id"], "")
-            r["street_key"] = norm_street(r["street_raw"]) if r.get("street_raw") else ""
+            if key == "rues":  # «Rue» zeigt die ausgeschriebene Strasse, der gedruckte Kopf bleibt durchsuchbar
+                r["street_head"], r["street_raw"] = r["street_raw"], r["street_label"]
+                r["street_key"] = rues_key(r)
+            else:
+                r["street_key"] = norm_street(r["street_raw"]) if r.get("street_raw") else ""
             r["other_volume"] = OTHER.get(r["entry_id"], "")
             r["authority"] = AUTH.get(r["entry_id"], "")
             r["zeitreise"] = ""  # im Browser aus GEO
@@ -265,17 +301,19 @@ __CITYBAR__
         <h2>Volumes</h2>
         <ul>
           <li><b>1896</b> · __N1896__ habitants (images 15–217), __B1896__ entrées au registre professionnel (images 219–290). <a href="https://www.scriptorium.ch/zoom/170201/view?page=1&amp;p=separate">Scriptorium</a></li>
-          <li><b>1907</b> · __N1907__ habitants (images 21–294), __B1907__ entrées au registre professionnel (images 311–411) et __G1907__ entrées des <b>autres communes vaudoises</b> (images 670–962, onglet « Communes vaudoises », commune de 1914). <a href="https://www.scriptorium.ch/zoom/170211/view?page=1&amp;p=separate">Scriptorium</a></li>
+          <li><b>1907</b> · __N1907__ habitants (images 21–294), __B1907__ entrées au registre professionnel (images 311–411) et __G1907__ entrées des <b>autres communes vaudoises</b> (images 670–962, onglet « Communes vaudoises », commune de 1914) et __R1907__ lignes du <b>classement par rues</b> (images 429–562, onglet « Rues et maisons 1907 »). <a href="https://www.scriptorium.ch/zoom/170211/view?page=1&amp;p=separate">Scriptorium</a></li>
         </ul>
         <h2>Lecture</h2>
         <ul>
           <li>Images en pleine résolution (1600 × 2500 px) via IIIF de Scriptorium (BCU Lausanne), agrandies 2×.</li>
           <li>« m. a. » (même adresse) reprend l'adresse de l'entrée précédente ; la colonne « Rue » montre l'adresse reprise, la « Ligne lue » le texte imprimé.</li>
+          <li><b>Rues et maisons 1907</b> : une ligne par propriétaire ou habitant, rangée sous la rue et la maison (numéro ou nom). Le rôle « proprietaire » est la ligne de la maison ; les lignes en retrait sont les habitants. Locaux d'après la légende de l'image 429 : M. magasin, Ap. appartement, At. atelier, B. bureau, O. occupant la maison entière ; G. (gérant) est repris à part.</li>
           <li>Les « indices » sont des marques automatiques, pas des corrections ; confiance « medium » : un indice invite à vérifier.</li>
         </ul>
         <h2>Pas inclus</h2>
         <ul>
-          <li>Répertoire des rues et des maisons (1907 dès l'image 422), autorités, sociétés, tarifs, annonces.</li>
+          <li>1907 : registre des rues avec les carrés du plan (images 423–427), liste des campagnes et villas (images 563–588), autorités, sociétés, tarifs, annonces.</li>
+          <li>Rues et maisons 1907 : le gras n'est pas lu ; un propriétaire sans numéro ni nom de maison compte comme habitant. Les titres de rue que le modèle n'a pas lus sont repris de l'image (data/ref/rues_1907_koepfe.csv) ; le chemin des Délices (image 459) manque dans la lecture.</li>
         </ul>
       </div>
       <div>
@@ -555,7 +593,7 @@ def main() -> None:
             .replace("__REASONS__", json.dumps(REASONS, ensure_ascii=False))
             .replace("__REPORTED__", json.dumps(reported, ensure_ascii=False))
             .replace("__N1896__", fmt(n["einwohner"]["1896"])).replace("__N1907__", fmt(n["einwohner"]["1907"]))
-            .replace("__B1896__", fmt(n["berufe"]["1896"])).replace("__G1907__", fmt(n["gemeinden"]["1907"])).replace("__B1907__", fmt(n["berufe"]["1907"]))
+            .replace("__B1896__", fmt(n["berufe"]["1896"])).replace("__G1907__", fmt(n["gemeinden"]["1907"])).replace("__B1907__", fmt(n["berufe"]["1907"])).replace("__R1907__", fmt(n["rues"]["1907"]))
             .replace("__SCRIPTORIUM__", json.dumps(SCRIPTORIUM))
             .replace("__TELSTAT__", f"{len(PHONE):,} des {n_tel:,} entrées avec téléphone ont une correspondance.".replace(",", "\u202f"))
             .replace("__REPO__", REPO_URL)

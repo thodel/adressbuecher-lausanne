@@ -9,7 +9,8 @@ Einträge der Lausanner Adressbücher (Indicateur vaudois), maschinell gelesen. 
 | Indicateur vaudois 1907 | 1 019 | 23 175 (S. 21–294) | 6 578 (S. 311–411) |
 
 Dazu aus dem Band 1907 **die übrigen Waadtländer Gemeinden** (S. 670–962): 29 122 Einträge in 386 Gemeinden
-(`data/csv/04_gemeinden.csv`, siehe unten).
+(`data/csv/04_gemeinden.csv`, siehe unten), und **das Strassen- und Häuserverzeichnis 1907** (S. 429–562):
+15 521 Zeilen, je Eigentümer oder Bewohner eine (`data/csv/05_rues_1907.csv`, siehe unten).
 
 Seite = Bildnummer im IIIF-Manifest von Scriptorium (BCU Lausanne): 1896 Objekt 170201, 1907 Objekt 170211
 (`data/csv/00_volumes.csv`).
@@ -35,7 +36,9 @@ Flagging wie bei Aarau, Basel, Baden und Bern. Karte: `karte.html`.
   - `geo/` (`scripts/10_geo.py streets`): Strassen nach OpenStreetMap (Nominatim, Cache in `geo/nominatim_cache.json`).
 - Flags von der Seite: CSV exportieren, `python scripts/91_merge_flags.py <datei.csv>`, committen.
 - Die Waadtländer Gemeinden 1907 stehen im Reiter «Communes vaudoises» (Filter nach Gemeinde, Gemeindekreise auf der Karte).
-- Plan und offene Teile (Rues et places): `docs/SITE_PLAN.md`.
+- Das Häuserverzeichnis 1907 steht im Reiter «Rues et maisons 1907» und in der Suche (Teil «Rues et maisons 1907»);
+  verortet über die Strasse (`rues_key()` in `scripts/90_seite.py`).
+- Plan und offene Teile: `docs/SITE_PLAN.md`.
 
 ## Dateien
 
@@ -45,11 +48,13 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
 - `data/csv/04_entries.csv`: «Indicateur des adresses», alphabetisch.
 - `data/csv/04_berufe.csv`: Berufsregister; der Beruf steht in `heading`.
 - `data/csv/04_gemeinden.csv`: die übrigen Waadtländer Gemeinden 1907, mit `municipality` (Gemeinde 1914).
+- `data/csv/05_rues_1907.csv`: Strassen- und Häuserverzeichnis 1907 (`scripts/05_rues.py`), siehe unten.
 - `data/csv/03_sections.csv`, `data/csv/00_volumes.csv`: Seitenbereiche und Bände.
 - `data/csv/10_authority_links.csv`: leer; Normdaten verknüpft «Vernetzte Schweiz» über die Personen.
 - `data/qwen/<Jahr>/`: die Lesung, wie sie vom Modell kam.
 
-`python scripts/convert.py` erzeugt `data/csv/` aus `data/qwen/`; `python -m unittest discover -s tests`.
+`python scripts/convert.py` erzeugt `data/csv/04_*.csv` aus `data/qwen/`, `python scripts/05_rues.py` das
+Häuserverzeichnis; `python -m unittest discover -s tests`.
 
 ## Wie gelesen
 
@@ -79,9 +84,43 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
 - **Geprüft:** S. 958 (Orzens, Pomy) am Seitenbild: alle Namen richtig gelesen; die Liste der Municipaux
   fehlte vor der Ergänzung bis auf den ersten Namen.
 
+## Rues et maisons (1907)
+
+`python scripts/05_rues.py` → `data/csv/05_rues_1907.csv`, aus der vorhandenen Lesung (`data/qwen/1907/entries.csv`,
+S. 429–562), ohne neuen Modelllauf. Vorbild: `04_entries.csv` und `scripts/05_haeuser.py` in adressbuecher-bern.
+
+- **Aufbau im Buch:** «Classement par rues», die Strassen alphabetisch («ACADÉMIE (rue de l')»), darunter die Häuser
+  mit Nummer oder Hausname (kursiv), dahinter der Eigentümer (fett), eingerückt die Bewohner. Legende auf S. 429:
+  Ap. Appartement, At. Atelier, B. Bureau, M. Magasin, G. Gérant, O. Occupant la maison entière.
+- **Eine Zeile je Person:** `role` = `proprietaire` für die Hauszeile (Nummer oder Hausname vorne), sonst `habitant`.
+  Bewohner erben Strasse, Nummer, Hausname, Eigentümer (`owner_text`) und Gérant. Steht in einer Häusergruppe
+  («5-6-7») eine Unternummer vor einem Bewohner, gilt sie für ihn und die folgenden (`nummer_in_gruppe`).
+  Ein Bindestrich zählt Nummern auf («15-16» = 15 und 16), nur «7 à 12» ist eine Spanne (`nos`).
+- **Strasse:** `street_raw` ist der gedruckte Kopf, `street_label` ausgeschrieben («avenue de Chailly»); Köpfe ohne
+  Klammer bekommen den Typ aus dem Strassenregister (S. 423–427). Unterorte bleiben getrennt («Ouchy, Place du Port»,
+  «Chailly, Chemin des Mayoresses»).
+- **Köpfe von Hand:** Das Modell hat Köpfe vor «TRAMWAY.» oft weggelassen. 52 fehlende Köpfe sind am Seitenbild
+  nachgetragen (`data/ref/rues_1907_koepfe.csv`, Seite, Zeile, Kopf, erste Zeile). Alle 229 Köpfe der 134 Seiten
+  wurden am Bild gelesen und mit der Ausgabe verglichen; offen bleiben der Chemin des Délices (S. 459, fehlt in der
+  Lesung ganz) und der Zwischenkopf Vuillettaz (S. 447, unter «Chalet à Gobet et Vuillettaz»).
+- **Zahlen:** 15 521 Zeilen (2 846 Eigentümer, 12 675 Bewohner) in 212 Strassen; 2 062 mit Lokal (M., Ap. …),
+  3 737 mit Gérant. Auf der Seite haben 81 % eine Strasse mit Punkt, die übrigen liegen in Strassen ohne Punkt in
+  `web/geo/` (Martheray, Halle, Pré, Bugnion, rue d'Échallens …).
+- **Geprüft am Seitenbild:** S. 430 Zeile für Zeile (danach ergänzt: Kopf Chemin des Alpes; Unternummern 5/6/7) und
+  eine Stichprobe von 20 Zeilen (Zufall, Seed 2026): Strasse, Nummer, Haus und Rolle stimmten bei 17. Behoben: die
+  Strasse auf S. 508 (Kopf «MORGES (route de)» fehlte, nachgetragen) und «Hangar.» als Person (S. 550, jetzt an
+  die vorige Zeile gehängt). Offen: S. 447 «Cherbuin Jeanne» steht unter dem Eigentümer «Gindroz Isaac» (fett,
+  ohne Haus), nicht unter «La Tabenière» (siehe Grenzen). Lesefehler des Modells (Pilato statt Pilate, Bébout statt Béboux) bleiben.
+- **Grenzen:** Der Fettdruck ist nicht gelesen. Ein Eigentümer ohne Nummer und Hausname (fett, ausgerückt, z. B.
+  «Gindroz Isaac» S. 447) zählt als Bewohner des vorigen Hauses. Das Modell hat manchmal mehrere Zeilen in eine
+  gefasst (S. 443 «1-2 Pache Ch., veuve … Rod-Duclox Louis. Guex-Feyler …»); die Zeile bleibt dann eine.
+  Hinweise in `qa_flags`: `name_selbst` (Name vom Skript getrennt), `heading_zeile` (Hauszeile stand im Kopf),
+  `ohne_haus`, `nummer_im_hausnamen`, `zeile_geteilt`.
+
 ## Nicht übernommen
 
-Strassen- und Häuserverzeichnis (1907 ab S. 422), das Ortsverzeichnis (S. 664–669), Behörden des Kantons und
+Strassenregister mit Planquadraten (1907 S. 423–427), die Liste der Campagnes und Villas (S. 563–588), das
+Ortsverzeichnis (S. 664–669), Behörden des Kantons und
 der Bezirke, Vereine, Tarife, Inserate.
 Die Nutzungsbedingungen der Scans sind noch nicht geklärt; die Bilder liegen darum nicht hier.
 
