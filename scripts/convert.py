@@ -2,9 +2,8 @@
 
     python scripts/convert.py
 
-Schreibt data/csv/04_entries.csv (Einwohner), 04_berufe.csv (Berufsregister), 03_sections.csv
-(welche Seiten in welchen Teil gehen) und 10_authority_links.csv (leer: Normdaten verknüpft
-«Vernetzte Schweiz» über die Einheiten, nicht dieses Repo).
+Schreibt data/csv/04_entries.csv (Einwohner), 04_berufe.csv (Berufsregister), 04_gemeinden.csv und 03_sections.csv
+(welche Seiten in welchen Teil gehen). 10_authority_links.csv kommt aus scripts/83_geprueft.py.
 
 Übernommen werden nur das Einwohnerverzeichnis und das Berufsregister der Stadt; Inserate (Seiten mit
 weniger als zehn Einträgen), Vorspann, Behörden, Häuserverzeichnisse und Querverweise nicht.
@@ -29,11 +28,6 @@ FIELDS = [
     "civil_status", "relation", "occupation_raw", "origin_raw", "origin_canton", "address_seq",
     "address_role", "street_raw", "building_no", "phone_flag", "heading", "parse_method",
     "parse_confidence", "residual", "text", "municipality", "qa_flags",
-]
-AUTH_FIELDS = [
-    "entry_id", "kind", "volume", "surname", "forename", "occupation", "origin", "qid", "label", "birth",
-    "death", "hls_id", "gnd", "wd_description", "wd_occupations", "evidence", "score", "n_candidates",
-    "tier", "hls_origins", "hls_head", "hls_check",
 ]
 METHOD = "qwen3.8-27b, Bild 2x"
 
@@ -71,6 +65,39 @@ def own_surname(r: dict) -> str:
     if r["dash_prefix"] == "1" and not DASH.match(text) and sn and sn not in text:
         return re.split(r"[,(]", text)[0].strip(" .")
     return sn
+
+
+# Der Strich im Einwohnerverzeichnis, geprüft an den Seitenbildern 1907 S. 45, 82 und 1896 S. 163 (16.12.2026):
+# «— —» wiederholt den ganzen Doppelnamen («Blanc-Corbaz …» / «— — Henri»), «—» nur den Familiennamen
+# («Pête-Jaccoud, Marie» / «— Emile»). Ausnahme «— dame, m. a.»: die Ehefrau des Eintrags darüber.
+DASHES = re.compile(r"^\s*[—–-]\s*[—–-]\s")
+DAME = re.compile(r"^\s*[—–-]\s*dame\b.*\bm\. ?a\b")
+PART = r"(?:(?:d[eu]s?|de la|von|van|de)\s|d['’])?[A-ZÉÈÀÂŒÆ][\w'’.]+"
+COMPOUND = re.compile(rf"^([A-ZÉÈÀÂŒÆ][\w'’]+)\s?-\s?({PART}(?:\s?-\s?{PART})*)$")
+NOT_COMPOUND = re.compile(r"^(?:Mac|Della|Haut|Beau|Bon|Champ|Chexbres|Casino|Louis|Saint|Sainte|Mon|Mont|Jura|Section|Ste|St|Belle|Grancy|Rowing|Norwisch)\b")
+BREAK = re.compile(r"^([A-ZÉÈ][a-zéèêüöäç]+)-([a-zéèêüöäç]{2,})$")  # «Cherpil-lod»: Trennung am Zeilenende
+
+
+def compound(r: dict, surname: str, firm: bool, above: tuple[str, str]) -> tuple[str, str]:
+    """(Familienname, Allianzname) einer Zeile; `above` ist der letzte ausgeschriebene Name davor."""
+    ally, text = r["alliance_name"].strip(), r["text"]
+    if DASHES.match(text) and above[0]:
+        return above
+    m = BREAK.match(surname)
+    if m and r["forename"].strip() and m.group(2) not in ("dentiste", "femme", "tapissier"):
+        surname = m.group(1) + m.group(2)
+    if ally and re.search(rf".\s?-\s?(?:de |du |von )?{re.escape(ally)}$", surname):
+        head = surname[:-len(ally)]
+        m = re.search(r"\s?-\s?((?:de |du |von )?)$", head)
+        return head[:m.start()], m.group(1) + ally
+    if firm and ally and re.search(rf"(?:&|\bet\b)\s*{re.escape(ally)}", text):
+        return surname, ""  # «Blanchod & Chausson»: der zweite Teilhaber
+    m = COMPOUND.match(surname)
+    if m and not ally and not firm and r["forename"].strip() and not NOT_COMPOUND.match(surname):
+        surname, ally = m.groups()
+    if r["dash_prefix"] == "1" and DASH.match(text) and ally and ally not in text:
+        ally = above[1] if DAME.match(text) and above[0] == surname else ""
+    return surname, ally
 
 
 def clean_street(street: str, number: str) -> tuple[str, str]:
@@ -170,6 +197,7 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
     if any(n == "gemeinden" for n, _, _ in SECTIONS[volume]):
         rows = dash_persons(rows)
     out, stats = [], Counter()
+    above = ("", "")  # letzter ausgeschriebener Name, für «— —»
     last = ("", "")  # Adresse des vorigen Eintrags, für «m. a.» (même adresse)
     for r in rows:
         page, seq = int(r["page"]), int(r["seq"].split(".")[0])
@@ -205,6 +233,9 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
         last = (street, number)
         flags = [f for f in r["qa_flags"].split(";") if f]
         firm = bool(FIRM.search(f"{surname} {r['forename']} {r['text'][:60]}")) and not WIDOW.search(r["text"])
+        surname, ally = compound(r, surname, firm, above if sec != "gemeinden" else ("", ""))
+        if not DASH.match(r["text"]):
+            above = (surname, ally)
         out.append({
             "entry_id": f"{volume}-{sec}-{page:03d}-{seq:03d}" + ("-" + r["seq"].split(".", 1)[1].replace(".", "-") if "." in r["seq"] else ""),
             "volume": volume, "page": page,
@@ -212,7 +243,7 @@ def convert(volume: str) -> tuple[list[dict], Counter]:
             "entry_type": "firma" if firm else "person", "citizen_flag": "",
             "dash_prefix": r["dash_prefix"], "surname": surname,
             "surname_inherited": "1" if r["dash_prefix"] == "1" and DASH.match(r["text"]) else "",
-            "alliance_name": r["alliance_name"], "maiden_name": "", "forename": r["forename"].strip(" .,"),
+            "alliance_name": ally, "maiden_name": "", "forename": r["forename"].strip(" .,"),
             "title": r["title"], "civil_status": r["civil_status"], "relation": "",
             "occupation_raw": r["occupation"], "origin_raw": r["origin"], "origin_canton": "",
             "address_seq": "1", "address_role": "", "street_raw": street, "building_no": number,
@@ -238,8 +269,7 @@ def main() -> None:
     CSV.mkdir(parents=True, exist_ok=True)
     for name, rows, fields in (("04_entries.csv", entries, FIELDS), ("04_berufe.csv", berufe, FIELDS),
                                ("04_gemeinden.csv", gemeinden, FIELDS),
-                               ("03_sections.csv", sections, ["volume", "section", "page_from", "page_to"]),
-                               ("10_authority_links.csv", [], AUTH_FIELDS)):
+                               ("03_sections.csv", sections, ["volume", "section", "page_from", "page_to"])):
         with open(CSV / name, "w", newline="", encoding="utf-8") as f:
             w = csv.DictWriter(f, fieldnames=fields)
             w.writeheader()

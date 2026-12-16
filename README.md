@@ -6,11 +6,11 @@ Einträge der Lausanner Adressbücher (Indicateur vaudois), maschinell gelesen. 
 | Band | Seiten | Einwohner | Berufsregister |
 |---|---:|---:|---:|
 | Indicateur vaudois 1896 | 342 | 18 554 (S. 15–217) | 5 398 (S. 219–290) |
-| Indicateur vaudois 1907 | 1 019 | 23 175 (S. 21–294) | 6 578 (S. 311–411) |
+| Indicateur vaudois 1907 | 1 019 | 23 175 (S. 21–294) | 6 579 (S. 311–411) |
 
-Dazu aus dem Band 1907 **die übrigen Waadtländer Gemeinden** (S. 670–962): 29 122 Einträge in 386 Gemeinden
+Dazu aus dem Band 1907 **die übrigen Waadtländer Gemeinden** (S. 670–962): 29 107 Einträge in 386 Gemeinden
 (`data/csv/04_gemeinden.csv`, siehe unten), und **das Strassen- und Häuserverzeichnis 1907** (S. 429–562):
-15 521 Zeilen, je Eigentümer oder Bewohner eine (`data/csv/05_rues_1907.csv`, siehe unten).
+15 896 Zeilen, je Eigentümer oder Bewohner eine (`data/csv/05_rues_1907.csv`, siehe unten).
 
 Seite = Bildnummer im IIIF-Manifest von Scriptorium (BCU Lausanne): 1896 Objekt 170201, 1907 Objekt 170211
 (`data/csv/00_volumes.csv`).
@@ -32,7 +32,8 @@ Flagging wie bei Aarau, Basel, Baden und Bern. Karte: `karte.html`.
   - `telefon.csv` (`scripts/80_telefon.py --vs …`): Einträge mit ☎ → PTT-Telefonbuch (gedruckte Nummer + Name,
     sonst Verknüpfung von Vernetzte Schweiz); Quelle und Commit in `telefon_source.txt`.
   - `baende.csv` (`scripts/81_baende.py`): dieselbe Person im anderen Band.
-  - `normdaten.csv` (`scripts/82_normdaten.py --vs …`): ungeprüfte Kandidaten aus HLS/DHS und Wikidata.
+  - `normdaten.csv` (`scripts/82_normdaten.py --vs …`): geprüfte Personen aus `10_authority_links.csv`, dazu ungeprüfte
+    Kandidaten aus HLS/DHS und Wikidata.
   - `geo/` (`scripts/10_geo.py streets`): Strassen nach OpenStreetMap (Nominatim, Cache in `geo/nominatim_cache.json`).
 - Flags von der Seite: CSV exportieren, `python scripts/91_merge_flags.py <datei.csv>`, committen.
 - Die Waadtländer Gemeinden 1907 stehen im Reiter «Communes vaudoises» (Filter nach Gemeinde, Gemeindekreise auf der Karte).
@@ -50,7 +51,9 @@ Schema wie [adressbuecher-aarau](https://github.com/thodel/adressbuecher-aarau),
 - `data/csv/04_gemeinden.csv`: die übrigen Waadtländer Gemeinden 1907, mit `municipality` (Gemeinde 1914).
 - `data/csv/05_rues_1907.csv`: Strassen- und Häuserverzeichnis 1907 (`scripts/05_rues.py`), siehe unten.
 - `data/csv/03_sections.csv`, `data/csv/00_volumes.csv`: Seitenbereiche und Bände.
-- `data/csv/10_authority_links.csv`: leer; Normdaten verknüpft «Vernetzte Schweiz» über die Personen.
+- `data/csv/10_authority_links.csv`: geprüfte Personen mit HLS-Nummer, QID und GND (`scripts/83_geprueft.py`).
+- `data/csv/32_hls_check.csv`: die Urteile dazu, von Hand geführt, mit Begründung.
+- `data/csv/33_paare.csv`: dieselbe Person 1896 und 1907 (`scripts/84_paare.py`).
 - `data/qwen/<Jahr>/`: die Lesung, wie sie vom Modell kam.
 
 `python scripts/convert.py` erzeugt `data/csv/04_*.csv` aus `data/qwen/`, `python scripts/05_rues.py` das
@@ -65,6 +68,21 @@ Häuserverzeichnis; `python -m unittest discover -s tests`.
   besser als die e-rara-PDFs der Deutschschweizer Bände.
 - **«m. a.»** (même adresse) übernimmt die Adresse des vorigen Eintrags (1896: 1 001-mal, 1907: 1 350-mal).
 - Keine Nachkorrektur; `qa_flags` markiert Verdachtsfälle.
+
+## Personen und Verknüpfungen (16.12.2026)
+
+- **Allianznamen:** «— —» wiederholt den ganzen Doppelnamen («Mercier-de Molin»), «—» nur den Familiennamen. Geprüft am
+  Seitenbild (1907 S. 45 und 82, 1896 S. 163). Einträge mit einfachem Strich hatten den Allianznamen der Zeile darüber
+  geerbt; `scripts/convert.py` (`compound()`) lässt ihn jetzt leer. Ausnahme: «— dame, m. a.» ist die Ehefrau des Eintrags
+  darüber. Auch «Gehrig - Eschbacher» und «Déglon-Muston» sind jetzt in Familien- und Allianzname geteilt.
+- **Personen:** Zu jedem Eintrag, dessen Name zu einer Person im Historischen Lexikon der Schweiz (HLS) passt, wurde der
+  Artikel gelesen. Im Doppelnamen steht die Ehefrau, und das HLS nennt sie: «Walras-Mailly, Léon, professeur». Ergebnis:
+  **313 Personen an 554 Einträgen** (329 Zeilen bestätigt, 28 plausibel), 25 Zeilen als falsch verworfen, meist Vater,
+  Witwe oder Namensvetter. Nur ein Kandidat bleibt ungeprüft: Charles Fauconnet in Nyon fehlt noch in der
+  Personenliste von «Vernetzte Schweiz».
+- **Paare 1896–1907:** 2 705, davon 1 215 sicher und 1 416 wahrscheinlich. Regel im Kopf von `scripts/84_paare.py`.
+  Stichprobe am Text der Einträge, vom Modell gelesen: 40 zufällige Paare, alle stimmig; 40 ohne gleich geschriebenen
+  Allianznamen, 2 bis 3 davon fraglich. Nicht gepaart sind Dienstboten und Taglöhner ohne gleiche Strasse.
 
 ## Die Waadtländer Gemeinden (1907)
 

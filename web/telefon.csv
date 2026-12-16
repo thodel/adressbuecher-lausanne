@@ -242,7 +242,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1896-berufe-260-021,wahrscheinlich,1890,Mignot,Pré du Marché 17,,,ptt:P-260-1_Geneve_Lausanne_1890:2241,e00bcbe0bbf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0068.jp2/full/max/0/default.jpg
 1896-berufe-260-025,wahrscheinlich,1890,Mignot,Pré du Marché 17,,,ptt:P-260-1_Geneve_Lausanne_1890:2241,e00bcbe0bbf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0068.jp2/full/max/0/default.jpg
 1896-berufe-261-001,wahrscheinlich,1890,Mignot,Pré du Marché 17,,,ptt:P-260-1_Geneve_Lausanne_1890:2241,e00bcbe0bbf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0068.jp2/full/max/0/default.jpg
-1896-berufe-261-002,sicher,1890,"Francillon, Emile","Pré-du-Marché, 22",241,,ptt:P-260-1_Geneve_Lausanne_1890:2096,e44ad1ed8b6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0063.jp2/full/max/0/default.jpg
+1896-berufe-261-002,sicher,1890,"Francillon, Emile","Pré-du-Marché, 22",241,,ptt:P-260-1_Geneve_Lausanne_1890:2096,ed3e5fd6750,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0063.jp2/full/max/0/default.jpg
 1896-berufe-261-004,wahrscheinlich,1890,Mignot,Pré du Marché 17,,,ptt:P-260-1_Geneve_Lausanne_1890:2241,e00bcbe0bbf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0068.jp2/full/max/0/default.jpg
 1896-berufe-261-009,wahrscheinlich,1890,Mignot,Pré du Marché 17,,,ptt:P-260-1_Geneve_Lausanne_1890:2241,e00bcbe0bbf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0068.jp2/full/max/0/default.jpg
 1896-berufe-261-011,wahrscheinlich,1890,Mignot,Pré du Marché 17,,,ptt:P-260-1_Geneve_Lausanne_1890:2241,e00bcbe0bbf,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0068.jp2/full/max/0/default.jpg
@@ -341,7 +341,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1896-berufe-277-007,möglich,1890,Davel,Grand-Chêne 10,,,ptt:P-260-1_Geneve_Lausanne_1890:1993,ed3f267b4b9,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0061.jp2/full/max/0/default.jpg
 1896-berufe-277-010,wahrscheinlich,1911,"Mauerhofer, Charles",,21.50,,ptt:P-260-1_1_1911:9673,e1e52f03609,
 1896-berufe-277-012,wahrscheinlich,1890,"Barbier, Charles",Villa Saint-Roch,,,ptt:P-260-1_Geneve_Lausanne_1890:1860,e2a5efb27ae,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0057.jp2/full/max/0/default.jpg
-1896-berufe-277-016,sicher,1890,"Francillon, Emile","Pré-du-Marché, 22",241,,ptt:P-260-1_Geneve_Lausanne_1890:2096,e44ad1ed8b6,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0063.jp2/full/max/0/default.jpg
+1896-berufe-277-016,sicher,1890,"Francillon, Emile","Pré-du-Marché, 22",241,,ptt:P-260-1_Geneve_Lausanne_1890:2096,ed3e5fd6750,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0063.jp2/full/max/0/default.jpg
 1896-berufe-277-032,möglich,1914,"Billharz, G.",,8.40,,ptt:P-260-1_1_1914:9935,e700d49d1b8,
 1896-berufe-277-039,wahrscheinlich,1911,"Amann, Jules",,,,ptt:P-260-1_1_1911:7488,e5c8d62b5f8,
 1896-berufe-277-043,wahrscheinlich,1911,"Buttin, L.",,36.20,,ptt:P-260-1_1_1911:7980,eb20b9ecbb2,
@@ -1155,7 +1155,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-berufe-350-009,nummer,1911,"Bobaing, les fils d'Henri",,9.92,992,ptt:P-260-1_1_1911:7785,e8fcbd64973,
 1907-berufe-350-024,nummer,1911,"Golay, Adolphe",,7.81,781,ptt:P-260-1_1_1911:8955,e5faad984f8,
 1907-berufe-350-032,nummer,1911,"Ledermann, Rodolphe",,17.49,1749,ptt:P-260-1_1_1911:9488,e87a4bd3648,
-1907-berufe-350-035,nummer,1911,"Martin, Louis et Cie",,7.15,715,ptt:P-260-1_1_1911:9644,ef72f6cbc46,
+1907-berufe-350-035,nummer,1911,"Martin, Louis et Cie",,7.15,715,ptt:P-260-1_1_1911:9644,e065a0352c4,
 1907-berufe-350-036,nummer,1911,"Menuiserie lausannoise, Aux Mousquines",,9.33,933,ptt:P-260-1_1_1911:9703,eb87728bd43,
 1907-berufe-350-044,nummer,1911,"Perrin, Louis",,5.94,594,ptt:P-260-1_1_1911:10072,e06f1ca3830,
 1907-berufe-350-045,nummer,1911,"Pettineroli, Ch.",,15.22,1522,ptt:P-260-1_1_1911:10091,eaa9b0184e7,
@@ -1787,7 +1787,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-berufe-383-041,nummer,1911,"Ewen, Miss",,9.48,948,ptt:P-260-1_1_1911:8702,ea0b9c4a5e1,
 1907-berufe-383-045,nummer,1911,"Gerber, Mme",,3.57,357,ptt:P-260-1_1_1911:8901,e1d99273b12,
 1907-berufe-383-046,nummer,1911,"Glas-Chollet, M. et Mme",,13.01,1301,ptt:P-260-1_1_1911:8941,edd511b264c,
-1907-berufe-383-047,nummer,1911,"Hæfliger, A.",,14.67,1467,ptt:P-260-1_1_1911:9096,e29c62aca6a,
+1907-berufe-383-047,nummer,1911,"Hæfliger, A.",,14.67,1467,ptt:P-260-1_1_1911:9096,e7bd8a6e37f,
 1907-berufe-383-048,nummer,1911,"Hahnemann, Paul",,9.06,906,ptt:P-260-1_1_1911:9100,e4d1182ea17,
 1907-berufe-383-050,nummer,1911,"Heubi, P.",,10.95,1095,ptt:P-260-1_1_1911:9155,eb53a8bbe6e,
 1907-berufe-383-051,nummer,1911,"Hubbé, Mlle",,2.89,289,ptt:P-260-1_1_1911:9237,e25a1ceb181,
@@ -1929,7 +1929,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-berufe-391-005,nummer,1911,"Dufour, Aug.",,8.01,801,ptt:P-260-1_1_1911:8605,e3c9e8eee61,
 1907-berufe-391-006,nummer,1911,"Dufour, Othmar",,8.38,838,ptt:P-260-1_1_1911:8607,ee9a222fc92,
 1907-berufe-391-007,nummer,1912,"Dusserre, C.",,15.85,1585,ptt:P-260-1_1_1912:9204,e8192805179,
-1907-berufe-391-010,nummer,1911,"Emery, L.",,11.08,1108,ptt:P-260-1_1_1911:8668,e6eab06cc1e,
+1907-berufe-391-010,nummer,1911,"Emery, L.",,11.08,1108,ptt:P-260-1_1_1911:8668,e548feee239,
 1907-berufe-391-011,nummer,1911,"Eperon, médecin-oculiste",,3.62,362,ptt:P-260-1_1_1911:8680,e94853266bd,
 1907-berufe-391-013,nummer,1911,"Gaillard, Emmanuel",,1.30,130,ptt:P-260-1_1_1911:8842,ef809d109fa,
 1907-berufe-391-017,wahrscheinlich,1911,"Gonin, J.",,14.42,1142,ptt:P-260-1_1_1911:8965,e0d249c975e,
@@ -2083,11 +2083,11 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-berufe-402-004,nummer,1911,"Belet, A.",,2.51,251,ptt:P-260-1_1_1911:7668,ec537474162,
 1907-berufe-402-005,nummer,1911,"Bugnion, Ed.",,1.69,169,ptt:P-260-1_1_1911:7927,e318a22a328,
 1907-berufe-402-006,nummer,1911,"Cuénoud, frères",,16.82,1682,ptt:P-260-1_1_1911:8412,ee9b39795f4,
-1907-berufe-402-008,nummer,1911,"Martin, Louis et Cie",,7.15,715,ptt:P-260-1_1_1911:9644,ef72f6cbc46,
+1907-berufe-402-008,nummer,1911,"Martin, Louis et Cie",,7.15,715,ptt:P-260-1_1_1911:9644,e065a0352c4,
 1907-berufe-402-009,nummer,1911,"Menétrey, Vincent",,3.00,300,ptt:P-260-1_1_1911:9699,e3ea5b67f05,
 1907-berufe-402-010,nummer,1911,"Pillionel, J. et A.",,12.59,1259,ptt:P-260-1_1_1911:10147,eef3953bad3,
 1907-berufe-402-012,wahrscheinlich,1914,"Wyssbrod-Mottaz, D.",,80.10,829,ptt:P-260-1_1_1914:15063,e729236d33c,
-1907-berufe-402-014,wahrscheinlich,1911,"Burnier, Emile",,,1776,ptt:P-260-1_1_1911:7958,e852eebbef8,
+1907-berufe-402-014,wahrscheinlich,1911,"Burnier, Emile",,,1776,ptt:P-260-1_1_1911:7958,eb4a6108421,
 1907-berufe-402-017,nummer,1911,"Imperiali, J.",,6.92,692,ptt:P-260-1_1_1911:9264,e6b61cc3655,
 1907-berufe-402-020,nummer,1911,"Négri et Uberti, sculpteurs",,19.87,1987,ptt:P-260-1_1_1911:9888,ed11cda471a,
 1907-berufe-402-026,nummer,1911,"Hercod, Robert",,17.75,1775,ptt:P-260-1_1_1911:9146,e763e338d0a,
@@ -2184,7 +2184,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-berufe-407-053,nummer,1911,"Bonnard, frères",,4.12,412,ptt:P-260-1_1_1911:7813,eaa120c80a7,
 1907-berufe-407-054,nummer,1911,"Faillettaz, frères",,8.03,803,ptt:P-260-1_1_1911:8715,edd23fd1da2,
 1907-berufe-407-055,nummer,1911,"Giroud et Barbey, linoleum",,20.40,2040,ptt:P-260-1_1_1911:8934,e93f79d2b65,
-1907-berufe-407-056,nummer,1911,"Gross, Henri",,14.92,1492,ptt:P-260-1_1_1911:9037,ee6b252ced8,
+1907-berufe-407-056,nummer,1911,"Gross, Henri",,14.92,1492,ptt:P-260-1_1_1911:9037,e4d93df5d1a,
 1907-berufe-407-058,nummer,1911,"Welti, Jean",,15.61,1561,ptt:P-260-1_1_1911:11017,ec866beb0b9,
 1907-berufe-407-064,nummer,1911,"Bonnard, frères",,4.12,412,ptt:P-260-1_1_1911:7813,eaa120c80a7,
 1907-berufe-407-065,name,1911,"Dodille, Th.",,8.34,835,ptt:P-260-1_1_1911:8559,e774148e22d,
@@ -2483,8 +2483,8 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1896-einwohner-180-070,wahrscheinlich,1911,"Rossier, Guillaume",,10.08,,ptt:P-260-1_1_1911:10381,e6383e5140a,
 1896-einwohner-180-080,sicher,1890,"Rossier, H.","Petit-Chêne, 2",,,ptt:P-260-1_Geneve_Lausanne_1890:2342,e11aa6eb097,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0071.jp2/full/max/0/default.jpg
 1896-einwohner-181-003,wahrscheinlich,1911,"Rossier-Terry, E.",,8.91,,ptt:P-260-1_1_1911:10385,e2ae9c70ade,
-1896-einwohner-181-082,sicher,1911,"Rouge, F.",,1.72,,ptt:P-260-1_1_1911:10394,e71dc3e8a8f,
-1896-einwohner-182-002,sicher,1911,"Rouge, F.",,1.72,,ptt:P-260-1_1_1911:10394,e71dc3e8a8f,
+1896-einwohner-181-082,sicher,1911,"Rouge, F.",,1.72,,ptt:P-260-1_1_1911:10394,e5999e96dae,
+1896-einwohner-182-002,sicher,1911,"Rouge, F.",,1.72,,ptt:P-260-1_1_1911:10394,e5999e96dae,
 1896-einwohner-182-077,wahrscheinlich,1911,"Roux, César",,6.52,,ptt:P-260-1_1_1911:10401,ef79c9f09c7,
 1896-einwohner-188-004,wahrscheinlich,1911,"Schmidhauser, Ch.",,8.56,,ptt:P-260-1_1_1911:10470,ef0bfc30c33,
 1896-einwohner-191-016,wahrscheinlich,1890,"Secretan, H.","Rue de Bourg, 32; Villa Paleyres",316/463,,ptt:P-260-1_Geneve_Lausanne_1890:2363,e0d0fcf5132,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0071.jp2/full/max/0/default.jpg
@@ -2727,8 +2727,8 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-einwohner-063-086,nummer,1911,"Burnens et Sudheimer, mercerie en gros",,13.79,1379,ptt:P-260-1_1_1911:7954,e36c210e0ad,
 1907-einwohner-064-005,nummer,1911,"Burnens et Sudheimer, mercerie en gros",,13.79,1379,ptt:P-260-1_1_1911:7954,e36c210e0ad,
 1907-einwohner-064-013,nummer,1911,"Burnier, Ed.",,15.41,1541,ptt:P-260-1_1_1911:7956,ed0d8cbba97,
-1907-einwohner-064-028,nummer,1911,"Burnier-Carrard, L.",,15.56,1556,ptt:P-260-1_1_1911:7962,e5e1e83d2e1,
-1907-einwohner-064-035,wahrscheinlich,1911,"Burnier, Emile",,,1776,ptt:P-260-1_1_1911:7958,e852eebbef8,
+1907-einwohner-064-028,nummer,1911,"Burnier-Carrard, L.",,15.56,1556,ptt:P-260-1_1_1911:7962,e49ac4fd878,
+1907-einwohner-064-035,wahrscheinlich,1911,"Burnier, Emile",,,1776,ptt:P-260-1_1_1911:7958,eb4a6108421,
 1907-einwohner-064-045,nummer,1911,"Burnier, Charles",,6.04,604,ptt:P-260-1_1_1911:7955,ea53439feeb,
 1907-einwohner-064-070,wahrscheinlich,1911,"Bury, Adrien",,25.80,733,ptt:P-260-1_1_1911:7964,eed27133a7c,
 1907-einwohner-064-073,nummer,1911,"Buscaglia frères et Guippone, menuisiers",,21.58,2158,ptt:P-260-1_1_1911:7966,efe303747e0,
@@ -2806,7 +2806,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-einwohner-076-015,nummer,1911,"Chavannes, Julien",,8.67,867,ptt:P-260-1_1_1911:8214,e8bf4719363,
 1907-einwohner-076-016,möglich,1890,Chavannes-Burnat,La Paix,,1071,ptt:P-260-1_Geneve_Lausanne_1890:1960,e2c18d356c9,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Genève_Lausanne_1890_0060.jp2/full/max/0/default.jpg
 1907-einwohner-076-017,wahrscheinlich,1911,"Chavannes, Emile-F.",,,,ptt:P-260-1_1_1911:8209,e342e891309,
-1907-einwohner-076-018,nummer,1911,"Chavannes, Ernest",,19.37,1937,ptt:P-260-1_1_1911:8212,e1180afa22c,
+1907-einwohner-076-018,nummer,1911,"Chavannes, Ernest",,19.37,1937,ptt:P-260-1_1_1911:8212,e0a4fe6b441,
 1907-einwohner-076-019,nummer,1911,"Chavannes-Hay, Edmond",,11.03,1103,ptt:P-260-1_1_1911:8216,e39e98aafe6,
 1907-einwohner-076-020,nummer,1911,"Chavannes, docteur",,7.44,744,ptt:P-260-1_1_1911:8208,e1a5bb66219,
 1907-einwohner-076-022,nummer,1911,"Chavannes et Cie, banquiers",,4.49,449,ptt:P-260-1_1_1911:8217,ed9b4d91106,
@@ -3015,7 +3015,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-einwohner-112-046,wahrscheinlich,1911,"Ecoffey, Alf.",,,1429,ptt:P-260-1_1_1911:8646,ec34a63b339,
 1907-einwohner-113-012,nummer,1911,"Ehret, Alb.",,7.78,778,ptt:P-260-1_1_1911:8661,e6bd7f33b94,
 1907-einwohner-113-029,nummer,1911,"Elikann, Maurice",,17.70,1770,ptt:P-260-1_1_1911:8667,e363f285a42,
-1907-einwohner-113-065,nummer,1911,"Emery, L.",,11.08,1108,ptt:P-260-1_1_1911:8668,e6eab06cc1e,
+1907-einwohner-113-065,nummer,1911,"Emery, L.",,11.08,1108,ptt:P-260-1_1_1911:8668,e548feee239,
 1907-einwohner-113-067,nummer,1912,"Emery, Samuel",,19.88,1988,ptt:P-260-1_1_1912:9249,e71e1a693d4,
 1907-einwohner-113-080,nummer,1911,"Emery-Veillard, Aug.",,19.90,1990,ptt:P-260-1_1_1911:8673,e76bed86386,
 1907-einwohner-114-001,nummer,1911,"Engel, Rod.",,18.35,1835,ptt:P-260-1_1_1911:8675,e5cc0a497de,
@@ -3170,10 +3170,10 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-einwohner-143-009,nummer,1911,"Grosch et Greiff, négociants",,18.13,1813,ptt:P-260-1_1_1911:9027,eb38983eedb,
 1907-einwohner-143-022,nummer,1911,"Grosjean, L.-M.",,1.56,156,ptt:P-260-1_1_1911:9028,ebe9b4c578e,
 1907-einwohner-143-024,nummer,1911,"Gross, Ch.",,7.73,773,ptt:P-260-1_1_1911:9032,e67478b60c4,
-1907-einwohner-143-028,wahrscheinlich,1911,"Gross, Henri",,14.92,2076,ptt:P-260-1_1_1911:9037,ee6b252ced8,
+1907-einwohner-143-028,wahrscheinlich,1911,"Gross, Henri",,14.92,2076,ptt:P-260-1_1_1911:9037,e4d93df5d1a,
 1907-einwohner-143-029,nummer,1911,"Gross, Henri",,10.06,1006,ptt:P-260-1_1_1911:9036,ee6b252ced8,
 1907-einwohner-143-030,nummer,1912,"Gross, A.",,16.94,1694,ptt:P-260-1_1_1912:9608,efe2e6f2b62,
-1907-einwohner-143-031,nummer,1911,"Gross, Henri",,14.92,1492,ptt:P-260-1_1_1911:9037,ee6b252ced8,
+1907-einwohner-143-031,nummer,1911,"Gross, Henri",,14.92,1492,ptt:P-260-1_1_1911:9037,e4d93df5d1a,
 1907-einwohner-143-034,nummer,1912,"Gross, A.",,16.94,1694,ptt:P-260-1_1_1912:9608,efe2e6f2b62,
 1907-einwohner-143-039,wahrscheinlich,1913,"Grossi-Viret, A.",,9.43,943,ptt:P-260-1_1_1913:10605,e7790ce111a,
 1907-einwohner-143-068,nummer,1911,"Gruber, Antoine",,14.01,1401,ptt:P-260-1_1_1911:9038,ed7977b276f,
@@ -3197,7 +3197,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-einwohner-147-066,nummer,1911,"Gyr, Henri",,9.56,956,ptt:P-260-1_1_1911:9092,edd346eaa98,
 1907-einwohner-148-018,nummer,1911,"Haasenstein et Vogler, agence de publicité",,5.66,566,ptt:P-260-1_1_1911:9094,eff532121d7,
 1907-einwohner-148-037,nummer,1911,"Hæfeli, G.",,16.83,1683,ptt:P-260-1_1_1911:9095,e54090b3716,
-1907-einwohner-148-040,nummer,1911,"Hæfliger, A.",,14.67,1467,ptt:P-260-1_1_1911:9096,e29c62aca6a,
+1907-einwohner-148-040,nummer,1911,"Hæfliger, A.",,14.67,1467,ptt:P-260-1_1_1911:9096,e7bd8a6e37f,
 1907-einwohner-148-071,nummer,1911,"Hahnemann, Paul",,9.06,906,ptt:P-260-1_1_1911:9100,e4d1182ea17,
 1907-einwohner-148-075,nummer,1912,"Halbach, A.",,2.39,239,ptt:P-260-1_1_1912:9677,eaf43b5dae3,
 1907-einwohner-149-009,wahrscheinlich,1911,"Haldy, Alfr.",,15.10,937,ptt:P-260-1_1_1911:9104,e5b9727e651,
@@ -3382,10 +3382,10 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-einwohner-187-051,nummer,1911,"Marsens, M.",,12.97,1297,ptt:P-260-1_1_1911:9638,e1fb086def0,
 1907-einwohner-188-069,nummer,1911,"Martin, John",,18.19,1819,ptt:P-260-1_1_1911:9645,ee4700329c5,
 1907-einwohner-188-077,wahrscheinlich,1911,"Martin, Jean",,23.53,727,ptt:P-260-1_1_1911:9642,e9efdf623c9,
-1907-einwohner-188-094,nummer,1911,"Martin, Louis et Cie",,7.15,715,ptt:P-260-1_1_1911:9644,ef72f6cbc46,
+1907-einwohner-188-094,nummer,1911,"Martin, Louis et Cie",,7.15,715,ptt:P-260-1_1_1911:9644,e065a0352c4,
 1907-einwohner-189-021,sicher,1911,"Martin-Rochat, L.",,39.48,473,ptt:P-260-1_1_1911:9648,e15f96e5aad,
 1907-einwohner-189-027,nummer,1911,"Martin, W.",,17.27,1727,ptt:P-260-1_1_1911:9647,ef7a83b5ed5,
-1907-einwohner-189-029,wahrscheinlich,1911,"Martin, Louis et Cie",,7.15,1479,ptt:P-260-1_1_1911:9644,ef72f6cbc46,
+1907-einwohner-189-029,wahrscheinlich,1911,"Martin, Louis et Cie",,7.15,1479,ptt:P-260-1_1_1911:9644,e065a0352c4,
 1907-einwohner-189-031,nummer,1911,"Martin, Henri et Cie",,3.10,310,ptt:P-260-1_1_1911:9646,e17af1beb08,
 1907-einwohner-189-032,nummer,1911,"Martin, Henri et Cie",,3.10,310,ptt:P-260-1_1_1911:9646,e17af1beb08,
 1907-einwohner-189-038,nummer,1911,"Martinella, Jacques",,2.01,201,ptt:P-260-1_1_1911:9649,eaef8273cde,
@@ -3534,7 +3534,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-einwohner-217-083,nummer,1911,"Pache-Varidel et Bron, imprimerie",,13.17,1317,ptt:P-260-1_1_1911:9977,e1c6423a159,
 1907-einwohner-217-086,nummer,1911,"Pache, imprimeur",,5.99,599,ptt:P-260-1_1_1911:9969,eb8d9dc31cd,
 1907-einwohner-217-087,nummer,1911,"Pache-Varidel et Bron, imprimerie",,13.17,1317,ptt:P-260-1_1_1911:9977,e1c6423a159,
-1907-einwohner-218-066,nummer,1911,"Pahud, Alf.",,13.04,1304,ptt:P-260-1_1_1911:9984,ee17bc71a18,
+1907-einwohner-218-066,nummer,1911,"Pahud, Alf.",,13.04,1304,ptt:P-260-1_1_1911:9984,eefb378dbb9,
 1907-einwohner-218-080,sicher,1912,"Palaz, A.",,3.22,981,ptt:P-260-1_1_1912:10585,e265a0fd8a3,
 1907-einwohner-219-025,nummer,1911,"Pamblanc, Louis",,8.31,831,ptt:P-260-1_1_1911:9990,eaef39dc1e4,
 1907-einwohner-219-060,nummer,1911,"Panchaud, Emile",,16.84,1684,ptt:P-260-1_1_1911:9992,ef57fa8e5a4,
@@ -3549,7 +3549,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-einwohner-222-004,nummer,1911,"Payot, Mme Vve",,3.58,358,ptt:P-260-1_1_1911:10016,e628fda9627,
 1907-einwohner-222-009,nummer,1911,"Payot, Ed.",,21.40,2140,ptt:P-260-1_1_1911:10017,ed7ec62c420,
 1907-einwohner-222-012,nummer,1911,"Payot et Cie, libraire",,4.23,423,ptt:P-260-1_1_1911:10020,e153372aea6,
-1907-einwohner-222-025,nummer,1911,"Péclard-Gleyre, U.",,12.90,1290,ptt:P-260-1_1_1911:10023,ea7fa7e9c37,
+1907-einwohner-222-025,nummer,1911,"Péclard-Gleyre, U.",,12.90,1290,ptt:P-260-1_1_1911:10023,e337a080d7d,
 1907-einwohner-222-033,nummer,1911,"Pedroli, entr. de tr. de mosaïque",,19.21,1921,ptt:P-260-1_1_1911:10024,e3028f210bd,
 1907-einwohner-222-039,nummer,1911,"Pegurri, Massena",,12.68,1268,ptt:P-260-1_1_1911:10025,e57d1c06d68,
 1907-einwohner-222-062,nummer,1911,"Pelet, Henriette",,2.69,269,ptt:P-260-1_1_1911:10026,e29f6c9dd83,
@@ -3688,7 +3688,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-einwohner-250-013,nummer,1911,"Rossier-Terry, E.",,8.91,891,ptt:P-260-1_1_1911:10385,e2ae9c70ade,
 1907-einwohner-250-016,nummer,1911,"Rossier, Henri",,3.03,303,ptt:P-260-1_1_1911:10383,e6101ace387,
 1907-einwohner-250-046,nummer,1911,"Rothacher, Ernest",,4.75,475,ptt:P-260-1_1_1911:10389,ed5b4a67ff7,
-1907-einwohner-251-028,nummer,1911,"Rouge, F.",,1.72,172,ptt:P-260-1_1_1911:10394,e71dc3e8a8f,
+1907-einwohner-251-028,nummer,1911,"Rouge, F.",,1.72,172,ptt:P-260-1_1_1911:10394,e5999e96dae,
 1907-einwohner-251-039,nummer,1911,"Rouge, François",,16.54,1654,ptt:P-260-1_1_1911:10395,e98c9d96baf,
 1907-einwohner-251-051,nummer,1911,"Rouge, architecte",,3.72,372,ptt:P-260-1_1_1911:10392,e48e8358413,
 1907-einwohner-251-054,nummer,1911,"Rouge, F.",,6.43,643,ptt:P-260-1_1_1911:10393,ed57e2abf9a,
@@ -3984,7 +3984,7 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-gemeinden-674-088,wahrscheinlich,1912,"Mandrin, Alf.",,32,,ptt:P-260-1_1_1912:11850,e31874f686d,
 1907-gemeinden-674-099,sicher,1911,"Körner, Paul",,46,,ptt:P-260-1_1_1911:11163,ef25f774708,
 1907-gemeinden-675-006,wahrscheinlich,1911,"Cordey, P.",,7,,ptt:P-260-1_1_1911:11124,edf2e8a35a2,
-1907-gemeinden-675-010,wahrscheinlich,1911,"Tauxe, Marc",,63,,ptt:P-260-1_1_1911:11201,efc7a09d9d2,
+1907-gemeinden-675-010,wahrscheinlich,1911,"Tauxe, Marc",,63,,ptt:P-260-1_1_1911:11201,e2d041e9964,
 1907-gemeinden-675-029,wahrscheinlich,1911,"Deslex, P.",,13,,ptt:P-260-1_1_1911:11130,e1a635da324,
 1907-gemeinden-675-030,möglich,1911,"Dutoit, vétérinaire",,79,,ptt:P-260-1_1_1911:11135,eac02251375,
 1907-gemeinden-675-039,sicher,1911,"Zwahlen, Alfred",,39,,ptt:P-260-1_1_1911:11207,e6f5c5442b9,
@@ -4039,12 +4039,12 @@ entry_id,how,ptt_year,ptt_name,ptt_street,ptt_phone,ab_phone,ptt_id,entity_id,im
 1907-gemeinden-689-030,wahrscheinlich,1911,"Falconnier, Henri",,39,,ptt:P-260-1_1_1911:11287,eda50bd691c,
 1907-gemeinden-689-031,wahrscheinlich,1911,"Falconnier, Henri",,39,,ptt:P-260-1_1_1911:11287,eda50bd691c,
 1907-gemeinden-699-033,wahrscheinlich,1908,"Treyvaud, Arthur",route de Morat,,,ptt:P-260-1_Fribourg_1908:34,ed28667392d,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Fribourg_1908_0033.jp2/full/max/0/default.jpg
-1907-gemeinden-700-023,möglich,1905,Druey-Epars,Place du Casino,,,ptt:P-260-1_Fribourg_1905:20,ebd60c68d69,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Fribourg_1905_0018.jp2/full/max/0/default.jpg
+1907-gemeinden-700-023,wahrscheinlich,1893,"Druey, Emile",Epars,,,ptt:P-260-1_Fribourg_1893:2,ec2ecdc8940,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Fribourg_1893_0003.jp2/full/max/0/default.jpg
 1907-gemeinden-700-039,wahrscheinlich,1908,"Spinedi, Paul",Rue Centrale,,,ptt:P-260-1_Fribourg_1908:33,e2aaeff5b1c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Fribourg_1908_0033.jp2/full/max/0/default.jpg
 1907-gemeinden-700-064,wahrscheinlich,1901,"Bürgi, Fr.",,,,ptt:P-260-1_Fribourg_1901:1012,ebad9bb649c,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Fribourg_1901_0068.jp2/full/max/0/default.jpg
 1907-gemeinden-700-099,wahrscheinlich,1908,"Jomini, A.",Pré Fleuri,,,ptt:P-260-1_Fribourg_1908:25,e9b8e4ae8f4,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Fribourg_1908_0033.jp2/full/max/0/default.jpg
 1907-gemeinden-700-118,wahrscheinlich,1905,"Monney, Alfred",Grand'rue,,,ptt:P-260-1_Fribourg_1905:29,e8abaeb528b,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Fribourg_1905_0018.jp2/full/max/0/default.jpg
-1907-gemeinden-700-137,möglich,1908,Hermann,Grand'rue,,,ptt:P-260-1_Fribourg_1908:21,e95a9f64c84,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Fribourg_1908_0033.jp2/full/max/0/default.jpg
+1907-gemeinden-700-137,möglich,1908,Hermann,Grand'rue,,,ptt:P-260-1_Fribourg_1908:21,e7ba0e0d0e2,https://iiif.ptt-archiv.ch/iiif/3/P-260-1_Fribourg_1908_0033.jp2/full/max/0/default.jpg
 1907-gemeinden-705-082,wahrscheinlich,1911,"Savary, H.",,29,,ptt:P-260-1_1_1911:14241,e0040fed76e,
 1907-gemeinden-705-101,wahrscheinlich,1911,"Bloch, Ch.",,17,,ptt:P-260-1_1_1911:14226,e22de8d3df1,
 1907-gemeinden-705-105,name,1912,"Wallach-Bloch, Arthur",,33,,ptt:P-260-1_1_1912:15213,e8c3c76f2f9,

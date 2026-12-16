@@ -59,7 +59,7 @@ LABELS = {"entry_id": "ID", "volume": "Vol.", "page": "Page", "surname": "Nom", 
           "origin_raw": "Complément", "street_raw": "Rue", "building_no": "N°", "phone_flag": "Tél.",
           "entry_type": "Type", "parse_confidence": "Confiance", "qa_flags": "Indices", "heading": "Rubrique",
           "text": "Ligne lue", "municipality": "Commune", "telefon": "Annuaire téléphonique",
-          "other_volume": "Autre volume", "authority": "Notices d'autorité (non vérifiées)", "zeitreise": "Carte d'époque",
+          "other_volume": "Autre volume", "authority": "Notices d'autorité", "zeitreise": "Carte d'époque",
           "house_name": "Maison", "owner_text": "Propriétaire (ligne de la maison)", "role": "Rôle",
           "marks": "Locaux (M., Ap., At., B.)", "gerant": "Gérant", "street_head": "Titre de rue imprimé",
           "nos": "Numéros", "street_name": "Nom de rue", "street_type": "Type de voie", "street_label": "Rue (complète)",
@@ -322,7 +322,7 @@ __CITYBAR__
         <h2>Liens</h2>
         <ul>
           <li><b>Autre volume :</b> __NOTHER__ entrées sont reliées automatiquement à la même personne dans l'autre volume (même nom, prénom compatible, puis profession, rue, nom d'alliance) ; les cas ambigus restent ouverts.</li>
-          <li><b>Notices d'autorité :</b> __NAUTH__ entrées ont un candidat <b>non vérifié</b> du Dictionnaire historique de la Suisse (DHS) ou de Wikidata (personne liée à Lausanne, vivante l'année du volume, nom et prénom compatibles, profession conforme ou nom rare).</li>
+          <li><b>Notices d'autorité :</b> __NAUTHOK__ entrées sont liées à une personne du Dictionnaire historique de la Suisse (DHS), de Wikidata et de la GND, chaque lien <b>vérifié</b> à la main (à l'article du DHS s'il existe : conjoint, profession, lieu, années) ; __NAUTH__ autres ont un candidat <b>non vérifié</b> (personne liée à Lausanne, vivante l'année du volume, nom et prénom compatibles, profession conforme ou nom rare).</li>
           <li><b>Carte d'époque :</b> lien vers la carte Siegfried de l'année (swisstopo, voyage dans le temps) à la rue (position OpenStreetMap), sinon au centre-ville. Voir aussi la <a href="karte.html">carte</a> de toutes les entrées.</li>
         </ul>
         <h2>Images des pages</h2>
@@ -355,7 +355,7 @@ __FSPANEL__
   <button class="btn" id="clear">Effacer les signalements</button>
   <span class="sub">Ensuite : <code>python scripts/91_merge_flags.py &lt;fichier.csv&gt;</code> et commit.</span>
 </div>
-<p class="legend"><b>Page</b> = numéro d'image, le lien ouvre la page chez Scriptorium · cliquer sur une <b>rue</b> filtre · <b>Confiance</b> : high = rien de suspect, medium = un indice invite à vérifier · <b>Indices</b> : survoler pour l'explication · <b>☏</b> = téléphone indiqué · <b>Annuaire</b> : entrée correspondante dans l'annuaire des PTT, lien vers la personne chez Vernetzte Schweiz et vers l'image de la page ; « numéro » = même numéro et même nom, « nom » = seule personne de ce nom et prénom, sinon le degré du lien de Vernetzte Schweiz · <b>Autre volume</b> : la même personne dans l'autre volume (automatique) · <b>Notices</b> : candidats non vérifiés du DHS et de Wikidata · <b>Carte d'époque</b> : carte Siegfried de l'année chez swisstopo · <b>✓</b> = déjà annoncé</p>
+<p class="legend"><b>Page</b> = numéro d'image, le lien ouvre la page chez Scriptorium · cliquer sur une <b>rue</b> filtre · <b>Confiance</b> : high = rien de suspect, medium = un indice invite à vérifier · <b>Indices</b> : survoler pour l'explication · <b>☏</b> = téléphone indiqué · <b>Annuaire</b> : entrée correspondante dans l'annuaire des PTT, lien vers la personne chez Vernetzte Schweiz et vers l'image de la page ; « numéro » = même numéro et même nom, « nom » = seule personne de ce nom et prénom, sinon le degré du lien de Vernetzte Schweiz · <b>Autre volume</b> : la même personne dans l'autre volume (automatique) · <b>Notices</b> : personnes du DHS et de Wikidata, « vérifié » = contrôlé à la main · <b>Carte d'époque</b> : carte Siegfried de l'année chez swisstopo · <b>✓</b> = déjà annoncé</p>
 <div class="wrap"><table id="t"><thead></thead><tbody></tbody></table><div class="loading" id="loading" hidden>Chargement du volume …</div><button class="more" id="more" hidden>afficher plus de lignes</button></div>
 <footer>Données CC0 1.0 · code MIT · images : Scriptorium, BCU Lausanne · source pour <a href="https://thodel.github.io/vernetzte-schweiz/">Vernetzte Schweiz 1860–1914</a></footer>
 <div id="toast" hidden></div>
@@ -417,7 +417,7 @@ function cell(col, v, r) {
     const links = [hls ? `<a href="https://hls-dhs-dss.ch/fr/articles/${esc(hls)}/" target="_blank" rel="noopener">DHS</a>` : '',
       qid ? `<a href="https://www.wikidata.org/wiki/${esc(qid)}" target="_blank" rel="noopener">Wikidata</a>` : '',
       gnd ? `<a href="https://d-nb.info/gnd/${esc(gnd)}" target="_blank" rel="noopener">GND</a>` : ''].filter(Boolean).join(' · ');
-    return `<td class="wide" title="${esc(field + (note ? ' · ' + note : ''))}">${esc(label)} <small>${esc(life)}</small> · ${links} <span class="pill ${tier === 'wahrscheinlich' ? 'high' : 'medium'}" title="candidat non vérifié">${esc(TIER[tier] || tier)}</span></td>`;
+    return `<td class="wide" title="${esc(field + (note && tier !== 'geprüft' ? ' · ' + note : ''))}">${esc(label)} <small>${esc(life)}</small> · ${links} <span class="pill ${tier === 'geprüft' ? 'high' : 'medium'}" title="${tier === 'geprüft' ? 'contrôlé à la main' : 'candidat non vérifié'}">${tier === 'geprüft' ? (note.startsWith('plausibel') ? 'vérifié : plausible' : 'vérifié') : esc(TIER[tier] || tier) + ', non vérifié'}</span></td>`;
   }
   if (col === 'zeitreise') {
     const g = GEO[muniOf(r) + '|' + r[META.tabs[tab].cols.indexOf('street_key')]] || GEO[muniOf(r) + '|'];
@@ -589,7 +589,8 @@ def main() -> None:
             .replace("__QA__", json.dumps(QA, ensure_ascii=False))
             .replace("__GEO__", json.dumps(GEO, ensure_ascii=False, separators=(",", ":")))
             .replace("__NOTHER__", f"{len(OTHER):,}".replace(",", "\u202f"))
-            .replace("__NAUTH__", f"{len(AUTH):,}".replace(",", "\u202f"))
+            .replace("__NAUTHOK__", str(n_ok := sum(v.startswith("geprüft|") for v in AUTH.values())))
+            .replace("__NAUTH__", str(len(AUTH) - n_ok))
             .replace("__REASONS__", json.dumps(REASONS, ensure_ascii=False))
             .replace("__REPORTED__", json.dumps(reported, ensure_ascii=False))
             .replace("__N1896__", fmt(n["einwohner"]["1896"])).replace("__N1907__", fmt(n["einwohner"]["1907"]))

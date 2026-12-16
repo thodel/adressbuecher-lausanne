@@ -85,7 +85,8 @@ def links_of(r: dict, vol: str) -> tuple[list, list]:
     auth = r.get("authority", "")
     if auth:
         tier, label, life, hls, qid, gnd, field, note = (auth.split("|") + [""] * 8)[:8]
-        cand = f"candidat {TIER.get(tier, tier)}, non vérifié"
+        cand = (("vérifié : plausible" if note.startswith("plausibel") else "vérifié") if tier == "geprüft"
+                else f"candidat {TIER.get(tier, tier)}, non vérifié")
         if qid:
             links.append(["wd", label or qid, f"https://www.wikidata.org/wiki/{qid}", f"{life} · Wikidata · {cand}"])
         if hls:

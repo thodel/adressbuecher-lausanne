@@ -1,343 +1,556 @@
 entry_id,tier,label,life,hls_id,qid,gnd,field,source,note
-1896-berufe-219-011,möglich,Henri Fivaz,1859–1937,030595,Q136632779,1080537457,Wirtschaft und Beruf,hls,
-1896-berufe-222-046,wahrscheinlich,Francis Isoz,1856–1910,029113,Q3081504,1046578197,Bildung und Wissenschaft|Wirtschaft und Beruf|architecte,hls,
-1896-berufe-223-022,wahrscheinlich,John Berney,1820–1917,004267,Q94824275,1053308213,Politik|avocat ou avocate,hls,
-1896-berufe-223-034,wahrscheinlich,Paul Cérésole,1832–1905,004287,Q641957,116480238,Politik|Wirtschaft und Beruf|avocat ou avocate,hls,
-1896-berufe-223-037,wahrscheinlich,Robert Cossy,1861–1920,004297,Q2156773,1053628471,Politik|Politiker,hls,
-1896-berufe-223-038,wahrscheinlich,Ernest Decollogny,1857–1896,004303,Q96299676,1053634277,Politik|personnalité politique,hls,
-1896-berufe-223-039,möglich,Camille Decoppet,1862–1925,004304,Q205255,1053634307,Politik,hls,
-1896-berufe-223-058,wahrscheinlich,Marc Morel,1843–1931,004342,Q18414741,1047355035,Politik|Wirtschaft und Beruf|Politiker,hls,
-1896-berufe-223-065,wahrscheinlich,André Schnetzler,1855–1911,008041,Q2652723,104430846X,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Politiker,hls,
-1896-berufe-223-067,wahrscheinlich,Edouard Secretan,1848–1917,004365,Q3580032,121534472,Politik|Wirtschaft und Beruf|Politiker,hls,
-1896-berufe-223-069,wahrscheinlich,Charles Soldan,1855–1900,004863,Q55682691,1054262128,Bildung und Wissenschaft|Politik|Jurist,hls,
-1896-berufe-223-073,wahrscheinlich,Ferdinand Virieux,1855–1924,004864,Q96411180,1054265275,Politik|Wirtschaft und Beruf,hls,
-1896-berufe-223-078,wahrscheinlich,Sidney Schopfer,1862–1938,004898,Q99305228,105426127X,Politik|Wirtschaft und Beruf|Politiker,wikidata,
-1896-berufe-224-002,möglich,Henri Stilling,1853–1911,014654,Q1598968,117259543,Bildung und Wissenschaft|Wirtschaft und Beruf|Lecturer,hls,
-1896-berufe-236-031,möglich,Henri Stilling,1853–1911,014654,Q1598968,117259543,Bildung und Wissenschaft|Wirtschaft und Beruf|Lecturer,hls,
-1896-berufe-257-039,möglich,Paul Allenspach,1854–1930,015213,Q96344518,1052911153,Wirtschaft und Beruf|Lehrer,hls,
-1896-berufe-257-055,möglich,Joseph Bobst,1862–1935,030780,Q3184620,1080381082,Wirtschaft und Beruf|Drucker,hls,
-1896-berufe-258-018,wahrscheinlich,Louis Gonin,1827–1898,031362,Q78062674,1070598976,Wirtschaft und Beruf|ingénieur ou ingénieure,hls,
-1896-berufe-258-040,wahrscheinlich,Robert Rychner,1851–1922,030759,Q78070543,1081161434,Wirtschaft und Beruf,hls,
-1896-berufe-260-031,wahrscheinlich,Aloys Fauquez,1859–1901,015238,Q17305565,1053679734,Politik|Soziale Bewegungen|Politiker,hls,
-1896-berufe-266-024,wahrscheinlich,Louis Bourget,1856–1913,014300,Q3261336,117623199,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1896-berufe-266-031,wahrscheinlich,Paul Demiéville,1855–1947,014334,Q2059261,1064720064,Bildung und Wissenschaft|Wirtschaft und Beruf|Hochschullehrer,hls,
-1896-berufe-266-032,wahrscheinlich,Emile Dind,1855–1932,004312,Q275048,1047609002,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Arzt,hls,
-1896-berufe-266-037,möglich,Marc Dufour,1843–1910,014341,Q121859,117660620,Bildung und Wissenschaft|Wirtschaft und Beruf|personnalité politique,hls,
-1896-berufe-267-013,wahrscheinlich,Oscar Rapin,1847–1902,014588,Q2032909,1047891190,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1896-berufe-267-017,wahrscheinlich,César Roux,1857–1934,014606,Q118027,117597899,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1896-berufe-267-022,wahrscheinlich,Louis Secretan,1852–1902,014636,Q109810765,140514678,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1896-berufe-272-056,wahrscheinlich,Jean Bryner,1816–1905,,Q21458626,1089464797,enseignant ou enseignante,wikidata,
-1896-berufe-275-028,möglich,Henri Blanc,1859–1930,028780,Q3130690,117605875,Bildung und Wissenschaft|conservateur ou conservatrice de musée,hls,
-1896-berufe-276-001,wahrscheinlich,Gustave Brocher,1850–1931,,Q18011996,1089358598,Schriftsteller,wikidata,
-1896-berufe-277-039,möglich,Jean Jules Amann,1859–1939,043149,Q21505154,139593446,Bildung und Wissenschaft|pharmacien ou pharmacienne,wikidata,
-1896-berufe-285-034,wahrscheinlich,Samuel Cuénoud,1838–1912,004300,Q2218099,1053633408,Politik|personnalité politique,hls,
-1896-einwohner-017-020,wahrscheinlich,Paul Allenspach,1854–1930,015213,Q96344518,1052911153,Wirtschaft und Beruf|Lehrer,hls,
-1896-einwohner-028-004,wahrscheinlich,John Berney,1820–1917,004267,Q94824275,1053308213,Politik|avocat ou avocate,hls,
-1896-einwohner-029-005,wahrscheinlich,Charles Bessières,1826–1901,030705,Q2958546,1080376364,Wirtschaft und Beruf|banquier,hls,
-1896-einwohner-029-066,möglich,Louis Bezencenet,1843–1922,029103,Q3261264,1046108697,Wirtschaft und Beruf|Architekt,hls,
-1896-einwohner-029-068,möglich,Louis Bezencenet,1843–1922,029103,Q3261264,1046108697,Wirtschaft und Beruf|Architekt,hls,
-1896-einwohner-032-062,möglich,Henri Blanc,1859–1930,028780,Q3130690,117605875,Bildung und Wissenschaft|conservateur ou conservatrice de musée,hls,
-1896-einwohner-035-006,wahrscheinlich,Joseph Bobst,1862–1935,030780,Q3184620,1080381082,Wirtschaft und Beruf|Drucker,hls,
-1896-einwohner-036-035,wahrscheinlich,Arnold Bonard,1860–1944,,Q2863343,1337317691,journaliste,wikidata,
-1896-einwohner-040-041,wahrscheinlich,Jules Bovon,1852–1904,011057,Q54857360,1080092641,Bildung und Wissenschaft|Religion|pasteur,hls,
-1896-einwohner-041-058,wahrscheinlich,Philippe Bridel,1852–1936,011060,Q94902841,116495960,Bildung und Wissenschaft|Religion|pasteur,hls,
-1896-einwohner-041-076,wahrscheinlich,Gustave Brocher,1850–1931,,Q18011996,1089358598,Schriftsteller,wikidata,
-1896-einwohner-042-029,wahrscheinlich,Jean Broye,1828–1899,043780,Q1692740,1048587452,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Richter,hls,
-1896-einwohner-043-023,wahrscheinlich,Jean Bryner,1816–1905,,Q21458626,1089464797,enseignant ou enseignante,wikidata,
-1896-einwohner-043-092,wahrscheinlich,Charles-Juste Bugnion,1811–1897,030709,Q2958175,108046171X,Wirtschaft und Beruf|banquier,wikidata,
-1896-einwohner-045-042,wahrscheinlich,Charles Burnens,1870–1944,030697,Q96281217,1080461884,Wirtschaft und Beruf,hls,
-1896-einwohner-046-044,wahrscheinlich,Marie Butts,1870–1953,,Q33026838,1347232931,Schriftsteller,wikidata,
-1896-einwohner-049-009,wahrscheinlich,Paul Cérésole,1832–1905,004287,Q641957,116480238,Politik|Wirtschaft und Beruf|avocat ou avocate,hls,
-1896-einwohner-057-068,wahrscheinlich,Ernest Combe,1846–1900,010492,Q69531494,1066897018,Bildung und Wissenschaft|Religion|Theologe,hls,
-1896-einwohner-060-002,wahrscheinlich,Auguste Cornaz,1834–1896,004461,Q2590860,1052024203,Politik|Wirtschaft und Beruf|juge,hls,
-1896-einwohner-061-022,wahrscheinlich,Jules Couchoud,1861–1927,030616,Q96287119,1080462368,Wirtschaft und Beruf,hls,
-1896-einwohner-063-025,wahrscheinlich,Albert Cuony,1832–1915,031781,Q96297198,1080462392,Wirtschaft und Beruf,hls,
-1896-einwohner-064-024,wahrscheinlich,Eugène Dandiran,1825–1912,011094,Q96298228,1080092927,Bildung und Wissenschaft|Religion|Wirtschaft und Beruf,hls,
-1896-einwohner-065-004,wahrscheinlich,Ernest Decollogny,1857–1896,004303,Q96299676,1053634277,Politik|personnalité politique,hls,
-1896-einwohner-065-035,wahrscheinlich,Lucien Decoppet,1843–1912,004305,Q96299665,1053634323,Politik|personnalité politique,hls,
-1896-einwohner-072-046,wahrscheinlich,Emile Dind,1855–1932,004312,Q275048,1047609002,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Arzt,hls,
-1896-einwohner-075-019,wahrscheinlich,Alphonse Dubuis,1866–1936,004314,Q2839778,105366821X,Politik|Politiker,hls,
-1896-einwohner-076-029,wahrscheinlich,Henri Dufour,1852–1910,028810,Q55675500,117660582,Bildung und Wissenschaft|Meteorologe,hls,
-1896-einwohner-076-032,möglich,Jean Dufour,1860–1903,028811,Q15428370,1045621501,Bildung und Wissenschaft|botaniste,hls,
-1896-einwohner-083-055,möglich,Georges Favey,1847–1919,042601,Q3102699,1048572331,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Rechtsanwalt,hls,
-1896-einwohner-086-004,wahrscheinlich,Henri Fivaz,1859–1937,030595,Q136632779,1080537457,Wirtschaft und Beruf,hls,
-1896-einwohner-090-014,wahrscheinlich,Louis Gagnaux,1851–1921,008033,Q120068,1053874685,Politik|Politiker,hls,
-1896-einwohner-090-073,wahrscheinlich,Jean-Louis Galliard,1813–1899,041415,Q3166776,1049997891,Bildung und Wissenschaft|Religion|fonctionnaire,hls,
-1896-einwohner-092-006,wahrscheinlich,Jules Gaudard,1833–1917,031350,Q3188607,1070598887,Bildung und Wissenschaft|Wirtschaft und Beruf|Ingenieur,hls,
-1896-einwohner-098-023,wahrscheinlich,Jules Gonin,1870–1935,014384,Q3188627,143223348,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1896-einwohner-098-027,wahrscheinlich,Edouard Gonin,1842–1926,030618,Q96319013,1080567399,Wirtschaft und Beruf,hls,
-1896-einwohner-109-034,wahrscheinlich,Aimé-Louis Herminjard,1817–1900,011226,Q2828026,131440853,Bildung und Wissenschaft|Migration|Religion|Theologe,hls,
-1896-einwohner-109-069,wahrscheinlich,Alexandre Herzen,1839–1906,041732,Q2833388,104131160,Bildung und Wissenschaft|médecin,hls,
-1896-einwohner-114-006,wahrscheinlich,Francis Isoz,1856–1910,029113,Q3081504,1046578197,Bildung und Wissenschaft|Wirtschaft und Beruf|architecte,hls,
-1896-einwohner-117-093,wahrscheinlich,Adolphe Jordan,1845–1900,004332,Q365745,1050012380,Politik|Wirtschaft und Beruf|personnalité politique,hls,
-1896-einwohner-126-068,möglich,Ferdinand Lecomte,1826–1899,023964,Q3068605,138257574,Politik|bibliothécaire,hls,
-1896-einwohner-129-055,wahrscheinlich,Jean-Jacques Lochmann,1836–1923,023980,Q78065101,1068600888,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|militaire,hls,
-1896-einwohner-130-056,wahrscheinlich,Raphaël Lugeon,1862–1943,027741,Q3419478,106488833X,Künste und Literaturen|Bildhauer,hls,
-1896-einwohner-132-087,wahrscheinlich,Paul Maillefer,1862–1929,004336,Q119820,126680892,Bildung und Wissenschaft|Politik|Politiker,hls,
-1896-einwohner-145-020,wahrscheinlich,Maurice Millioud,1865–1925,044345,Q78066667,102183643,Bildung und Wissenschaft|Religion|Wirtschaft und Beruf|sociologue,hls,
-1896-einwohner-147-085,wahrscheinlich,Marc Morel,1843–1931,004342,Q18414741,1047355035,Politik|Wirtschaft und Beruf|Politiker,hls,
-1896-einwohner-147-087,wahrscheinlich,Joseph Karl Pankraz Morel,1825–1900,004002,Q29352190,102323887,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|professeur d'université,hls,
-1896-einwohner-150-076,wahrscheinlich,Maurice Muret,1863–1954,014566,Q94850690,117186996,Bildung und Wissenschaft|Politik|Soziale Bewegungen|Wirtschaft und Beruf|Arzt,hls,
-1896-einwohner-154-030,wahrscheinlich,Franck Olivier,1869–1964,042643,Q3082226,1014319382,Bildung und Wissenschaft|enseignant ou enseignante,wikidata,
-1896-einwohner-154-062,wahrscheinlich,Louis Ossent,1852–1932,,Q130478738,,photographe,wikidata,
-1896-einwohner-157-017,wahrscheinlich,Adrien Palaz,1863–1930,031621,Q2825230,1070919055,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|ingénieur ou ingénieure,hls,
-1896-einwohner-158-011,wahrscheinlich,Vilfredo Pareto,1848–1923,041419,Q11031,118591711,Bildung und Wissenschaft,hls,
-1896-einwohner-169-059,wahrscheinlich,Paul Rambert,1866–1932,016255,Q93251503,105994457X,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Jurist,hls,
-1896-einwohner-170-041,möglich,Oscar Rapin,1847–1902,014588,Q2032909,1047891190,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1896-einwohner-170-045,möglich,Oscar Rapin,1847–1902,014588,Q2032909,1047891190,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1896-einwohner-173-083,wahrscheinlich,Julien Renevier,1847–1907,,Q26943605,1077453086,artiste peintre,wikidata,
-1896-einwohner-174-001,wahrscheinlich,Eugène Renevier,1831–1906,028919,Q116809,117723177,Bildung und Wissenschaft|géologue,hls,
-1896-einwohner-179-036,wahrscheinlich,Ernest Roguin,1851–1939,016257,Q59528005,,Bildung und Wissenschaft|Politik|Jurist,hls,
-1896-einwohner-179-081,wahrscheinlich,Henri Roorda,1870–1925,016163,Q3131941,138320306,Künste und Literaturen|Schriftsteller,hls,
-1896-einwohner-181-003,wahrscheinlich,Edmond Rossier,1865–1945,015240,Q3047979,1017255997,Bildung und Wissenschaft|Historiker,hls,
-1896-einwohner-181-054,wahrscheinlich,Emil Rott,1852–1905,043784,Q55681838,1049272889,Bildung und Wissenschaft|Politik|Jurist,hls,
-1896-einwohner-182-077,wahrscheinlich,César Roux,1857–1934,014606,Q118027,117597899,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1896-einwohner-184-048,wahrscheinlich,Robert Rychner,1851–1922,030759,Q78070543,1081161434,Wirtschaft und Beruf,hls,
-1896-einwohner-189-021,wahrscheinlich,Jean Balthasar Schnetzler,1823–1896,028938,Q15428420,116844671,Bildung und Wissenschaft|naturaliste,hls,
-1896-einwohner-189-023,wahrscheinlich,André Schnetzler,1855–1911,008041,Q2652723,104430846X,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Politiker,hls,
-1896-einwohner-189-052,wahrscheinlich,Sidney Schopfer,1862–1938,004898,Q99305228,105426127X,Politik|Wirtschaft und Beruf|Politiker,wikidata,
-1896-einwohner-191-016,wahrscheinlich,Henri Secretan,1856–1916,014637,Q2949463,1027700772,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1896-einwohner-191-037,wahrscheinlich,Eugène Secretan,1839–1919,049514,Q3060169,1059654504,Bildung und Wissenschaft|Wirtschaft und Beruf|archéologue,hls,
-1896-einwohner-192-031,möglich,Henri Siber,1831–1905,030727,Q78071282,1081683333,Wirtschaft und Beruf,hls,
-1896-einwohner-193-028,wahrscheinlich,Charles Soldan,1855–1900,004863,Q55682691,1054262128,Bildung und Wissenschaft|Politik|Jurist,hls,
-1896-einwohner-195-089,wahrscheinlich,Henri Stilling,1853–1911,014654,Q1598968,117259543,Bildung und Wissenschaft|Wirtschaft und Beruf|Lecturer,hls,
-1896-einwohner-198-037,wahrscheinlich,Edouard Tallichet,1828–1911,016009,Q55675129,117198714,Künste und Literaturen|Redakteur,hls,
-1896-einwohner-199-064,wahrscheinlich,Henri Thélin,1867–1963,004368,Q78073004,1054262934,Politik|Wirtschaft und Beruf|juge,hls,
-1896-einwohner-202-070,wahrscheinlich,Alfred Tzaut,1868–1938,031923,Q78073744,127120971,Maschinenbauingenieur,wikidata,
-1896-einwohner-209-005,wahrscheinlich,Charles Vuillermet,1849–1918,035089,Q2960404,1072172747,Künste und Literaturen|Maler,hls,
-1896-einwohner-209-006,wahrscheinlich,Joseph Vuillermet,1846–1913,,Q3185764,1089642504,Maler,wikidata,
-1896-einwohner-209-020,wahrscheinlich,Henri Vuilleumier,1841–1925,011330,Q3132167,107095697X,Bildung und Wissenschaft|Religion|pasteur,hls,
-1896-einwohner-210-012,wahrscheinlich,Léon Walras,1834–1910,041426,Q13509,118806068,Bildung und Wissenschaft|professeur,hls,
-1896-einwohner-213-026,wahrscheinlich,John Wilson,1843–1912,,Q99536280,1055388958,Übersetzer,wikidata,
-1907-berufe-315-010,möglich,Charles Bonjour,1870–1961,029104,Q63196665,1046108727,Bildung und Wissenschaft|Wirtschaft und Beruf|architecte,hls,
-1907-berufe-315-011,wahrscheinlich,René Bonnard,1882–1949,,Q98809190,1177960664,architecte,wikidata,
-1907-berufe-315-025,wahrscheinlich,Georges Epitaux,1873–1957,042637,Q3103722,13310964X,Wirtschaft und Beruf|architecte,hls,
-1907-berufe-315-038,wahrscheinlich,Francis Isoz,1856–1910,029113,Q3081504,1046578197,Bildung und Wissenschaft|Wirtschaft und Beruf|architecte,hls,
-1907-berufe-315-040,wahrscheinlich,Eugène Jost,1865–1946,045624,Q117994,123298024,Wirtschaft und Beruf|architecte,hls,
-1907-berufe-315-047,wahrscheinlich,Henri Meyer,1856–1930,029116,Q90850770,1046853716,Wirtschaft und Beruf|architecte,hls,
-1907-berufe-319-017,wahrscheinlich,Charles Gorgerat,1879–1950,004912,Q78062723,1053875290,Politik|Politiker,hls,
-1907-berufe-319-022,möglich,Oscar Rapin,1870–1941,023058,Q1573590,1029448159,Soziale Bewegungen|Politiker,hls,
-1907-berufe-319-023,möglich,Léon Robert,1873–1944,043801,Q98555965,1049272838,Politik|Wirtschaft und Beruf,hls,
-1907-berufe-319-024,möglich,André Schnetzler,1855–1911,008041,Q2652723,104430846X,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-berufe-319-025,wahrscheinlich,Sidney Schopfer,1862–1938,004898,Q99305228,105426127X,Politik|Wirtschaft und Beruf|Politiker,wikidata,
-1907-berufe-319-033,wahrscheinlich,Robert Cossy,1861–1920,004297,Q2156773,1053628471,Politik|Politiker,hls,
-1907-berufe-319-044,wahrscheinlich,Marc Morel,1843–1931,004342,Q18414741,1047355035,Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-berufe-319-046,möglich,Paul Rambert,1866–1932,016255,Q93251503,105994457X,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Jurist,hls,
-1907-berufe-319-047,möglich,Ernest Roguin,1851–1939,016257,Q59528005,,Bildung und Wissenschaft|Politik|Jurist,hls,
-1907-berufe-334-044,wahrscheinlich,Jean Jules Amann,1859–1939,043149,Q21505154,139593446,Bildung und Wissenschaft|pharmacien ou pharmacienne,wikidata,
-1907-berufe-334-050,möglich,Ernest Chuard,1857–1942,004292,Q118239,123632048,Politik|Politiker,hls,
-1907-berufe-334-063,möglich,Henri Stilling,1853–1911,014654,Q1598968,117259543,Bildung und Wissenschaft|Wirtschaft und Beruf|Lecturer,hls,
-1907-berufe-351-036,möglich,Paul Allenspach,1854–1930,015213,Q96344518,1052911153,Wirtschaft und Beruf|Lehrer,hls,
-1907-berufe-352-047,wahrscheinlich,Emmanuel Bellorini,1863–1939,030688,Q78057282,1080274049,Wirtschaft und Beruf,hls,
-1907-berufe-360-006,wahrscheinlich,Emil Kirchhofer,1871–1944,043798,Q96322082,1059899310,Politik|Jurist,hls,
-1907-berufe-360-009,wahrscheinlich,Theodor Weiss,1868–1936,043795,Q94900083,1049453921,Politik|juge,hls,
-1907-berufe-363-025,möglich,Paul Allenspach,1854–1930,015213,Q96344518,1052911153,Wirtschaft und Beruf|Lehrer,hls,
-1907-berufe-363-030,möglich,Jules Couchoud,1861–1927,030616,Q96287119,1080462368,Wirtschaft und Beruf,hls,
-1907-berufe-363-058,möglich,Joseph Bobst,1862–1935,030780,Q3184620,1080381082,Wirtschaft und Beruf|Drucker,hls,
-1907-berufe-364-015,wahrscheinlich,Constant Butticaz,1858–1938,031307,Q96281447,1070586358,Wirtschaft und Beruf,hls,
-1907-berufe-364-036,möglich,Auguste Dommer,1869–1939,031328,Q96317568,1070589780,Bildung und Wissenschaft|Wirtschaft und Beruf|Architekt,hls,
-1907-berufe-365-043,wahrscheinlich,Ernest Briod,1875–1954,008059,Q132157729,1060386976,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
-1907-berufe-374-023,möglich,Louis Bourget,1856–1913,014300,Q3261336,117623199,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1907-berufe-374-032,möglich,Paul Demiéville,1855–1947,014334,Q2059261,1064720064,Bildung und Wissenschaft|Wirtschaft und Beruf|Hochschullehrer,hls,
-1907-berufe-374-034,möglich,Emile Dind,1855–1932,004312,Q275048,1047609002,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Arzt,hls,
-1907-berufe-374-036,möglich,Marc Dufour,1843–1910,014341,Q121859,117660620,Bildung und Wissenschaft|Wirtschaft und Beruf|personnalité politique,hls,
-1907-berufe-374-041,wahrscheinlich,Marie Feyler,1865–1947,,Q108133926,,Arzt,wikidata,
-1907-berufe-374-043,möglich,Jules Gonin,1870–1935,014384,Q3188627,143223348,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1907-berufe-375-007,wahrscheinlich,Placide Nicod,1876–1953,017720,Q2097892,119349094,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
-1907-berufe-375-018,möglich,César Roux,1857–1934,014606,Q118027,117597899,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1907-berufe-382-045,wahrscheinlich,Charles Vuillermet,1849–1918,035089,Q2960404,1072172747,Künste und Literaturen|Maler,hls,
-1907-berufe-382-046,wahrscheinlich,Joseph Vuillermet,1846–1913,,Q3185764,1089642504,Maler,wikidata,
-1907-berufe-390-032,wahrscheinlich,Hermann Amstein,1840–1923,,Q102243149,,mathématicien ou mathématicienne,wikidata,
-1907-berufe-390-036,möglich,Henri Blanc,1859–1930,028780,Q3130690,117605875,Bildung und Wissenschaft|conservateur ou conservatrice de musée,hls,
-1907-berufe-390-041,möglich,Louis Bourget,1856–1913,014300,Q3261336,117623199,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1907-berufe-390-050,wahrscheinlich,Eugène Dandiran,1825–1912,011094,Q96298228,1080092927,Bildung und Wissenschaft|Religion|Wirtschaft und Beruf,hls,
-1907-berufe-390-056,möglich,Paul Demiéville,1855–1947,014334,Q2059261,1064720064,Bildung und Wissenschaft|Wirtschaft und Beruf|Hochschullehrer,hls,
-1907-berufe-391-003,möglich,Auguste Dommer,1869–1939,031328,Q96317568,1070589780,Bildung und Wissenschaft|Wirtschaft und Beruf|Architekt,hls,
-1907-berufe-391-014,wahrscheinlich,Bruno Galli-Valerio,1867–1943,041414,Q36515804,123907993,Bildung und Wissenschaft|Botaniker,wikidata,
-1907-berufe-391-047,wahrscheinlich,Vilfredo Pareto,1848–1923,041419,Q11031,118591711,Bildung und Wissenschaft,hls,
-1907-berufe-391-059,möglich,André Schnetzler,1855–1911,008041,Q2652723,104430846X,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-berufe-392-008,wahrscheinlich,Ernest Wilczek,1867–1948,043190,Q3057217,11758035X,Bildung und Wissenschaft|professeur,hls,
-1907-berufe-392-024,möglich,Charles Bonjour,1870–1961,029104,Q63196665,1046108727,Bildung und Wissenschaft|Wirtschaft und Beruf|architecte,hls,
-1907-berufe-392-027,wahrscheinlich,Philippe Bridel,1852–1936,011060,Q94902841,116495960,Bildung und Wissenschaft|Religion|pasteur,hls,
-1907-berufe-392-035,wahrscheinlich,Marie Butts,1870–1953,,Q33026838,1347232931,Schriftsteller,wikidata,
-1907-berufe-393-027,wahrscheinlich,Paul Laufer,1871–1959,011238,Q106096002,1080093648,Religion|théologien ou théologienne,hls,
-1907-berufe-394-015,möglich,Oscar Rapin,1870–1941,023058,Q1573590,1029448159,Soziale Bewegungen|Politiker,hls,
-1907-berufe-394-029,möglich,Jules Savary,1866–1929,008986,Q98918816,1049945034,Bildung und Wissenschaft|Religion,hls,
-1907-berufe-395-062,wahrscheinlich,Gustave Brocher,1850–1931,,Q18011996,1089358598,Schriftsteller,wikidata,
-1907-berufe-396-060,wahrscheinlich,Alexandre Dénéréaz,1875–1947,020561,Q117335,123301297,Künste und Literaturen|écrivain ou écrivaine,hls,
-1907-berufe-399-069,wahrscheinlich,Henri Grobet,1864–1930,004327,Q28112676,139850139,Politik|Wirtschaft und Beruf|Unternehmer,hls,
-1907-berufe-402-018,möglich,Raphaël Lugeon,1862–1943,027741,Q3419478,106488833X,Künste und Literaturen|Bildhauer,hls,
-1907-einwohner-022-008,möglich,Georges Addor,1860–1938,015212,Q3102159,1052911013,Politik|personnalité politique,hls,
-1907-einwohner-022-063,wahrscheinlich,Albert Affolter,1856–1932,003092,Q78056757,1055121935,Politik|Wirtschaft und Beruf|Jurist,hls,
-1907-einwohner-023-057,wahrscheinlich,Paul Allenspach,1854–1930,015213,Q96344518,1052911153,Wirtschaft und Beruf|Lehrer,hls,
-1907-einwohner-024-077,möglich,Hermann Amstein,1840–1923,,Q102243149,,mathématicien ou mathématicienne,wikidata,
-1907-einwohner-024-078,möglich,Hermann Amstein,1840–1923,,Q102243149,,mathématicien ou mathématicienne,wikidata,
-1907-einwohner-035-076,wahrscheinlich,Jean Baup,1880–1955,004877,Q96454335,1053303807,Politik|Politiker,hls,
-1907-einwohner-037-019,wahrscheinlich,Louis Béguin,1879–1957,004910,Q99305231,1053308140,Politik|Politiker,hls,
-1907-einwohner-037-084,wahrscheinlich,Emmanuel Bellorini,1863–1939,030688,Q78057282,1080274049,Wirtschaft und Beruf,hls,
-1907-einwohner-040-035,wahrscheinlich,Henri Bersier,1870–1941,004268,Q3130673,1053340079,Politik|personnalité politique,hls,
-1907-einwohner-042-048,wahrscheinlich,Louis Bezencenet,1843–1922,029103,Q3261264,1046108697,Wirtschaft und Beruf|Architekt,hls,
-1907-einwohner-044-080,möglich,Henri Blanc,1859–1930,028780,Q3130690,117605875,Bildung und Wissenschaft|conservateur ou conservatrice de musée,hls,
-1907-einwohner-046-013,möglich,Henri Blanc,1859–1930,028780,Q3130690,117605875,Bildung und Wissenschaft|conservateur ou conservatrice de musée,hls,
-1907-einwohner-049-059,wahrscheinlich,Charles Boiceau,1841–1907,004272,Q1063749,1053340192,Politik|Politiker,hls,
-1907-einwohner-051-023,möglich,Charles Bonjour,1870–1961,029104,Q63196665,1046108727,Bildung und Wissenschaft|Wirtschaft und Beruf|architecte,hls,
-1907-einwohner-055-078,wahrscheinlich,Louis Bourget,1856–1913,014300,Q3261336,117623199,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1907-einwohner-059-018,wahrscheinlich,Philippe Bridel,1852–1936,011060,Q94902841,116495960,Bildung und Wissenschaft|Religion|pasteur,hls,
-1907-einwohner-059-020,wahrscheinlich,Georges-Antoine Bridel,1867–1946,046848,Q3102053,1064704689,Bildung und Wissenschaft|Wirtschaft und Beruf|historien ou historienne,wikidata,
-1907-einwohner-059-044,wahrscheinlich,Gustave Brocher,1850–1931,,Q18011996,1089358598,Schriftsteller,wikidata,
-1907-einwohner-065-052,wahrscheinlich,Constant Butticaz,1858–1938,031307,Q96281447,1070586358,Wirtschaft und Beruf,hls,
-1907-einwohner-065-063,wahrscheinlich,Marie Butts,1870–1953,,Q33026838,1347232931,Schriftsteller,wikidata,
-1907-einwohner-067-027,wahrscheinlich,Ami Campiche,1846–1911,004284,Q2843182,1053624727,Politik|Politiker,hls,
-1907-einwohner-071-042,wahrscheinlich,Gabriel Chamorel,1870–1958,042618,Q78059986,1059421062,Bildung und Wissenschaft|Religion,hls,
-1907-einwohner-076-018,wahrscheinlich,Ernest Chavannes,1869–1947,030786,Q78060232,1080462155,Wirtschaft und Beruf,hls,
-1907-einwohner-082-037,wahrscheinlich,Maurice Charles Constançon,1868–1944,042595,Q96285995,1080092846,Religion|Soziale Bewegungen|pasteur,hls,
-1907-einwohner-086-022,wahrscheinlich,Robert Cossy,1861–1920,004297,Q2156773,1053628471,Politik|Politiker,hls,
-1907-einwohner-086-060,möglich,Jules Couchoud,1861–1927,030616,Q96287119,1080462368,Wirtschaft und Beruf,hls,
-1907-einwohner-089-064,wahrscheinlich,Albert Cuony,1832–1915,031781,Q96297198,1080462392,Wirtschaft und Beruf,hls,
-1907-einwohner-091-018,wahrscheinlich,Eugène Dandiran,1825–1912,011094,Q96298228,1080092927,Bildung und Wissenschaft|Religion|Wirtschaft und Beruf,hls,
-1907-einwohner-091-065,wahrscheinlich,Constant David,1842–1911,005049,Q107014955,1076833918,Politik,hls,
-1907-einwohner-098-044,wahrscheinlich,Paul Demiéville,1855–1947,014334,Q2059261,1064720064,Bildung und Wissenschaft|Wirtschaft und Beruf|Hochschullehrer,hls,
-1907-einwohner-098-058,wahrscheinlich,Alexandre Dénéréaz,1875–1947,020561,Q117335,123301297,Künste und Literaturen|écrivain ou écrivaine,hls,
-1907-einwohner-102-064,wahrscheinlich,Emile Dind,1855–1932,004312,Q275048,1047609002,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Arzt,hls,
-1907-einwohner-104-002,wahrscheinlich,Auguste Dommer,1869–1939,031328,Q96317568,1070589780,Bildung und Wissenschaft|Wirtschaft und Beruf|Architekt,hls,
-1907-einwohner-105-042,möglich,Charles Dubois,1874–1956,,Q124937304,,architecte,wikidata,
-1907-einwohner-106-041,wahrscheinlich,Alphonse Dubuis,1866–1936,004314,Q2839778,105366821X,Politik|Politiker,hls,
-1907-einwohner-107-086,wahrscheinlich,Henri Dufour,1852–1910,028810,Q55675500,117660582,Bildung und Wissenschaft|Meteorologe,hls,
-1907-einwohner-107-087,wahrscheinlich,Marc Dufour,1843–1910,014341,Q121859,117660620,Bildung und Wissenschaft|Wirtschaft und Beruf|personnalité politique,hls,
-1907-einwohner-111-020,wahrscheinlich,Lucy Dutoit,1868–1937,031789,Q3266003,1050112172,Soziale Bewegungen|Lehrer,hls,
-1907-einwohner-117-020,wahrscheinlich,Georges Favey,1847–1919,042601,Q3102699,1048572331,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Rechtsanwalt,hls,
-1907-einwohner-120-006,wahrscheinlich,Marie Feyler,1865–1947,,Q108133926,,Arzt,wikidata,
-1907-einwohner-127-064,wahrscheinlich,Bruno Galli-Valerio,1867–1943,041414,Q36515804,123907993,Bildung und Wissenschaft|Botaniker,wikidata,
-1907-einwohner-131-031,wahrscheinlich,Auguste Genillard,1883–1966,030791,Q78062069,1080565302,Wirtschaft und Beruf,hls,
-1907-einwohner-138-007,möglich,Jules Gonin,1870–1935,014384,Q3188627,143223348,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1907-einwohner-138-032,wahrscheinlich,Charles Gorgerat,1879–1950,004912,Q78062723,1053875290,Politik|Politiker,hls,
-1907-einwohner-142-045,wahrscheinlich,Henri Grobet,1864–1930,004327,Q28112676,139850139,Politik|Wirtschaft und Beruf|Unternehmer,hls,
-1907-einwohner-143-027,wahrscheinlich,Nora Gross,1871–1929,048475,Q26197165,118908081,Künste und Literaturen|artiste,hls,
-1907-einwohner-146-072,möglich,René Guisan,1874–1934,011223,Q78063618,126453748,Bildung und Wissenschaft|Religion|Theologe,hls,
-1907-einwohner-155-005,wahrscheinlich,Rudolf Maria Holzapfel,1874–1930,,Q87969,118553259,écrivain ou écrivaine,wikidata,
-1907-einwohner-159-002,wahrscheinlich,Francis Isoz,1856–1910,029113,Q3081504,1046578197,Bildung und Wissenschaft|Wirtschaft und Beruf|architecte,hls,
-1907-einwohner-173-007,wahrscheinlich,André Langié,1871–1961,,Q22695677,126690863,bibliothécaire,wikidata,
-1907-einwohner-175-017,wahrscheinlich,Alphonse Laverrière,1872–1954,027378,Q116310,119326191,Bildung und Wissenschaft|Künste und Literaturen|Wirtschaft und Beruf|architecte,hls,
-1907-einwohner-181-002,wahrscheinlich,Maurice Lugeon,1870–1953,028876,Q116170,11731434X,Bildung und Wissenschaft,hls,
-1907-einwohner-183-073,wahrscheinlich,Paul Maillefer,1862–1929,004336,Q119820,126680892,Bildung und Wissenschaft|Politik|Politiker,hls,
-1907-einwohner-190-049,möglich,Charles Emile Masson,1864–1939,030718,Q78066030,1080703136,Wirtschaft und Beruf,hls,
-1907-einwohner-195-066,wahrscheinlich,André Mercier,1874–1947,016252,Q2848292,116886846,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Rechtsanwalt,hls,
-1907-einwohner-199-070,wahrscheinlich,Henri Meyer,1856–1930,029116,Q90850770,1046853716,Wirtschaft und Beruf|architecte,hls,
-1907-einwohner-202-047,wahrscheinlich,Alfred Millioud,1864–1929,031584,Q96484583,1064712673,Bildung und Wissenschaft|écrivain ou écrivaine,hls,
-1907-einwohner-202-058,wahrscheinlich,Maurice Millioud,1865–1925,044345,Q78066667,102183643,Bildung und Wissenschaft|Religion|Wirtschaft und Beruf|sociologue,hls,
-1907-einwohner-205-015,wahrscheinlich,Frédéric-Auguste Monnier,1847–1931,032822,Q110107527,1052080618,Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-einwohner-206-049,wahrscheinlich,Marc Morel,1843–1931,004342,Q18414741,1047355035,Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-einwohner-208-012,wahrscheinlich,Eugène Mottaz,1862–1951,031586,Q3060051,106471272X,Bildung und Wissenschaft|Lehrer,hls,
-1907-einwohner-210-029,wahrscheinlich,Maurice Muret,1863–1954,014566,Q94850690,117186996,Bildung und Wissenschaft|Politik|Soziale Bewegungen|Wirtschaft und Beruf|Arzt,hls,
-1907-einwohner-215-053,wahrscheinlich,Franck Olivier,1869–1964,042643,Q3082226,1014319382,Bildung und Wissenschaft|enseignant ou enseignante,wikidata,
-1907-einwohner-216-047,wahrscheinlich,Isaac Oyex,1858–1919,004344,Q3154758,1053890435,Politik|Politiker,hls,
-1907-einwohner-220-087,möglich,David Paschoud,1845–1924,004862,Q1176056,1053890508,Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-einwohner-227-034,wahrscheinlich,Robert Petitmermet,1886–1976,043809,Q3436067,128075244,Politik|Jurist,hls,
-1907-einwohner-229-004,wahrscheinlich,Ernest Picot,1853–1921,043789,Q112569753,1049201116,Politik|Schweizer Bundesrichter,hls,
-1907-einwohner-233-035,wahrscheinlich,Charles Frédéric Porret,1845–1921,011308,Q78068897,1080108351,Religion|Theologe,hls,
-1907-einwohner-235-076,wahrscheinlich,Paul Rambert,1866–1932,016255,Q93251503,105994457X,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Jurist,hls,
-1907-einwohner-237-001,wahrscheinlich,Oscar Rapin,1870–1941,023058,Q1573590,1029448159,Soziale Bewegungen|Politiker,hls,
-1907-einwohner-247-078,wahrscheinlich,Ernest Roguin,1851–1939,016257,Q59528005,,Bildung und Wissenschaft|Politik|Jurist,hls,
-1907-einwohner-250-013,wahrscheinlich,Edmond Rossier,1865–1945,015240,Q3047979,1017255997,Bildung und Wissenschaft|Historiker,hls,
-1907-einwohner-254-036,wahrscheinlich,Robert Rychner,1851–1922,030759,Q78070543,1081161434,Wirtschaft und Beruf,hls,
-1907-einwohner-257-063,wahrscheinlich,Charles-Auguste Scheuchzer,1878–1960,,Q30250573,1181350034,Unternehmer,wikidata,
-1907-einwohner-258-056,möglich,Franz Schmid,1841–1923,004687,Q1448915,1053285094,Politik|juriste,hls,
-1907-einwohner-259-026,wahrscheinlich,Robert-Albert Schmidt,1883–1957,,Q131587704,,Ingenieur,wikidata,
-1907-einwohner-260-006,wahrscheinlich,André Schnetzler,1855–1911,008041,Q2652723,104430846X,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-einwohner-262-024,möglich,Henri Secretan,1856–1916,014637,Q2949463,1027700772,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1907-einwohner-262-040,möglich,Henri Secretan,1856–1916,014637,Q2949463,1027700772,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1907-einwohner-267-055,wahrscheinlich,Henri Stilling,1853–1911,014654,Q1598968,117259543,Bildung und Wissenschaft|Wirtschaft und Beruf|Lecturer,hls,
-1907-einwohner-267-072,wahrscheinlich,Joseph Stockmar,1851–1919,004752,Q2366670,1052619592,Politik|Wirtschaft und Beruf|personnalité politique,hls,
-1907-einwohner-267-079,wahrscheinlich,Alfred Stooss,1860–1925,043793,Q58507942,1059945193,Politik|Wirtschaft und Beruf|juge,hls,
-1907-einwohner-270-051,wahrscheinlich,Edouard Tallichet,1828–1911,016009,Q55675129,117198714,Künste und Literaturen|Redakteur,hls,
-1907-einwohner-272-047,wahrscheinlich,Adrien Thélin,1842–1922,004367,Q377222,1054262918,Politik|Politiker,hls,
-1907-einwohner-276-052,möglich,Alfred Tzaut,1868–1938,031923,Q78073744,127120971,Maschinenbauingenieur,wikidata,
-1907-einwohner-277-028,wahrscheinlich,Albert Ursprung,1862–1935,003801,Q17305231,117315737,Politik|juge,hls,
-1907-einwohner-282-005,wahrscheinlich,Ferdinand Virieux,1855–1924,004864,Q96411180,1054265275,Politik|Wirtschaft und Beruf,hls,
-1907-einwohner-282-035,wahrscheinlich,Roger Vittoz,1863–1925,,Q3439557,172923352,Arzt,wikidata,
-1907-einwohner-284-023,wahrscheinlich,Charles Vuillermet,1849–1918,035089,Q2960404,1072172747,Künste und Literaturen|Maler,hls,
-1907-einwohner-284-024,wahrscheinlich,Joseph Vuillermet,1846–1913,,Q3185764,1089642504,Maler,wikidata,
-1907-einwohner-284-037,möglich,Henri Vuilleumier,1841–1925,011330,Q3132167,107095697X,Bildung und Wissenschaft|Religion|pasteur,hls,
-1907-einwohner-287-036,wahrscheinlich,Oswald Welti,1843–1932,027238,Q53508255,1046083678,Künste und Literaturen|Wirtschaft und Beruf|Drucker,hls,
-1907-einwohner-288-077,wahrscheinlich,Ernest Wilczek,1867–1948,043190,Q3057217,11758035X,Bildung und Wissenschaft|professeur,hls,
-1907-einwohner-289-050,wahrscheinlich,Jean Wintsch,1880–1943,023123,Q20165090,119226111,Bildung und Wissenschaft|Soziale Bewegungen|Wirtschaft und Beruf|Arzt,hls,
-1907-einwohner-291-017,wahrscheinlich,Eugène Würgler,1880–1945,027239,Q54396682,1046083694,Künste und Literaturen|photographe,hls,
-1907-gemeinden-671-052,wahrscheinlich,Alphonse Dubuis,1866–1936,004314,Q2839778,105366821X,Politiker,wikidata,
-1907-gemeinden-674-091,möglich,Frédéric Rouge,1867–1950,022613,Q1471617,1025264541,Maler,wikidata,
-1907-gemeinden-678-010,möglich,Alfred Rochat,1833–1910,,Q2645735,101724802,professeur d'université,wikidata,
-1907-gemeinden-678-118,wahrscheinlich,Louis Chamorel,1879–1966,004288,Q1730951,105362512X,personnalité politique,wikidata,
-1907-gemeinden-681-048-d6,möglich,Auguste Rollier,1874–1954,014593,Q9162084,116603208,Bildung und Wissenschaft|Wirtschaft und Beruf|Arzt,hls,
-1907-gemeinden-682-033,wahrscheinlich,Fritz Morin,1852–1925,014560,Q96484637,1047616432,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Arzt,hls,
-1907-gemeinden-684-081,möglich,Frédéric Rouge,1867–1950,022613,Q1471617,1025264541,Künste und Literaturen|Maler,hls,
-1907-gemeinden-687-083,möglich,Henri Chenaux,1864–1935,004290,Q99305192,1053625170,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-gemeinden-688-027,möglich,Henri Chenaux,1864–1935,004290,Q99305192,1053625170,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-gemeinden-713-006,möglich,John-Henri Mermoud,1863–1934,004339,Q78066379,1053884583,Bildung und Wissenschaft|Politik|Politiker,hls,
-1907-gemeinden-713-007,möglich,John-Henri Mermoud,1863–1934,004339,Q78066379,1053884583,Bildung und Wissenschaft|Politik|Politiker,hls,
-1907-gemeinden-714-096,wahrscheinlich,Paul Pittet,1869–1941,004353,Q78068709,1053895755,Politik|Wirtschaft und Beruf,hls,
-1907-gemeinden-720-013,möglich,Jules Roulet,1849–1918,004358,Q78070283,1054260699,Politik|personnalité politique,hls,
-1907-gemeinden-720-099,wahrscheinlich,Emmanuel Dupraz,1853–1930,009672,Q110452160,1070134848,Bildung und Wissenschaft|Religion,hls,
-1907-gemeinden-721-056,möglich,Jules Roulet,1849–1918,004358,Q78070283,1054260699,Politik|personnalité politique,hls,
-1907-gemeinden-732-005,möglich,Henri Simon,1868–1932,004366,Q1428142,105426211X,Politiker,wikidata,
-1907-gemeinden-739-060,wahrscheinlich,Charles Paris,1886–1975,013104,Q136639021,1046080571,photographe,wikidata,
-1907-gemeinden-741-066,möglich,Louis Perriraz,1869–1961,011273,Q96366927,1061158985,Religion,hls,
-1907-gemeinden-743-039,wahrscheinlich,Charles Meylan,1868–1941,,Q16027649,139744177,enseignant ou enseignante,wikidata,
-1907-gemeinden-744-045,möglich,Louis Perriraz,1869–1961,011273,Q96366927,1061158985,Religion,hls,
-1907-gemeinden-744-063,möglich,Louis Jaccard,1848–1908,030681,Q1871744,1080647325,Wirtschaft und Beruf|personnalité politique,hls,
-1907-gemeinden-744-064,möglich,Louis Jaccard,1848–1908,030681,Q1871744,1080647325,Wirtschaft und Beruf|personnalité politique,hls,
-1907-gemeinden-746-033,möglich,Hermann Thorens,1856–1943,030687,Q78073048,107094520X,Wirtschaft und Beruf,hls,
-1907-gemeinden-746-064,möglich,Hermann Thorens,1856–1943,030687,Q78073048,107094520X,Wirtschaft und Beruf,hls,
-1907-gemeinden-752-009-d5,wahrscheinlich,Ferdinand Porchet,1878–1951,004870,Q72048809,12666062X,Politik|Wirtschaft und Beruf,hls,
-1907-gemeinden-752-033,wahrscheinlich,Anthelme Boucher,1856–1936,030692,Q78058710,1070586277,Wirtschaft und Beruf,hls,
-1907-gemeinden-753-096,wahrscheinlich,Etienne Guillemin,1832–1907,032020,Q78063561,1045650358,Bildung und Wissenschaft|Politik|Wirtschaft und Beruf,hls,
-1907-gemeinden-771-099-d1,möglich,Maurice Bujard,1870–1953,004869,Q78059576,1053344805,Politiker,wikidata,
-1907-gemeinden-772-100,möglich,Louis Meylan,1888–1969,009041,Q93729377,1060405431,Bildung und Wissenschaft|Wirtschaft und Beruf|professeur,wikidata,
-1907-gemeinden-772-118,möglich,Albert Paschoud,1877–1949,004919,Q1552659,1053890486,Politik|personnalité politique,hls,
-1907-gemeinden-772-129,möglich,Louis Meylan,1888–1969,009041,Q93729377,1060405431,Bildung und Wissenschaft|Wirtschaft und Beruf|professeur,wikidata,
-1907-gemeinden-776-039,möglich,Alfred Jaton,1862–1936,004329,Q78064583,1053877331,Politik|Kartograf,hls,
-1907-gemeinden-777-020,möglich,Alfred Oulevay,1868–1927,030585,Q136636731,1080996672,Wirtschaft und Beruf,hls,
-1907-gemeinden-780-051,möglich,Alfred Jaton,1862–1936,004329,Q78064583,1053877331,Politik|Kartograf,hls,
-1907-gemeinden-782-041,wahrscheinlich,Jean Morax,1869–1939,022536,Q120661,1064888348,Künste und Literaturen|artiste,hls,
-1907-gemeinden-783-065,wahrscheinlich,Émile Küpfer,1872–1964,,Q137112771,1323879641,Lehrer,wikidata,
-1907-gemeinden-784-002,wahrscheinlich,Auguste Laufer,1861–1918,034366,Q4255244,1044931108,Künste und Literaturen|Religion|Komponist,hls,
-1907-gemeinden-785-071,wahrscheinlich,Auguste Forel,1848–1931,014365,Q22530,118534327,collectionneur ou collectionneuse scientifique,wikidata,
-1907-gemeinden-792-061,möglich,Alexis Forel,1852–1922,027715,Q2834504,115808388,artiste peintre,wikidata,
-1907-gemeinden-793-133,möglich,Eugène Bugnon,1842–1915,004282,Q78059531,1053344775,Politik|Politiker,hls,
-1907-gemeinden-804-006,möglich,Albert Wulliamoz,1880–1959,004899,Q78075545,1054265852,Politiker,wikidata,
-1907-gemeinden-806-036,möglich,Louis Déglon,1827–1907,004306,Q96300002,1053634366,Politik|personnalité politique,hls,
-1907-gemeinden-810-006,möglich,Ulysse Crisinel,1871–1924,004299,Q68950793,1053628595,personnalité politique,wikidata,
-1907-gemeinden-810-012,möglich,Ulysse Crisinel,1871–1924,004299,Q68950793,1053628595,personnalité politique,wikidata,
-1907-gemeinden-815-011,wahrscheinlich,Gustave Falconnier,1845–1913,,Q15818696,1164479474,architecte,wikidata,
+1896-berufe-222-046,geprüft,Francis Isoz,1856–1910,029113,Q3081504,1046578197,Architekt|architecte,hls,"bestätigt: Architekt, gleiche Adresse wie «Isoz-Blant»"
+1896-berufe-223-020,geprüft,Paul André,1837–1896,004262,Q2058713,1052911226,personnalité politique|Politiker,hls,"bestätigt: Anwalt, «substitut du procureur-général», wie im HLS bis 1896"
+1896-berufe-223-022,geprüft,John Berney,1820–1917,004267,Q94824275,1053308213,Hochschullehrer|professeur d'université|personnalité politique|Politiker|Rechtsa,hls,"bestätigt: Anwalt, gleiche Adresse wie «Berney-Richardson»"
+1896-berufe-223-029,geprüft,Albert Bonnard,1858–1917,041589,Q2830972,1064883591,Journalist|journaliste|éditeur associé|Redakteur|Politiker|personnalité politiqu,hls,"plausibel: Anwaltsverzeichnis; war Rechtsanwalt, andere Adresse"
+1896-berufe-223-034,geprüft,Paul Cérésole,1832–1905,004287,Q641957,116480238,personnalité politique|Politiker|Rechtsanwalt|Richter|juge|avocat ou avocate,hls,"bestätigt: Anwaltsverzeichnis, gleiche Adresse wie «Ceresole-Secretan»"
+1896-berufe-223-037,geprüft,Robert Cossy,1861–1920,004297,Q2156773,1053628471,personnalité politique|Politiker,hls,bestätigt: Allianzname «de la Harpe» = Ehefrau im HLS
+1896-berufe-223-038,geprüft,Ernest Decollogny,1857–1896,004303,Q96299676,1053634277,Politiker|personnalité politique,hls,bestätigt: Anwalt; in einer Zeile mit Alphonse Dubuis
+1896-berufe-223-039,geprüft,Camille Decoppet,1862–1925,004304,Q205255,1053634307,Richter|juge|juriste|Jurist|personnalité politique|Politiker|avocat ou avocate|R,hls,"bestätigt: Generalprokurator, Adresse Route d'Echallens"
+1896-berufe-223-042,geprüft,Benjamin Dumur,1838–1915,042600,Q2896062,1064704891,historien ou historienne|Historiker|juriste|Jurist,hls,bestätigt: Präsident des Bezirksgerichts Lausanne
+1896-berufe-223-055,geprüft,Aloïs de Meuron,1854–1934,004340,Q2839374,1053884621,personnalité politique|Politiker,hls,bestätigt: Anwalt; «de Meuron-Auberjonnois» = Marguerite Auberjonois
+1896-berufe-223-058,geprüft,Marc Morel,1843–1931,004342,Q18414741,1047355035,Bankier|banquier|Rechtsanwalt|avocat ou avocate|personnalité politique|Politiker,hls,"bestätigt: Bankier, gleiche Adresse wie «Morel-Marcel»"
+1896-berufe-223-063,geprüft,Ernest Roguin,1851–1947,016257,Q59528005,,professeur d'université|Hochschullehrer|juriste|Jurist,hls,bestätigt: Professor der Rechte
+1896-berufe-223-064,geprüft,Marc Ruchet,1853–1912,004361,Q124106,129954241,juriste|Jurist|personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,bestätigt: Allianzname «Hartmann» = Ehefrau im HLS
+1896-berufe-223-065,geprüft,André Schnetzler,1855–1911,008041,Q2652723,104430846X,personnalité politique|Politiker,hls,bestätigt: Allianzname «Vincent» = Ehefrau im HLS
+1896-berufe-223-067,geprüft,Édouard Secretan,1848–1917,004365,Q3580032,121534472,Journalist|journaliste|juriste|Jurist|personnalité politique|Politiker,hls,"bestätigt: Anwaltsverzeichnis, wie das HLS Jurist"
+1896-berufe-223-069,geprüft,Charles-Henri Soldan,1855–1900,004863,Q55682691,1054262128,juriste|Jurist,hls,"bestätigt: Bundesrichter, Redaktor des «Journal des Tribunaux»"
+1896-berufe-223-073,geprüft,Ferdinand Virieux,1855–1924,004864,Q96411180,1054265275,,hls,"bestätigt: Staatsrat, früher Anwalt"
+1896-berufe-223-078,geprüft,Sidney Schopfer,1862–1938,004898,Q99305228,105426127X,personnalité politique|Politiker,hls,"bestätigt: Dr. iur., Anwalt in Lausanne"
+1896-berufe-224-002,geprüft,Heinrich Stilling,1853–1911,014654,Q1598968,117259543,philanthrope|Philanthrop|Akademiker|universitaire|pathologiste|Pathologe|profess,hls,"bestätigt: Professor, Pathologisches Institut"
+1896-berufe-236-015,geprüft,Heinrich Brunner,1847–1910,028791,Q90408506,1045250171,Chemiker|chimiste,hls,bestätigt: Allianzname «Duperrex» = Ehefrau im HLS
+1896-berufe-236-031,geprüft,Heinrich Stilling,1853–1911,014654,Q1598968,117259543,philanthrope|Philanthrop|Akademiker|universitaire|pathologiste|Pathologe|profess,hls,"bestätigt: Professor, Pathologisches Institut"
+1896-berufe-257-039,geprüft,Paul Allenspach,1854–1930,015213,Q96344518,1052911153,éditeur ou éditrice|Verleger|personnalité politique|Politiker|enseignant ou ense,hls,bestätigt: Drucker
+1896-berufe-257-055,geprüft,Joseph Bobst,1862–1935,030780,Q3184620,1080381082,Industrieller|industriel ou industrielle|imprimeur ou imprimeuse|Drucker,hls,bestätigt: Allianzname «Hægler» = Ehefrau im HLS
+1896-berufe-258-008,geprüft,Auguste Dommer,1869–1939,031328,Q96317568,1070589780,architecte|Architekt,hls,bestätigt: Ingenieur und Professor
+1896-berufe-258-014,geprüft,Victor Duboux,1851–1919,004865,Q28112580,1053668201,Politiker|personnalité politique,hls,bestätigt: Ingenieur in Lausanne; «Duboux-Blondel» ist seine Mutter und bleibt ohne Verknüpfung
+1896-berufe-258-018,geprüft,Louis Gonin,1827–1898,031362,Q78062674,1070598976,ingénieur civil|Bauingenieur|Ingenieur|ingénieur ou ingénieure,hls,bestätigt: Kantonsingenieur
+1896-berufe-258-040,geprüft,Robert Rychner,1851–1922,030759,Q78070543,1081161434,,hls,plausibel: Ingenieurverzeichnis; andere Adresse
+1896-berufe-258-045,geprüft,Emile de Vallière,1834–1908,031698,Q78073887,1070945293,,hls,bestätigt: Ingenieur; «de Vallière-Chapuis» = Marguerite Chappuis
+1896-berufe-258-060,geprüft,Ami Campiche,1846–1911,004284,Q2843182,1053624727,personnalité politique|Politiker,hls,bestätigt: Allianzname «Gueissaz» = Ehefrau im HLS
+1896-berufe-260-031,geprüft,Aloys Fauquez,1859–1901,015238,Q17305565,1053679734,personnalité politique|Politiker,hls,bestätigt: Redaktor des «Grutli»
+1896-berufe-261-003,geprüft,Charles-Henri Soldan,1855–1900,004863,Q55682691,1054262128,juriste|Jurist,hls,"bestätigt: Bundesrichter, Redaktor des «Journal des Tribunaux»"
+1896-berufe-261-033,geprüft,Louis Henri Bornand,1862–1927,005025,Q78058551,107659221X,Kommandant|commandant|juriste|Jurist|Politiker|personnalité politique,hls,bestätigt: Untersuchungsrichter («juge informateur») in Lausanne
+1896-berufe-266-024,geprüft,Louis Bourget,1856–1913,014300,Q3261336,117623199,pharmacien ou pharmacienne|Apotheker|médecin|Arzt,hls,bestätigt: Professor der Medizin
+1896-berufe-266-029,geprüft,Édouard de Cérenville,1843–1915,014316,Q3580074,188440585,professeur d'université|Hochschullehrer|personnalité politique|Politiker|médecin,hls,bestätigt: Professor der inneren Medizin; «de Cérenville-Decoppet» = Constance de Coppet
+1896-berufe-266-031,geprüft,Paul Demiéville,1855–1947,014334,Q2059261,1064720064,professeur d'université|Hochschullehrer,hls,bestätigt: Allianzname «Manuel» = Ehefrau im HLS
+1896-berufe-266-032,geprüft,Émile Dind,1855–1932,004312,Q275048,1047609002,personnalité politique|Politiker|médecin|Arzt,hls,bestätigt: Arzt und Professor der Dermatologie; «Dind-Anders» = Adèle Anderes
+1896-berufe-266-037,geprüft,Marc Dufour,1843–1910,014341,Q121859,117660620,Politiker|médecin|Arzt|ophtalmologue|Augenarzt|personnalité politique,hls,bestätigt: Allianzname «Blumer» = Ehefrau im HLS
+1896-berufe-267-011,geprüft,Maurice Muret,1863–1954,014566,Q94850690,117186996,Gynäkologe|gynécologue|médecin|Arzt,hls,bestätigt: Gynäkologe; «Muret-Auberjonais» = Clarisse Auberjonois
+1896-berufe-267-013,geprüft,Oscar Rapin,1847–1902,014588,Q2032909,1047891190,gynécologue|Gynäkologe|professeur d'université|Hochschullehrer|médecin|Arzt,hls,"bestätigt: Professor der Medizin, gleiche Adresse wie «Rapin-Liechti»"
+1896-berufe-267-017,geprüft,César Roux,1857–1934,014606,Q118027,117597899,professeur d'université|Hochschullehrer|chirurgien ou chirurgienne|Chirurg|médec,hls,bestätigt: Chefchirurg des Kantonsspitals
+1896-berufe-267-021,geprüft,Henri Secretan,1856–1916,014637,Q2949463,1027700772,auteur ou autrice|Autor|médecin|Arzt,hls,"bestätigt: Arzt in Lausanne, ledig"
+1896-berufe-267-022,geprüft,Louis Secretan,1852–1902,014636,Q109810765,140514678,médecin|Arzt,hls,bestätigt: Arzt am Kantonsspital; «Secretan-Stræuli» = Eugénie Streuli
+1896-berufe-272-024,geprüft,Philippe Bridel,1852–1936,011060,Q94902841,116495960,théologien ou théologienne|Theologe|Pastor|pasteur,hls,bestätigt: Allianzname «Cottier» = Ehefrau im HLS
+1896-berufe-273-008,geprüft,Charles Vuillermet,1849–1918,035089,Q2960404,1072172747,dessinateur ou dessinatrice|Zeichner|artiste peintre|Maler,hls,bestätigt: Maler
+1896-berufe-275-028,geprüft,Henri Blanc,1859–1930,028780,Q3130690,117605875,Kurator|Zoologe|zoologiste|conservateur ou conservatrice de musée,hls,"bestätigt: Professor, gleiche Adresse wie «Blanc-Frey»"
+1896-berufe-276-001,geprüft,Gustave Brocher,1850–1931,,Q18011996,1089358598,Übersetzer|avocat ou avocate|enseignant ou enseignante|Rechtsanwalt|Lehrer|tradu,wikidata,"bestätigt: Professor, führt ein Pensionat"
+1896-berufe-277-039,geprüft,Jean Jules Amann,1859–1939,043149,Q21505154,139593446,Bryologe|bryologiste|Botaniker|botaniste|Apotheker|pharmacien ou pharmacienne,hls,bestätigt: Apotheker und Privatdozent
+1896-berufe-280-060,geprüft,Gustave-Adolphe Koëlla,1822–1905,020692,Q21554236,1044931027,Chorleiter|chef ou cheffe de chœur|Geiger|violoniste|compositeur ou compositrice,hls,bestätigt: Direktor der Musikschule
+1896-berufe-282-037,geprüft,Joseph Bobst,1862–1935,030780,Q3184620,1080381082,Industrieller|industriel ou industrielle|imprimeur ou imprimeuse|Drucker,hls,bestätigt: Allianzname «Hægler» = Ehefrau im HLS
+1896-berufe-285-034,geprüft,Samuel Cuénoud,1838–1912,004300,Q2218099,1053633408,professeur d'université|Hochschullehrer|Politiker|personnalité politique,hls,bestätigt: Stadtpräsident («syndic»)
+1896-einwohner-017-020,geprüft,Paul Allenspach,1854–1930,015213,Q96344518,1052911153,éditeur ou éditrice|Verleger|personnalité politique|Politiker|enseignant ou ense,hls,bestätigt: Allianzname «Ancrenaz» = Ehefrau im HLS
+1896-einwohner-018-049,geprüft,Paul André,1837–1896,004262,Q2058713,1052911226,personnalité politique|Politiker,hls,"bestätigt: Anwalt, «substitut du procureur-général», wie im HLS bis 1896"
+1896-einwohner-019-079,geprüft,Karl Attenhofer,1836–1906,043872,Q1730334,102122458,juriste|Jurist|Richter|juge,hls,bestätigt: Allianzname «Walther» = Ehefrau im HLS
+1896-einwohner-026-055,geprüft,Emmanuel Bellorini,1863–1939,030688,Q78057282,1080274049,,hls,bestätigt: Allianzname «Formica» = Ehefrau im HLS
+1896-einwohner-027-011,geprüft,Louis Berdez,1839–1905,004266,Q1607999,102613109,théologien ou théologienne|Theologe|juriste|Jurist|personnalité politique|Politi,hls,bestätigt: Allianzname «Delessert» = Ehefrau im HLS
+1896-einwohner-027-047,geprüft,Victor Bergier,1846–1927,030778,Q78057380,1080374426,,hls,bestätigt: Allianzname «de Meuron» = Ehefrau im HLS
+1896-einwohner-028-004,geprüft,John Berney,1820–1917,004267,Q94824275,1053308213,Hochschullehrer|professeur d'université|personnalité politique|Politiker|Rechtsa,hls,bestätigt: Allianzname «Richardson» = Ehefrau im HLS
+1896-einwohner-029-005,geprüft,Charles Bessières,1826–1901,030705,Q2958546,1080376364,Bankier|banquier,hls,"bestätigt: Rentner, bis 1889 Bankier"
+1896-einwohner-029-068,geprüft,Louis Bezencenet,1843–1922,029103,Q3261264,1046108697,architecte|Architekt,hls,bestätigt: Allianzname «Karth» = Ehefrau im HLS
+1896-einwohner-032-062,geprüft,Henri Blanc,1859–1930,028780,Q3130690,117605875,Kurator|Zoologe|zoologiste|conservateur ou conservatrice de musée,hls,bestätigt: Allianzname «Frey» = Ehefrau im HLS
+1896-einwohner-033-085,geprüft,Charles Blanchet,1833–1900,047522,Q55650853,134330560,Pianist|pianiste|compositeur ou compositrice|Komponist,hls,bestätigt: Allianzname «Schnyder» = Ehefrau im HLS
+1896-einwohner-035-006,geprüft,Joseph Bobst,1862–1935,030780,Q3184620,1080381082,Industrieller|industriel ou industrielle|imprimeur ou imprimeuse|Drucker,hls,bestätigt: Allianzname «Hægler» = Ehefrau im HLS
+1896-einwohner-035-056,geprüft,Charles Boiceau,1841–1907,004272,Q1063749,1053340192,avocat ou avocate|personnalité politique|Rechtsanwalt|Politiker,hls,bestätigt: Allianzname «Hollard» = Ehefrau im HLS
+1896-einwohner-036-035,geprüft,Arnold Bonard,1860–1944,,Q2863343,1337317691,Journalist|journaliste,wikidata,bestätigt: Herausgeber des «Nouvelliste vaudois»
+1896-einwohner-036-050,geprüft,Emile Bonjour,1862–1941,041595,Q3052253,1050723546,Kritiker|critique|Journalist|journaliste|conservateur ou conservatrice de musée|,hls,bestätigt: Redaktor der «Revue»
+1896-einwohner-036-051,geprüft,Félix Bonjour,1858–1942,004274,Q120104,1050723562,Journalist|journaliste|éditeur associé|Redakteur|personnalité politique|Politike,hls,"bestätigt: Chefredaktor der «Revue», Journalist"
+1896-einwohner-036-076,geprüft,Albert Bonnard,1858–1917,041589,Q2830972,1064883591,Journalist|journaliste|éditeur associé|Redakteur|Politiker|personnalité politiqu,hls,bestätigt: Redaktor der «Gazette de Lausanne»
+1896-einwohner-037-061,geprüft,Constant Borgeaud,1820–1905,023328,Q78058532,1076592171,,hls,"bestätigt: «anc. colonel», Kantonsbibliothekar"
+1896-einwohner-037-076,geprüft,Marius Borgeaud,1861–1924,021988,Q3293770,121968812,artiste peintre|Maler,hls,plausibel: Name und Ort; kein Beruf genannt
+1896-einwohner-038-029,geprüft,Louis Henri Bornand,1862–1927,005025,Q78058551,107659221X,Kommandant|commandant|juriste|Jurist|Politiker|personnalité politique,hls,bestätigt: Untersuchungsrichter («juge informateur») in Lausanne
+1896-einwohner-039-029,geprüft,Louis Bourget,1856–1913,014300,Q3261336,117623199,pharmacien ou pharmacienne|Apotheker|médecin|Arzt,hls,bestätigt: Allianzname «Hunziker» = Ehefrau im HLS
+1896-einwohner-040-041,geprüft,Jules Bovon,1852–1904,011057,Q54857360,1080092641,théologien protestant|evangelischer Theologe|Pastor|pasteur,hls,bestätigt: Allianzname «Spühler» = Ehefrau im HLS
+1896-einwohner-041-058,geprüft,Philippe Bridel,1852–1936,011060,Q94902841,116495960,théologien ou théologienne|Theologe|Pastor|pasteur,hls,bestätigt: Allianzname «Cottier» = Ehefrau im HLS
+1896-einwohner-041-059,geprüft,Georges-Antoine Bridel,1867–1946,046848,Q3102053,1064704689,éditeur ou éditrice|Verleger|Herausgeber|Historiker|historien ou historienne,hls,bestätigt: Allianzname «Gonin» = Ehefrau im HLS
+1896-einwohner-041-076,geprüft,Gustave Brocher,1850–1931,,Q18011996,1089358598,Übersetzer|avocat ou avocate|enseignant ou enseignante|Rechtsanwalt|Lehrer|tradu,wikidata,"bestätigt: Professor, führt ein Pensionat"
+1896-einwohner-042-029,geprüft,Jean Broye,1828–1899,043780,Q1692740,1048587452,professeur d'université|Hochschullehrer|personnalité politique|Politiker|avocat ,hls,bestätigt: Bundesrichter
+1896-einwohner-042-065,geprüft,Jules Brun,1832–1898,004281,Q1711660,1053344740,personnalité politique|Politiker,hls,"plausibel: Bankier in Lausanne, ledig; das Adressbuch nennt keinen Beruf"
+1896-einwohner-043-006,geprüft,Heinrich Brunner,1847–1910,028791,Q90408506,1045250171,Chemiker|chimiste,hls,bestätigt: Allianzname «Duperrex» = Ehefrau im HLS
+1896-einwohner-043-092,geprüft,Charles-Juste Bugnion,1811–1897,030709,Q2958175,108046171X,Entomologe|entomologiste|Bankier|banquier,hls,"plausibel: Bankier, 1896 85-jährig"
+1896-einwohner-044-002,geprüft,Édouard Bugnion,1845–1939,014311,Q3579763,117153303,Entomologe|entomologiste|Zoologe|zoologiste|vétérinaire|Tierarzt|médecin|Arzt,hls,bestätigt: Allianzname «Forel» = Ehefrau im HLS
+1896-einwohner-045-042,geprüft,Charles Burnens,1870–1944,030697,Q96281217,1080461884,,hls,bestätigt: Allianzname «Léderrey» = Ehefrau im HLS
+1896-einwohner-045-064,geprüft,Charles Burnier,1860–1929,043751,Q96281192,1044304960,,hls,bestätigt: Allianzname «de Warrand» = Ehefrau im HLS
+1896-einwohner-046-044,geprüft,Marie Butts,1870–1953,,Q33026838,1347232931,traducteur ou traductrice|Übersetzer|enseignant ou enseignante|écrivain ou écriv,wikidata,plausibel: Englischlehrerin an der Ecole Vinet
+1896-einwohner-049-009,geprüft,Paul Cérésole,1832–1905,004287,Q641957,116480238,personnalité politique|Politiker|Rechtsanwalt|Richter|juge|avocat ou avocate,hls,bestätigt: Allianzname «Secretan» = Ehefrau im HLS
+1896-einwohner-053-068,geprüft,Fernand Chavannes,1868–1936,016038,Q43379836,124794599,Dramatiker|dramaturge|écrivain ou écrivaine|Schriftsteller,hls,bestätigt: Lehrer; am Gymnasium Lausanne 1892–1896
+1896-einwohner-053-074,geprüft,Ernest Chavannes,1869–1947,030786,Q78060232,1080462155,,hls,bestätigt: Allianzname «Dufour» = Ehefrau im HLS
+1896-einwohner-055-072,geprüft,Ernest Chuard,1857–1942,004292,Q118239,123632048,professeur d'université|Hochschullehrer|Chemiker|chimiste|personnalité politique,hls,bestätigt: Allianzname «Pittet» = Ehefrau im HLS
+1896-einwohner-057-068,geprüft,Ernest Combe,1846–1900,010492,Q69531494,1066897018,théologien ou théologienne|Theologe,hls,bestätigt: Allianzname «Vautier» = Ehefrau im HLS
+1896-einwohner-060-002,geprüft,Auguste Cornaz,1834–1896,004461,Q2590860,1052024203,Politiker|personnalité politique|Richter|juge,hls,bestätigt: Allianzname «Maillardet» = Ehefrau im HLS
+1896-einwohner-060-092,geprüft,Robert Cossy,1861–1920,004297,Q2156773,1053628471,personnalité politique|Politiker,hls,bestätigt: Allianzname «de la Harpe» = Ehefrau im HLS
+1896-einwohner-061-022,geprüft,Jules Couchoud,1861–1927,030616,Q96287119,1080462368,,hls,bestätigt: Allianzname «Oboussier» = Ehefrau im HLS
+1896-einwohner-062-095,geprüft,Samuel Cuénoud,1838–1912,004300,Q2218099,1053633408,professeur d'université|Hochschullehrer|Politiker|personnalité politique,hls,bestätigt: Allianzname «Fevot» = Ehefrau im HLS
+1896-einwohner-063-025,geprüft,Albert Cuony,1832–1915,031781,Q96297198,1080462392,,hls,bestätigt: Sekretär der Jura-Simplon-Bahn und der SBB; «Cuony-Pillet» = Marie Pittet
+1896-einwohner-064-024,geprüft,Eugène Dandiran,1825–1912,011094,Q96298228,1080092927,,hls,bestätigt: Allianzname «Piguet» = Ehefrau im HLS
+1896-einwohner-064-088,geprüft,Édouard de Cérenville,1843–1915,014316,Q3580074,188440585,professeur d'université|Hochschullehrer|personnalité politique|Politiker|médecin,hls,bestätigt: Professor der inneren Medizin; «de Cérenville-Decoppet» = Constance de Coppet
+1896-einwohner-065-004,geprüft,Ernest Decollogny,1857–1896,004303,Q96299676,1053634277,Politiker|personnalité politique,hls,bestätigt: Allianzname «Borgeaud» = Ehefrau im HLS
+1896-einwohner-065-034,geprüft,Camille Decoppet,1862–1925,004304,Q205255,1053634307,Richter|juge|juriste|Jurist|personnalité politique|Politiker|avocat ou avocate|R,hls,bestätigt: Allianzname «Grandjean» = Ehefrau im HLS
+1896-einwohner-065-035,geprüft,Lucien Decoppet,1843–1912,004305,Q96299665,1053634323,Politiker|personnalité politique,hls,bestätigt: Allianzname «Piot» = Ehefrau im HLS
+1896-einwohner-065-068,geprüft,Aymon de Crousaz,1835–1909,044534,Q30332128,1047094541,Archivar|archiviste|Historiker|historien ou historienne,hls,bestätigt: Staatsarchivar
+1896-einwohner-068-049,geprüft,Aloïs de Meuron,1854–1934,004340,Q2839374,1053884621,personnalité politique|Politiker,hls,bestätigt: Anwalt; «de Meuron-Auberjonnois» = Marguerite Auberjonois
+1896-einwohner-068-077,geprüft,Paul Demiéville,1855–1947,014334,Q2059261,1064720064,professeur d'université|Hochschullehrer,hls,bestätigt: Allianzname «Manuel» = Ehefrau im HLS
+1896-einwohner-068-080,geprüft,Georges de Molin,1817–1898,031537,Q78066756,107061162X,,hls,bestätigt: Allianzname «Vulliemin» = Ehefrau im HLS
+1896-einwohner-071-054,geprüft,Emile de Vallière,1834–1908,031698,Q78073887,1070945293,,hls,bestätigt: Ingenieur; «de Vallière-Chapuis» = Marguerite Chappuis
+1896-einwohner-072-046,geprüft,Émile Dind,1855–1932,004312,Q275048,1047609002,personnalité politique|Politiker|médecin|Arzt,hls,bestätigt: Arzt und Professor der Dermatologie; «Dind-Anders» = Adèle Anderes
+1896-einwohner-073-052,geprüft,Auguste Dommer,1869–1939,031328,Q96317568,1070589780,architecte|Architekt,hls,bestätigt: Ingenieur und Professor
+1896-einwohner-074-092,geprüft,Victor Duboux,1851–1919,004865,Q28112580,1053668201,Politiker|personnalité politique,hls,bestätigt: Ingenieur in Lausanne; «Duboux-Blondel» ist seine Mutter und bleibt ohne Verknüpfung
+1896-einwohner-075-019,geprüft,Alphonse Dubuis,1866–1936,004314,Q2839778,105366821X,personnalité politique|Politiker,hls,bestätigt: Anwalt in Lausanne
+1896-einwohner-076-029,geprüft,Henri Evert Dufour,1852–1910,028810,Q55675500,117660582,météorologue|Meteorologe,hls,bestätigt: Allianzname «Bergier» = Ehefrau im HLS
+1896-einwohner-076-030,geprüft,Marc Dufour,1843–1910,014341,Q121859,117660620,Politiker|médecin|Arzt|ophtalmologue|Augenarzt|personnalité politique,hls,bestätigt: Allianzname «Blumer» = Ehefrau im HLS
+1896-einwohner-076-032,geprüft,Jean Dufour,1860–1903,028811,Q15428370,1045621501,Hochschullehrer|professeur d'université|Botaniker|botaniste,hls,bestätigt: Allianzname «Burnand» = Ehefrau im HLS
+1896-einwohner-076-084,geprüft,Benjamin Dumur,1838–1915,042600,Q2896062,1064704891,historien ou historienne|Historiker|juriste|Jurist,hls,bestätigt: Präsident des Bezirksgerichts Lausanne
+1896-einwohner-076-088,geprüft,Jules Dumur,1840–1920,023625,Q96363147,1068160683,,hls,bestätigt: Allianzname «Buchmann» = Ehefrau im HLS
+1896-einwohner-079-021,geprüft,Emile-François Duvaud,1874–1958,022741,Q78061021,1116875551,,hls,bestätigt: «élève régent»: Ausbildung zum Primarlehrer
+1896-einwohner-083-055,geprüft,Georges Favey,1847–1919,042601,Q3102699,1048572331,avocat ou avocate|Rechtsanwalt,hls,bestätigt: Allianzname «Beauverd» = Ehefrau im HLS
+1896-einwohner-090-014,geprüft,Louis Gagnaux,1851–1921,008033,Q120068,1053874685,personnalité politique|Politiker,hls,bestätigt: «chef de service» im Erziehungsdepartement
+1896-einwohner-090-073,geprüft,Jean-Louis Galliard,1813–1899,041415,Q3166776,1049997891,Beamter|fonctionnaire,hls,bestätigt: Allianzname «Vulliemin» = Ehefrau im HLS
+1896-einwohner-092-006,geprüft,Jules Gaudard,1833–1917,031350,Q3188607,1070598887,ingénieur civil|Bauingenieur|professeur d'université|Hochschullehrer|cadre dirig,hls,bestätigt: Professor
+1896-einwohner-092-071,geprüft,Adolphe Gavillet,1857–1939,022758,Q96318916,1122610947,,hls,bestätigt: Redaktor des «Grütli»; «Gavillet-Glaridon» = Elise-Rose Glardon
+1896-einwohner-098-023,geprüft,Jules Gonin,1870–1935,014384,Q3188627,143223348,ophtalmologue|Augenarzt|médecin|Arzt,hls,bestätigt: Augenarzt
+1896-einwohner-098-025,geprüft,Louis Gonin,1827–1898,031362,Q78062674,1070598976,ingénieur civil|Bauingenieur|Ingenieur|ingénieur ou ingénieure,hls,bestätigt: Kantonsingenieur
+1896-einwohner-098-027,geprüft,Edouard Gonin,1842–1926,030618,Q96319013,1080567399,,hls,bestätigt: Allianzname «Trog» = Ehefrau im HLS
+1896-einwohner-098-083,geprüft,Louis Goumaz,1874–1953,011218,Q96319002,1061154580,dialectologue|Dialektologe,hls,bestätigt: Student; Theologiestudium in Lausanne bis 1897
+1896-einwohner-099-041,geprüft,Paul Ferdinand Grand,1822–1898,023737,Q96318993,1078432368,,hls,"plausibel: Rentner; ledig, in Lausanne gestorben 1898"
+1896-einwohner-102-021,geprüft,Julien Gruaz,1868–1952,009583,Q3189513,1059653907,numismate|Numismatiker|conservateur ou conservatrice de musée|Kurator,hls,bestätigt: 1907 «adj. au Musée cantonal»
+1896-einwohner-103-015,geprüft,François Guex,1861–1918,024734,Q3084792,1049998103,Pädagoge|pédagogue,hls,"bestätigt: Direktor des Lehrerseminars, Professor der Pädagogik"
+1896-einwohner-104-047,geprüft,René Guisan,1874–1934,011223,Q78063618,126453748,théologien ou théologienne|Theologe,hls,"bestätigt: Professor, gleiche Adresse Bourg 32 in beiden Bänden"
+1896-einwohner-106-007,geprüft,Heinrich Hafner,1838–1902,043781,Q110108606,1048652475,juriste|Jurist,hls,bestätigt: Allianzname «Zollner» = Ehefrau im HLS
+1896-einwohner-109-034,geprüft,Aimé-Louis Herminjard,1817–1900,011226,Q2828026,131440853,théologien ou théologienne|Theologe,hls,bestätigt: «prof.» Herminjard in Lausanne
+1896-einwohner-109-068,geprüft,Pierre Herzen,1871–1947,042912,Q4137561,1047611392,Herausgeber|éditeur ou éditrice|chirurgien ou chirurgienne|Chirurg|médecin|Arzt,hls,"bestätigt: wohnt beim Vater, Professor Alexandre Herzen"
+1896-einwohner-109-069,geprüft,Alexander Alexandrowitsch Herzen,1839–1906,041732,Q2833388,104131160,Neurophysiologe|neurophysiologiste|Arzt|médecin,hls,bestätigt: Allianzname «Felici» = Ehefrau im HLS
+1896-einwohner-114-006,geprüft,Francis Isoz,1856–1910,029113,Q3081504,1046578197,Architekt|architecte,hls,bestätigt: Allianzname «Blant» = Ehefrau im HLS
+1896-einwohner-117-093,geprüft,Adolphe Jordan,1845–1900,004332,Q365745,1050012380,Politiker|personnalité politique,hls,bestätigt: Allianzname «Martin» = Ehefrau im HLS
+1896-einwohner-120-072,geprüft,Gustave-Adolphe Koëlla,1822–1905,020692,Q21554236,1044931027,Chorleiter|chef ou cheffe de chœur|Geiger|violoniste|compositeur ou compositrice,hls,bestätigt: Direktor der Musikschule
+1896-einwohner-121-005,geprüft,Jean-Jacques Kohler,1860–1930,030582,Q96418226,129526339,Unternehmer|entrepreneur ou entrepreneuse,hls,bestätigt: Schokoladefabrikant; «Kohler-Kohler»: Ehefrau ist seine Cousine
+1896-einwohner-126-068,geprüft,Ferdinand Lecomte,1826–1899,023964,Q3068605,138257574,soldat|Soldat|Journalist|journaliste|historien ou historienne militaire|Militärh,hls,bestätigt: Allianzname «Panchaud» = Ehefrau im HLS
+1896-einwohner-130-056,geprüft,Raphaël Lugeon,1862–1943,027741,Q3419478,106488833X,médailleur ou médailleuse|Medailleur|sculpteur ou sculptrice|Bildhauer,hls,bestätigt: Allianzname «Bludoff» = Ehefrau im HLS
+1896-einwohner-132-087,geprüft,Paul Maillefer,1862–1929,004336,Q119820,126680892,Historiker|personnalité politique|historien ou historienne|Politiker,hls,bestätigt: Professor der Geschichte; «Maillefer-Maillefer»: erste Frau war seine Cousine
+1896-einwohner-137-062,geprüft,Charles Emile Masson,1864–1939,030718,Q78066030,1080703136,,hls,bestätigt: Allianzname «Imer» = Ehefrau im HLS
+1896-einwohner-141-014,geprüft,Paul Louis Mercanton,1876–1963,028880,Q3370332,116886692,Glaziologe|glaciologue|météorologue|Meteorologe|physicien ou physicienne|Physike,hls,bestätigt: Professor für Elektrizitätslehre
+1896-einwohner-141-043,geprüft,Jean-Jacques Mercier-de Molin,1859–1932,030802,Q3166351,1023724669,philanthrope|Philanthrop|personnalité du monde des affaires|Geschäftsmann,hls,bestätigt: Allianzname «de Molin» = Ehefrau im HLS
+1896-einwohner-145-012,geprüft,Alfred Millioud,1864–1929,031584,Q96484583,1064712673,Linguist|linguiste|Archivar|archiviste|historien ou historienne|Historiker|Schri,hls,bestätigt: Staatsarchiv
+1896-einwohner-145-020,geprüft,Maurice Millioud,1865–1925,044345,Q78066667,102183643,Soziologe|sociologue,hls,bestätigt: Allianzname «Yersin» = Ehefrau im HLS
+1896-einwohner-147-085,geprüft,Marc Morel,1843–1931,004342,Q18414741,1047355035,Bankier|banquier|Rechtsanwalt|avocat ou avocate|personnalité politique|Politiker,hls,bestätigt: Allianzname «Marcel» = Ehefrau im HLS
+1896-einwohner-147-087,geprüft,Joseph Karl Pankraz Morel,1825–1900,004002,Q29352190,102323887,avocat ou avocate|juge fédéral|Bundesrichter|Politiker|personnalité politique|Re,hls,bestätigt: Allianzname «Tanner» = Ehefrau im HLS
+1896-einwohner-148-054,geprüft,Fanny Moser,1872–1953,041381,Q122204,116982411,wissenschaftlicher Illustrator|illustrateur ou illustratrice scientifique|Paraps,hls,plausibel: Rentnerin; Matura 1895 in Lausanne. Die Mutter heisst gleich
+1896-einwohner-150-076,geprüft,Maurice Muret,1863–1954,014566,Q94850690,117186996,Gynäkologe|gynécologue|médecin|Arzt,hls,bestätigt: Gynäkologe; «Muret-Auberjonais» = Clarisse Auberjonois
+1896-einwohner-151-082,geprüft,Marcel Ney,1874–1928,031849,Q78067489,127839313,statisticien ou statisticienne|Statistiker,hls,bestätigt: 1896 Student; der einzige Marcel Ney
+1896-einwohner-154-030,geprüft,Franck Olivier,1869–1964,042643,Q3082226,1014319382,administrateur ou administratrice|Administrator|philologue|Philologe|Lehrer|ense,hls,bestätigt: Philologe; «Olivier-Correvon» = Cécile Correvon
+1896-einwohner-154-062,geprüft,Louis Ossent,1852–1932,,Q130478738,,Fotograf|photographe,wikidata,bestätigt: Fotograf
+1896-einwohner-155-001,geprüft,Émile Paccaud,1836–1915,030722,Q3588682,1080996680,personnalité politique|Politiker,hls,bestätigt: Direktor der Waadtländer Kantonalbank
+1896-einwohner-157-017,geprüft,Adrien Palaz,1863–1930,031621,Q2825230,1070919055,professeur d'université|Hochschullehrer|Ingenieur|ingénieur ou ingénieure,hls,bestätigt: Allianzname «Gourraud» = Ehefrau im HLS
+1896-einwohner-158-011,geprüft,Vilfredo Pareto,1848–1923,041419,Q11031,118591711,ingénieur ou ingénieure|Wirtschaftswissenschaftler|économiste|Mathematiker|mathé,hls,bestätigt: Professor; Ehefrau Alessandrina Bakunin
+1896-einwohner-158-081,geprüft,David Paschoud,1845–1924,004862,Q1176056,1053890508,personnalité politique|Politiker,hls,bestätigt: Allianzname «Lugrin» = Ehefrau im HLS
+1896-einwohner-167-079,geprüft,Charles Frédéric Porret,1845–1921,011308,Q78068897,1080108351,théologien ou théologienne|Theologe,hls,bestätigt: Allianzname «Bonjour» = Ehefrau im HLS
+1896-einwohner-169-042,geprüft,Siegfried Rabow,1848–1931,014585,Q4386749,116321415,médecin|Arzt,hls,bestätigt: Arzt; «Rabow-Sevinson» = Helene Levison
+1896-einwohner-169-059,geprüft,Paul Rambert,1866–1932,016255,Q93251503,105994457X,juriste|Jurist,hls,"bestätigt: Anwalt, Professor der Rechte"
+1896-einwohner-170-041,geprüft,Oscar Rapin,1870–1941,023058,Q1573590,1029448159,personnalité politique|Politiker,hls,"bestätigt: Dr. iur., Anwalt"
+1896-einwohner-170-045,geprüft,Oscar Rapin,1847–1902,014588,Q2032909,1047891190,gynécologue|Gynäkologe|professeur d'université|Hochschullehrer|médecin|Arzt,hls,bestätigt: Allianzname «Liechti» = Ehefrau im HLS
+1896-einwohner-173-048,geprüft,Archibald Reiss,1875–1929,027224,Q77782,119088320,Fotograf|photographe|publiciste|Publizist|criminologue|Kriminologe|professeur d',hls,bestätigt: Professor der Polizeifotografie
+1896-einwohner-173-065,geprüft,Georges Renard,1847–1930,028425,Q14869771,130207888,Volkswirt|économiste|historien ou historienne|Historiker|poète ou poétesse|Dicht,hls,bestätigt: Allianzname «Bugnon» = Ehefrau im HLS
+1896-einwohner-173-083,geprüft,Julien Renevier,1847–1907,,Q26943605,1077453086,Maler|artiste peintre,wikidata,bestätigt: Maler
+1896-einwohner-174-001,geprüft,Eugène Renevier,1831–1906,028919,Q116809,117723177,Paläontologe|paléontologue|Pädagoge|pédagogue|Geologe|géologue,hls,bestätigt: Allianzname «Millmann» = Ehefrau im HLS
+1896-einwohner-179-036,geprüft,Ernest Roguin,1851–1947,016257,Q59528005,,professeur d'université|Hochschullehrer|juriste|Jurist,hls,bestätigt: Professor der Rechte
+1896-einwohner-179-081,geprüft,Henri Roorda,1870–1925,016163,Q3131941,138320306,chroniqueur ou chroniqueuse|auteur comique|Humorist|professeur de mathématiques|,hls,bestätigt: Mathematiklehrer; Ehefrau Emilie Ragozzi
+1896-einwohner-181-003,geprüft,Edmond Rossier,1865–1945,015240,Q3047979,1017255997,Journalist|journaliste|Hochschullehrer|professeur d'université|théologien ou thé,hls,bestätigt: Allianzname «Terry» = Ehefrau im HLS
+1896-einwohner-181-054,geprüft,Emil Rott,1852–1905,043784,Q55681838,1049272889,juriste|Jurist,hls,bestätigt: Bundesrichter
+1896-einwohner-182-077,geprüft,César Roux,1857–1934,014606,Q118027,117597899,professeur d'université|Hochschullehrer|chirurgien ou chirurgienne|Chirurg|médec,hls,"bestätigt: Allianzname «Begoune», «Bégoune» = Ehefrau im HLS"
+1896-einwohner-183-040,geprüft,Marc Ruchet,1853–1912,004361,Q124106,129954241,juriste|Jurist|personnalité politique|Politiker|avocat ou avocate|Rechtsanwalt,hls,bestätigt: Allianzname «Hartmann» = Ehefrau im HLS
+1896-einwohner-184-048,geprüft,Robert Rychner,1851–1922,030759,Q78070543,1081161434,,hls,bestätigt: Allianzname «Rapin» = Ehefrau im HLS
+1896-einwohner-189-021,geprüft,Jean Balthasar Schnetzler,1823–1896,028938,Q15428420,116844671,Botaniker|botaniste|Mykologe|mycologue|Hochschullehrer|professeur d'université|N,hls,bestätigt: Allianzname «Berdež» = Ehefrau im HLS
+1896-einwohner-189-023,geprüft,André Schnetzler,1855–1911,008041,Q2652723,104430846X,personnalité politique|Politiker,hls,bestätigt: Allianzname «Vincent» = Ehefrau im HLS
+1896-einwohner-189-052,geprüft,Sidney Schopfer,1862–1938,004898,Q99305228,105426127X,personnalité politique|Politiker,hls,"bestätigt: Dr. iur., Anwalt in Lausanne"
+1896-einwohner-191-016,geprüft,Henri Secretan,1856–1916,014637,Q2949463,1027700772,auteur ou autrice|Autor|médecin|Arzt,hls,"bestätigt: Arzt in Lausanne, ledig"
+1896-einwohner-191-027,geprüft,Édouard Secretan,1848–1917,004365,Q3580032,121534472,Journalist|journaliste|juriste|Jurist|personnalité politique|Politiker,hls,bestätigt: Allianzname «Chappuis» = Ehefrau im HLS
+1896-einwohner-191-036,geprüft,Louis Secretan,1852–1902,014636,Q109810765,140514678,médecin|Arzt,hls,bestätigt: Arzt am Kantonsspital; «Secretan-Stræuli» = Eugénie Streuli
+1896-einwohner-191-037,geprüft,Eugène Secretan,1839–1919,049514,Q3060169,1059654504,Journalist|journaliste|Hochschullehrer|professeur d'université|éditeur associé|R,hls,bestätigt: Allianzname «Terrisse» = Ehefrau im HLS
+1896-einwohner-192-016,geprüft,Elisa Serment,1865–1957,009389,Q96381738,1062530144,féministe|Feminist|suffragiste|Suffragist|militant ou militante|Aktivist|infirmi,hls,"bestätigt: wohnt bei der Mutter, «Serment-Francillon»"
+1896-einwohner-192-032,geprüft,Henri Siber,1831–1905,030727,Q78071282,1081683333,,hls,bestätigt: Stadtrat («municipal»); «Siber-Guehrwiller» = Elisabeth Gawiller
+1896-einwohner-193-028,geprüft,Charles-Henri Soldan,1855–1900,004863,Q55682691,1054262128,juriste|Jurist,hls,"bestätigt: Bundesrichter, Redaktor des «Journal des Tribunaux»"
+1896-einwohner-194-080,geprüft,Heinrich Stamm,1827–1905,004242,Q94892099,1049961013,Politiker|personnalité politique|enseignant ou enseignante|Lehrer,hls,bestätigt: Allianzname «Gelzer» = Ehefrau im HLS
+1896-einwohner-195-089,geprüft,Heinrich Stilling,1853–1911,014654,Q1598968,117259543,philanthrope|Philanthrop|Akademiker|universitaire|pathologiste|Pathologe|profess,hls,bestätigt: Allianzname «Dor» = Ehefrau im HLS
+1896-einwohner-198-037,geprüft,Edouard Tallichet,1828–1911,016009,Q55675129,117198714,éditeur associé|Redakteur,hls,bestätigt: Direktor der «Bibliothèque universelle»
+1896-einwohner-199-064,geprüft,Henri Thélin,1867–1963,004368,Q78073004,1054262934,personnalité politique|Politiker|Richter|juge,hls,bestätigt: Anwalt in Lausanne
+1896-einwohner-201-018,geprüft,Charles François Trachsel,1816–1907,031440,Q52154839,1018548122,numismate|Numismatiker|Philosoph|philosophe,hls,"bestätigt: Sprachlehrer, gleiche Adresse in beiden Bänden"
+1896-einwohner-202-070,geprüft,Alfred Tzaut,1868–1938,031923,Q78073744,127120971,ingénieur mécanicien|Maschinenbauingenieur,hls,bestätigt: Ingenieur
+1896-einwohner-203-063,geprüft,Benjamin Vallotton,1877–1962,016178,Q2896259,1045784680,écrivain ou écrivaine|Schriftsteller,hls,bestätigt: Student; Theologie in Lausanne bis 1899
+1896-einwohner-203-083,geprüft,Paul Vallotton,1864–1936,027780,Q121761604,1072170868,Galerist|galeriste|collectionneur ou collectionneuse d'œuvres d'art|Kunstsammler,hls,bestätigt: Allianzname «Bathe» = Ehefrau im HLS
+1896-einwohner-204-039,geprüft,Berthold van Muyden,1852–1912,031587,Q828100,1055171754,Politiker|personnalité politique|historien ou historienne|Historiker,hls,bestätigt: Allianzname «Morel» = Ehefrau im HLS
+1896-einwohner-204-040,geprüft,Fédor van Muyden,1845–1919,030721,Q78067312,1080996133,,hls,bestätigt: am Artikel geprüft; «van Muyden-Sautter» ist seine Mutter
+1896-einwohner-206-053,geprüft,Jaques-François Viquerat,1838–1904,004372,Q78074184,1059120089,personnalité politique|Politiker,hls,bestätigt: Allianzname «Peytregnet» = Ehefrau im HLS
+1896-einwohner-206-087,geprüft,Ferdinand Virieux,1855–1924,004864,Q96411180,1054265275,,hls,bestätigt: Allianzname «Chevalley» = Ehefrau im HLS
+1896-einwohner-209-005,geprüft,Charles Vuillermet,1849–1918,035089,Q2960404,1072172747,dessinateur ou dessinatrice|Zeichner|artiste peintre|Maler,hls,bestätigt: Maler
+1896-einwohner-209-006,geprüft,Joseph Vuillermet,1846–1913,,Q3185764,1089642504,artiste peintre|Maler,wikidata,"bestätigt: Maler, wohnt bei Charles Vuillermet"
+1896-einwohner-209-020,geprüft,Henri Vuilleumier,1841–1925,011330,Q3132167,107095697X,théologien ou théologienne|Theologe|historien ou historienne|Historiker|Pastor|p,hls,bestätigt: Allianzname «Gaulis» = Ehefrau im HLS
+1896-einwohner-210-012,geprüft,Léon Walras,1834–1910,041426,Q13509,118806068,Wirtschaftswissenschaftler|économiste|Hochschullehrer|professeur d'université|Vo,hls,bestätigt: Allianzname «Mailly» = Ehefrau im HLS
+1896-einwohner-210-096,geprüft,Hans Weber,1839–1918,003805,Q17305236,1050805860,Journalist|journaliste|juriste|Jurist|personnalité politique|Politiker|Rechtsanw,hls,bestätigt: Allianzname «Wagner» = Ehefrau im HLS
+1896-einwohner-212-067,geprüft,Henri-Auguste Widmer,1853–1939,027788,Q3130340,121487636,mécène|Mäzen|collectionneur ou collectionneuse d'œuvres d'art|Kunstsammler|médec,hls,bestätigt: Allianzname «Curtat» = Ehefrau im HLS
+1896-einwohner-217-064,geprüft,Louis Zwahlen,1857–1919,030751,Q3263337,1082225800,ferronnier|Eisenarbeiter|entrepreneur ou entrepreneuse|Unternehmer|personnalité ,hls,"bestätigt: Allianzname «Girardet», «Jordan - Roussy» = Ehefrau im HLS"
+1907-berufe-314-018,geprüft,Joseph Diémand,1876–1952,030633,Q96301254,1080462627,,hls,bestätigt: Allianzname «Nicole» = Ehefrau im HLS
+1907-berufe-315-010,geprüft,Charles-François Bonjour,1870–1961,029104,Q63196665,1046108727,professeur d'université|Hochschullehrer|Architekt|architecte,hls,"bestätigt: Architekt, unterrichtet an der Universität"
+1907-berufe-315-011,geprüft,René Bonnard,1882–1949,,Q98809190,1177960664,Architekt|architecte,wikidata,bestätigt: Architekt
+1907-berufe-315-025,geprüft,Georges Épitaux,1873–1957,042637,Q3103722,13310964X,Architekt|architecte,hls,bestätigt: Allianzname «Notz» = Ehefrau im HLS
+1907-berufe-315-038,geprüft,Francis Isoz,1856–1910,029113,Q3081504,1046578197,Architekt|architecte,hls,"bestätigt: Architekt, gleiche Adresse wie «Isoz-Blant»"
+1907-berufe-315-040,geprüft,Eugène Jost,1865–1946,045624,Q117994,123298024,Architekt|architecte,hls,"bestätigt: Architekt, gleiche Adresse wie «Jost-Neukirch»"
+1907-berufe-315-047,geprüft,Jakob Heinrich Meyer,1856–1930,029116,Q90850770,1046853716,Architekt|architecte,hls,plausibel: Architekt; andere Adresse als «Meyer-Raach»
+1907-berufe-319-009,geprüft,Aloïs de Meuron,1854–1934,004340,Q2839374,1053884621,personnalité politique|Politiker,hls,bestätigt: Anwalt; «de Meuron-Auberjonnois» = Marguerite Auberjonois
+1907-berufe-319-013,geprüft,Alphonse Dubuis,1866–1936,004314,Q2839778,105366821X,personnalité politique|Politiker,hls,bestätigt: Anwalt in Lausanne
+1907-berufe-319-017,geprüft,Charles Gorgerat,1879–1950,004912,Q78062723,1053875290,personnalité politique|Politiker,hls,bestätigt: Anwalt in Lausanne
+1907-berufe-319-022,geprüft,Oscar Rapin,1870–1941,023058,Q1573590,1029448159,personnalité politique|Politiker,hls,"bestätigt: Dr. iur., Anwalt"
+1907-berufe-319-024,geprüft,André Schnetzler,1855–1911,008041,Q2652723,104430846X,personnalité politique|Politiker,hls,bestätigt: Anwalt; Büroadresse
+1907-berufe-319-025,geprüft,Sidney Schopfer,1862–1938,004898,Q99305228,105426127X,personnalité politique|Politiker,hls,"bestätigt: Dr. iur., Anwalt in Lausanne"
+1907-berufe-319-027,geprüft,Henri Thélin,1867–1963,004368,Q78073004,1054262934,personnalité politique|Politiker|Richter|juge,hls,bestätigt: Anwalt in Lausanne
+1907-berufe-319-033,geprüft,Robert Cossy,1861–1920,004297,Q2156773,1053628471,personnalité politique|Politiker,hls,bestätigt: «conseiller d'Etat»
+1907-berufe-319-035,geprüft,Benjamin Dumur,1838–1915,042600,Q2896062,1064704891,historien ou historienne|Historiker|juriste|Jurist,hls,bestätigt: Präsident des Bezirksgerichts Lausanne
+1907-berufe-319-044,geprüft,Marc Morel,1843–1931,004342,Q18414741,1047355035,Bankier|banquier|Rechtsanwalt|avocat ou avocate|personnalité politique|Politiker,hls,"bestätigt: Bankier, gleiche Adresse wie «Morel-Marcel»"
+1907-berufe-319-046,geprüft,Paul Rambert,1866–1932,016255,Q93251503,105994457X,juriste|Jurist,hls,"bestätigt: Anwalt, Professor der Rechte"
+1907-berufe-319-047,geprüft,Ernest Roguin,1851–1947,016257,Q59528005,,professeur d'université|Hochschullehrer|juriste|Jurist,hls,bestätigt: Professor der Rechte
+1907-berufe-319-050,geprüft,Anton Suter,1863–1942,023085,Q125396498,,,hls,"plausibel: Jurist, seit 1900 in Lausanne; nur die Initiale"
+1907-berufe-334-044,geprüft,Jean Jules Amann,1859–1939,043149,Q21505154,139593446,Bryologe|bryologiste|Botaniker|botaniste|Apotheker|pharmacien ou pharmacienne,hls,bestätigt: Apotheker und Privatdozent
+1907-berufe-334-048,geprüft,Heinrich Brunner,1847–1910,028791,Q90408506,1045250171,Chemiker|chimiste,hls,bestätigt: Allianzname «Duperrex» = Ehefrau im HLS
+1907-berufe-334-050,geprüft,Ernest Chuard,1857–1942,004292,Q118239,123632048,professeur d'université|Hochschullehrer|Chemiker|chimiste|personnalité politique,hls,"bestätigt: Professor, gleiche Adresse wie «Chuard-Pittet»"
+1907-berufe-334-063,geprüft,Heinrich Stilling,1853–1911,014654,Q1598968,117259543,philanthrope|Philanthrop|Akademiker|universitaire|pathologiste|Pathologe|profess,hls,bestätigt: Allianzname «Dor» = Ehefrau im HLS
+1907-berufe-351-036,geprüft,Paul Allenspach,1854–1930,015213,Q96344518,1052911153,éditeur ou éditrice|Verleger|personnalité politique|Politiker|enseignant ou ense,hls,bestätigt: Drucker
+1907-berufe-352-047,geprüft,Emmanuel Bellorini,1863–1939,030688,Q78057282,1080274049,,hls,bestätigt: Bauunternehmer
+1907-berufe-360-006,geprüft,Emil Kirchhofer,1871–1944,043798,Q96322082,1059899310,juriste|Jurist,hls,bestätigt: Gerichtsschreiber am Bundesgericht
+1907-berufe-360-009,geprüft,Theodor Weiss,1868–1936,043795,Q94900083,1049453921,juriste|Jurist|Richter|juge,hls,bestätigt: Allianzname «Leresche» = Ehefrau im HLS
+1907-berufe-363-025,geprüft,Paul Allenspach,1854–1930,015213,Q96344518,1052911153,éditeur ou éditrice|Verleger|personnalité politique|Politiker|enseignant ou ense,hls,bestätigt: Drucker
+1907-berufe-363-030,geprüft,Jules Couchoud,1861–1927,030616,Q96287119,1080462368,,hls,bestätigt: Drucker am Mauborget
+1907-berufe-363-058,geprüft,Joseph Bobst,1862–1935,030780,Q3184620,1080381082,Industrieller|industriel ou industrielle|imprimeur ou imprimeuse|Drucker,hls,bestätigt: Druckereibedarf
+1907-berufe-364-015,geprüft,Constant Butticaz,1858–1938,031307,Q96281447,1070586358,,hls,"bestätigt: Ingenieur, gleiche Adresse wie «Butticaz-Mercanton»"
+1907-berufe-364-036,geprüft,Auguste Dommer,1869–1939,031328,Q96317568,1070589780,architecte|Architekt,hls,bestätigt: Ingenieur und Professor
+1907-berufe-364-037,geprüft,Victor Duboux,1851–1919,004865,Q28112580,1053668201,Politiker|personnalité politique,hls,bestätigt: Ingenieur in Lausanne; «Duboux-Blondel» ist seine Mutter und bleibt ohne Verknüpfung
+1907-berufe-364-058,geprüft,Jean Landry,1875–1940,031499,Q971765,129424242,professeur d'université|Hochschullehrer|Ingenieur|ingénieur ou ingénieure,hls,bestätigt: Allianzname «Chossat» = Ehefrau im HLS
+1907-berufe-364-068,geprüft,Paul Louis Mercanton,1876–1963,028880,Q3370332,116886692,Glaziologe|glaciologue|météorologue|Meteorologe|physicien ou physicienne|Physike,hls,bestätigt: Professor für Elektrizitätslehre
+1907-berufe-365-007,geprüft,Robert Rychner,1851–1922,030759,Q78070543,1081161434,,hls,bestätigt: Allianzname «Rapin» = Ehefrau im HLS
+1907-berufe-365-023,geprüft,Ami Campiche,1846–1911,004284,Q2843182,1053624727,personnalité politique|Politiker,hls,bestätigt: Allianzname «Gueissaz» = Ehefrau im HLS
+1907-berufe-365-043,geprüft,Ernest Briod,1875–1954,008059,Q132157729,1060386976,,hls,"bestätigt: Deutschlehrer, gleiche Adresse wie «Briod-Nicole»"
+1907-berufe-368-071,geprüft,Louis Henri Bornand,1862–1927,005025,Q78058551,107659221X,Kommandant|commandant|juriste|Jurist|Politiker|personnalité politique,hls,bestätigt: Untersuchungsrichter («juge informateur») in Lausanne
+1907-berufe-374-023,geprüft,Louis Bourget,1856–1913,014300,Q3261336,117623199,pharmacien ou pharmacienne|Apotheker|médecin|Arzt,hls,bestätigt: Professor der Medizin
+1907-berufe-374-030,geprüft,Édouard de Cérenville,1843–1915,014316,Q3580074,188440585,professeur d'université|Hochschullehrer|personnalité politique|Politiker|médecin,hls,bestätigt: Professor der inneren Medizin; «de Cérenville-Decoppet» = Constance de Coppet
+1907-berufe-374-032,geprüft,Paul Demiéville,1855–1947,014334,Q2059261,1064720064,professeur d'université|Hochschullehrer,hls,bestätigt: Allianzname «Manuel» = Ehefrau im HLS
+1907-berufe-374-034,geprüft,Émile Dind,1855–1932,004312,Q275048,1047609002,personnalité politique|Politiker|médecin|Arzt,hls,bestätigt: Arzt und Professor der Dermatologie; «Dind-Anders» = Adèle Anderes
+1907-berufe-374-036,geprüft,Marc Dufour,1843–1910,014341,Q121859,117660620,Politiker|médecin|Arzt|ophtalmologue|Augenarzt|personnalité politique,hls,bestätigt: Allianzname «Blumer» = Ehefrau im HLS
+1907-berufe-374-041,geprüft,Marie Feyler,1865–1947,,Q108133926,,médecin|Arzt,wikidata,bestätigt: Ärztin
+1907-berufe-374-043,geprüft,Jules Gonin,1870–1935,014384,Q3188627,143223348,ophtalmologue|Augenarzt|médecin|Arzt,hls,bestätigt: Augenarzt
+1907-berufe-374-049,geprüft,Charles Krafft,1863–1921,014438,Q1065192,118565958,Chirurg|chirurgien ou chirurgienne|médecin|Arzt,hls,bestätigt: Allianzname «Domela - Nieuwenhuis» = Ehefrau im HLS
+1907-berufe-375-005,geprüft,Maurice Muret,1863–1954,014566,Q94850690,117186996,Gynäkologe|gynécologue|médecin|Arzt,hls,bestätigt: Gynäkologe; «Muret-Auberjonais» = Clarisse Auberjonois
+1907-berufe-375-007,geprüft,Placide Nicod,1876–1953,017720,Q2097892,119349094,professeur d'université|chirurgien ou chirurgienne|Chirurg|Hochschullehrer,hls,bestätigt: Orthopäde in Lausanne
+1907-berufe-375-018,geprüft,César Roux,1857–1934,014606,Q118027,117597899,professeur d'université|Hochschullehrer|chirurgien ou chirurgienne|Chirurg|médec,hls,"bestätigt: Allianzname «Begoune», «Bégoune» = Ehefrau im HLS"
+1907-berufe-375-022,geprüft,Henri Secretan,1856–1916,014637,Q2949463,1027700772,auteur ou autrice|Autor|médecin|Arzt,hls,"bestätigt: Arzt in Lausanne, ledig"
+1907-berufe-381-033,geprüft,Gabriel Chamorel,1870–1958,042618,Q78059986,1059421062,,hls,bestätigt: Pfarrer in Lausanne seit 1903
+1907-berufe-381-037,geprüft,Jules Savary,1866–1929,008986,Q98918816,1049945034,,hls,"bestätigt: Pfarrer, unterrichtet am Lehrerseminar"
+1907-berufe-382-045,geprüft,Charles Vuillermet,1849–1918,035089,Q2960404,1072172747,dessinateur ou dessinatrice|Zeichner|artiste peintre|Maler,hls,bestätigt: Maler
+1907-berufe-382-046,geprüft,Joseph Vuillermet,1846–1913,,Q3185764,1089642504,artiste peintre|Maler,wikidata,"bestätigt: Maler, wohnt bei Charles Vuillermet"
+1907-berufe-390-032,geprüft,Hermann Amstein,1840–1923,,Q102243149,,Herausgeber|professeur d'université|Hochschullehrer|éditeur ou éditrice|Mathemat,wikidata,bestätigt: Professor der Mathematik
+1907-berufe-390-036,geprüft,Henri Blanc,1859–1930,028780,Q3130690,117605875,Kurator|Zoologe|zoologiste|conservateur ou conservatrice de musée,hls,bestätigt: Allianzname «Frey» = Ehefrau im HLS
+1907-berufe-390-038,geprüft,Charles-François Bonjour,1870–1961,029104,Q63196665,1046108727,professeur d'université|Hochschullehrer|Architekt|architecte,hls,"bestätigt: Architekt, unterrichtet an der Universität"
+1907-berufe-390-041,geprüft,Louis Bourget,1856–1913,014300,Q3261336,117623199,pharmacien ou pharmacienne|Apotheker|médecin|Arzt,hls,bestätigt: Professor der Medizin
+1907-berufe-390-042,geprüft,Heinrich Brunner,1847–1910,028791,Q90408506,1045250171,Chemiker|chimiste,hls,bestätigt: Allianzname «Duperrex» = Ehefrau im HLS
+1907-berufe-390-043,geprüft,Édouard Bugnion,1845–1939,014311,Q3579763,117153303,Entomologe|entomologiste|Zoologe|zoologiste|vétérinaire|Tierarzt|médecin|Arzt,hls,bestätigt: Allianzname «Forel» = Ehefrau im HLS
+1907-berufe-390-050,geprüft,Eugène Dandiran,1825–1912,011094,Q96298228,1080092927,,hls,"bestätigt: Professor der Theologie, gleiche Adresse wie «Dandiran-Piguet»"
+1907-berufe-390-056,geprüft,Paul Demiéville,1855–1947,014334,Q2059261,1064720064,professeur d'université|Hochschullehrer,hls,bestätigt: Allianzname «Manuel» = Ehefrau im HLS
+1907-berufe-391-002,geprüft,Émile Dind,1855–1932,004312,Q275048,1047609002,personnalité politique|Politiker|médecin|Arzt,hls,bestätigt: Arzt und Professor der Dermatologie; «Dind-Anders» = Adèle Anderes
+1907-berufe-391-003,geprüft,Auguste Dommer,1869–1939,031328,Q96317568,1070589780,architecte|Architekt,hls,bestätigt: Ingenieur und Professor
+1907-berufe-391-006,geprüft,Marc Dufour,1843–1910,014341,Q121859,117660620,Politiker|médecin|Arzt|ophtalmologue|Augenarzt|personnalité politique,hls,bestätigt: Allianzname «Blumer» = Ehefrau im HLS
+1907-berufe-391-014,geprüft,Bruno Galli-Valerio,1867–1943,041414,Q36515804,123907993,alpiniste|Bergsteiger|Entomologe|entomologiste|vétérinaire|Tierarzt|médecin|Arzt,hls,bestätigt: Professor der Medizin
+1907-berufe-391-018,geprüft,François Guex,1861–1918,024734,Q3084792,1049998103,Pädagoge|pédagogue,hls,"bestätigt: Direktor des Lehrerseminars, Professor der Pädagogik"
+1907-berufe-391-025,geprüft,Jean Landry,1875–1940,031499,Q971765,129424242,professeur d'université|Hochschullehrer|Ingenieur|ingénieur ou ingénieure,hls,bestätigt: Allianzname «Chossat» = Ehefrau im HLS
+1907-berufe-391-028,geprüft,Maurice Lugeon,1870–1953,028876,Q116170,11731434X,Geologe|géologue,hls,bestätigt: Allianzname «Welti» = Ehefrau im HLS
+1907-berufe-391-031,geprüft,Paul Maillefer,1862–1929,004336,Q119820,126680892,Historiker|personnalité politique|historien ou historienne|Politiker,hls,bestätigt: Professor der Geschichte; «Maillefer-Maillefer»: erste Frau war seine Cousine
+1907-berufe-391-033,geprüft,Gustave Martinet,1861–1928,031524,Q78065911,1070610569,,hls,bestätigt: Allianzname «Dagon» = Ehefrau im HLS
+1907-berufe-391-037,geprüft,Paul Louis Mercanton,1876–1963,028880,Q3370332,116886692,Glaziologe|glaciologue|météorologue|Meteorologe|physicien ou physicienne|Physike,hls,bestätigt: Professor für Elektrizitätslehre
+1907-berufe-391-041,geprüft,Maurice Millioud,1865–1925,044345,Q78066667,102183643,Soziologe|sociologue,hls,bestätigt: Allianzname «Yersin» = Ehefrau im HLS
+1907-berufe-391-043,geprüft,Maurice Muret,1863–1954,014566,Q94850690,117186996,Gynäkologe|gynécologue|médecin|Arzt,hls,bestätigt: Gynäkologe; «Muret-Auberjonais» = Clarisse Auberjonois
+1907-berufe-391-047,geprüft,Vilfredo Pareto,1848–1923,041419,Q11031,118591711,ingénieur ou ingénieure|Wirtschaftswissenschaftler|économiste|Mathematiker|mathé,hls,bestätigt: Professor; Ehefrau Alessandrina Bakunin
+1907-berufe-391-051,geprüft,Paul Rambert,1866–1932,016255,Q93251503,105994457X,juriste|Jurist,hls,"bestätigt: Anwalt, Professor der Rechte"
+1907-berufe-391-052,geprüft,Archibald Reiss,1875–1929,027224,Q77782,119088320,Fotograf|photographe|publiciste|Publizist|criminologue|Kriminologe|professeur d',hls,bestätigt: Professor der Polizeifotografie
+1907-berufe-391-053,geprüft,Ernest Roguin,1851–1947,016257,Q59528005,,professeur d'université|Hochschullehrer|juriste|Jurist,hls,bestätigt: Professor der Rechte
+1907-berufe-391-057,geprüft,César Roux,1857–1934,014606,Q118027,117597899,professeur d'université|Hochschullehrer|chirurgien ou chirurgienne|Chirurg|médec,hls,"bestätigt: Allianzname «Begoune», «Bégoune» = Ehefrau im HLS"
+1907-berufe-391-059,geprüft,André Schnetzler,1855–1911,008041,Q2652723,104430846X,personnalité politique|Politiker,hls,bestätigt: Allianzname «Vincent» = Ehefrau im HLS
+1907-berufe-391-066,geprüft,Heinrich Stilling,1853–1911,014654,Q1598968,117259543,philanthrope|Philanthrop|Akademiker|universitaire|pathologiste|Pathologe|profess,hls,bestätigt: Allianzname «Dor» = Ehefrau im HLS
+1907-berufe-392-008,geprüft,Ernest Wilczek,1867–1948,043190,Q3057217,11758035X,collectionneur ou collectionneuse scientifique|wissenschaftlicher Sammler|Mykolo,hls,bestätigt: Professor der Botanik
+1907-berufe-392-010,geprüft,Ernest Ansermet,1883–1969,020533,Q123603,118649574,musicologue|Musikwissenschaftler|arrangeur musical|Arrangeur|Musiker|musicien ou,hls,bestätigt: Mathematiklehrer in Lausanne 1906–1911
+1907-berufe-392-024,geprüft,Charles-François Bonjour,1870–1961,029104,Q63196665,1046108727,professeur d'université|Hochschullehrer|Architekt|architecte,hls,"bestätigt: Architekt, unterrichtet an der Universität"
+1907-berufe-392-027,geprüft,Philippe Bridel,1852–1936,011060,Q94902841,116495960,théologien ou théologienne|Theologe|Pastor|pasteur,hls,bestätigt: Professor der Theologie an der freien Fakultät
+1907-berufe-392-032,geprüft,Eugène Bugnon,1842–1915,004282,Q78059531,1053344775,personnalité politique|Politiker,hls,"bestätigt: unterrichtet an der Landwirtschaftsschule, wohnt in Saint-Prex"
+1907-berufe-392-035,geprüft,Marie Butts,1870–1953,,Q33026838,1347232931,traducteur ou traductrice|Übersetzer|enseignant ou enseignante|écrivain ou écriv,wikidata,plausibel: Englischlehrerin an der Ecole Vinet
+1907-berufe-392-051,geprüft,Lucy Dutoit,1868–1937,031789,Q3266003,1050112172,enseignant ou enseignante|Lehrer,hls,bestätigt: am Artikel geprüft
+1907-berufe-393-027,geprüft,Paul Laufer,1871–1959,011238,Q106096002,1080093648,Theologe|théologien ou théologienne,hls,bestätigt: Theologie an der freien Fakultät
+1907-berufe-393-048,geprüft,Hélène Monastier,1882–1976,023038,Q3144822,1020305622,pacifiste|Pazifist|Unternehmer|entrepreneur ou entrepreneuse|Lehrer|enseignant o,hls,bestätigt: Lehrerin an der Ecole Vinet
+1907-berufe-394-013,geprüft,Charles Frédéric Porret,1845–1921,011308,Q78068897,1080108351,théologien ou théologienne|Theologe,hls,bestätigt: Allianzname «Bonjour» = Ehefrau im HLS
+1907-berufe-394-015,geprüft,Oscar Rapin,1870–1941,023058,Q1573590,1029448159,personnalité politique|Politiker,hls,bestätigt: Allianzname «Hipp» = Ehefrau im HLS
+1907-berufe-394-022,geprüft,Henri Roorda,1870–1925,016163,Q3131941,138320306,chroniqueur ou chroniqueuse|auteur comique|Humorist|professeur de mathématiques|,hls,bestätigt: Mathematiklehrer; Ehefrau Emilie Ragozzi
+1907-berufe-394-029,geprüft,Jules Savary,1866–1929,008986,Q98918816,1049945034,,hls,"bestätigt: Pfarrer, unterrichtet am Lehrerseminar"
+1907-berufe-395-062,geprüft,Gustave Brocher,1850–1931,,Q18011996,1089358598,Übersetzer|avocat ou avocate|enseignant ou enseignante|Rechtsanwalt|Lehrer|tradu,wikidata,"bestätigt: Professor, führt ein Pensionat"
+1907-berufe-396-060,geprüft,Alexandre Denéréaz,1875–1947,020561,Q117335,123301297,Komponist|compositeur ou compositrice|Schriftsteller|écrivain ou écrivaine,hls,bestätigt: Organist an Saint-François
+1907-berufe-399-069,geprüft,Henri Grobet,1864–1930,004327,Q28112676,139850139,personnalité politique|personnalité du monde des affaires|Geschäftsmann|Politike,hls,bestätigt: Allianzname «Roussy» = Ehefrau im HLS
+1907-berufe-402-018,geprüft,Raphaël Lugeon,1862–1943,027741,Q3419478,106488833X,médailleur ou médailleuse|Medailleur|sculpteur ou sculptrice|Bildhauer,hls,bestätigt: Bildhauer; «Lugeon-Bloudoff»
+1907-einwohner-022-008,geprüft,Georges Addor,1860–1938,015212,Q3102159,1052911013,Notar|notaire|Politiker|personnalité politique,hls,bestätigt: Allianzname «Mayor» = Ehefrau im HLS
+1907-einwohner-022-063,geprüft,Albert Affolter,1856–1932,003092,Q78056757,1055121935,juriste|Jurist,hls,bestätigt: Bundesrichter; «Affolter-Holstein» = Maria Elisabeth Höllstin
+1907-einwohner-022-068,geprüft,Georges Agassiz,1846–1910,030678,Q96251738,137511906,biologiste|Biologe,hls,bestätigt: Rentner; «Agassiz-Elisemius» = Cécile Eilshemius
+1907-einwohner-023-057,geprüft,Paul Allenspach,1854–1930,015213,Q96344518,1052911153,éditeur ou éditrice|Verleger|personnalité politique|Politiker|enseignant ou ense,hls,bestätigt: Allianzname «Ancrenaz» = Ehefrau im HLS
+1907-einwohner-024-077,geprüft,Hermann Amstein,1840–1923,,Q102243149,,Herausgeber|professeur d'université|Hochschullehrer|éditeur ou éditrice|Mathemat,wikidata,bestätigt: Professor der Mathematik
+1907-einwohner-026-017,geprüft,Ernest Ansermet,1883–1969,020533,Q123603,118649574,musicologue|Musikwissenschaftler|arrangeur musical|Arrangeur|Musiker|musicien ou,hls,plausibel: der einzige Ernest Ansermet im Band; andere Adresse als im Lehrerverzeichnis
+1907-einwohner-034-059,geprüft,Henri Baud,1878–1967,016361,Q96261864,1114827169,syndicaliste|Gewerkschafter|Typograf|typographe,hls,bestätigt: Allianzname «Rithner» = Ehefrau im HLS
+1907-einwohner-035-076,geprüft,Jean Baup,1880–1955,004877,Q96454335,1053303807,personnalité politique|Politiker,hls,bestätigt: Student; Rechtsstudium in Lausanne bis 1909
+1907-einwohner-037-019,geprüft,Louis Béguin,1879–1957,004910,Q99305231,1053308140,personnalité politique|Politiker,hls,bestätigt: Anwalt
+1907-einwohner-037-084,geprüft,Emmanuel Bellorini,1863–1939,030688,Q78057282,1080274049,,hls,bestätigt: Allianzname «Formica» = Ehefrau im HLS
+1907-einwohner-039-041,geprüft,Victor Bergier,1846–1927,030778,Q78057380,1080374426,,hls,bestätigt: Allianzname «de Meuron» = Ehefrau im HLS
+1907-einwohner-040-035,geprüft,Henri Bersier,1870–1941,004268,Q3130673,1053340079,Politiker|personnalité politique,hls,bestätigt: Kantonsbibliothek; «Bersier-Maeder» = Elise Mäder
+1907-einwohner-041-020,geprüft,Jules-Bernard Bertrand,1882–1943,008587,Q78057523,1063795761,Ethnologe|ethnologue|historien ou historienne|Historiker,hls,plausibel: Student; studierte in Lausanne Pharmazie
+1907-einwohner-042-048,geprüft,Louis Bezencenet,1843–1922,029103,Q3261264,1046108697,architecte|Architekt,hls,bestätigt: Allianzname «Karth» = Ehefrau im HLS
+1907-einwohner-046-013,geprüft,Henri Blanc,1859–1930,028780,Q3130690,117605875,Kurator|Zoologe|zoologiste|conservateur ou conservatrice de musée,hls,bestätigt: Allianzname «Frey» = Ehefrau im HLS
+1907-einwohner-049-002,geprüft,Joseph Bobst,1862–1935,030780,Q3184620,1080381082,Industrieller|industriel ou industrielle|imprimeur ou imprimeuse|Drucker,hls,bestätigt: Allianzname «Hægler» = Ehefrau im HLS
+1907-einwohner-049-059,geprüft,Charles Boiceau,1841–1907,004272,Q1063749,1053340192,avocat ou avocate|personnalité politique|Rechtsanwalt|Politiker,hls,bestätigt: Allianzname «Hollard» = Ehefrau im HLS
+1907-einwohner-051-023,geprüft,Charles-François Bonjour,1870–1961,029104,Q63196665,1046108727,professeur d'université|Hochschullehrer|Architekt|architecte,hls,"bestätigt: Architekt, unterrichtet an der Universität"
+1907-einwohner-051-025,geprüft,Emile Bonjour,1862–1941,041595,Q3052253,1050723546,Kritiker|critique|Journalist|journaliste|conservateur ou conservatrice de musée|,hls,bestätigt: Redaktor der «Revue»
+1907-einwohner-051-026,geprüft,Félix Bonjour,1858–1942,004274,Q120104,1050723562,Journalist|journaliste|éditeur associé|Redakteur|personnalité politique|Politike,hls,"bestätigt: Chefredaktor der «Revue», Journalist"
+1907-einwohner-054-037,geprüft,Louis Henri Bornand,1862–1927,005025,Q78058551,107659221X,Kommandant|commandant|juriste|Jurist|Politiker|personnalité politique,hls,bestätigt: Untersuchungsrichter («juge informateur») in Lausanne
+1907-einwohner-055-078,geprüft,Louis Bourget,1856–1913,014300,Q3261336,117623199,pharmacien ou pharmacienne|Apotheker|médecin|Arzt,hls,bestätigt: Allianzname «Hunziker» = Ehefrau im HLS
+1907-einwohner-059-018,geprüft,Philippe Bridel,1852–1936,011060,Q94902841,116495960,théologien ou théologienne|Theologe|Pastor|pasteur,hls,bestätigt: Professor der Theologie an der freien Fakultät
+1907-einwohner-059-020,geprüft,Georges-Antoine Bridel,1867–1946,046848,Q3102053,1064704689,éditeur ou éditrice|Verleger|Herausgeber|Historiker|historien ou historienne,hls,bestätigt: Allianzname «Gonin» = Ehefrau im HLS
+1907-einwohner-059-037,geprüft,Ernest Briod,1875–1954,008059,Q132157729,1060386976,,hls,bestätigt: Allianzname «Nicole» = Ehefrau im HLS
+1907-einwohner-059-044,geprüft,Gustave Brocher,1850–1931,,Q18011996,1089358598,Übersetzer|avocat ou avocate|enseignant ou enseignante|Rechtsanwalt|Lehrer|tradu,wikidata,"bestätigt: Professor, führt ein Pensionat"
+1907-einwohner-059-070,geprüft,Eugène Bron,1870–1945,042633,Q96269896,1046109227,pompier ou pompière|Feuerwehrmitglied|Architekt|architecte,hls,bestätigt: Allianzname «Cherpit» = Ehefrau im HLS
+1907-einwohner-061-016,geprüft,Heinrich Brunner,1847–1910,028791,Q90408506,1045250171,Chemiker|chimiste,hls,bestätigt: Allianzname «Duperrex» = Ehefrau im HLS
+1907-einwohner-064-002,geprüft,Charles Burnens,1870–1944,030697,Q96281217,1080461884,,hls,bestätigt: Allianzname «Léderrey» = Ehefrau im HLS
+1907-einwohner-064-045,geprüft,Charles Burnier,1860–1929,043751,Q96281192,1044304960,,hls,bestätigt: Allianzname «de Warrand» = Ehefrau im HLS
+1907-einwohner-065-052,geprüft,Constant Butticaz,1858–1938,031307,Q96281447,1070586358,,hls,bestätigt: Allianzname «Mercanton» = Ehefrau im HLS
+1907-einwohner-065-063,geprüft,Marie Butts,1870–1953,,Q33026838,1347232931,traducteur ou traductrice|Übersetzer|enseignant ou enseignante|écrivain ou écriv,wikidata,plausibel: Englischlehrerin an der Ecole Vinet
+1907-einwohner-066-027,geprüft,Alexandre-François-Louis Cailler,1866–1936,003912,Q2643719,1053624719,personnalité politique|Politiker,hls,bestätigt: Allianzname «Bellet» = Ehefrau im HLS
+1907-einwohner-067-024,geprüft,Louis-Marius Campiche,1868–1939,030785,Q78059634,108046199X,,hls,bestätigt: Allianzname «Ambresin» = Ehefrau im HLS
+1907-einwohner-067-027,geprüft,Ami Campiche,1846–1911,004284,Q2843182,1053624727,personnalité politique|Politiker,hls,bestätigt: Allianzname «Gueissaz» = Ehefrau im HLS
+1907-einwohner-071-042,geprüft,Gabriel Chamorel,1870–1958,042618,Q78059986,1059421062,,hls,bestätigt: Pfarrer in Lausanne seit 1903
+1907-einwohner-076-018,geprüft,Ernest Chavannes,1869–1947,030786,Q78060232,1080462155,,hls,bestätigt: Allianzname «Dufour» = Ehefrau im HLS
+1907-einwohner-076-051,geprüft,Henri Chenaux,1864–1935,004290,Q99305192,1053625170,personnalité politique|Politiker,hls,bestätigt: Allianzname «Cottier» = Ehefrau im HLS
+1907-einwohner-078-014,geprüft,Pierre Chiara,1882–1929,030787,Q44794260,1080462171,verrier ou verrière|Glaskünstler,hls,plausibel: Glaser an der Place Saint-Laurent; der Vater Pierre steht als «Chiara-Mondade» daneben
+1907-einwohner-079-007,geprüft,Ernest Chuard,1857–1942,004292,Q118239,123632048,professeur d'université|Hochschullehrer|Chemiker|chimiste|personnalité politique,hls,bestätigt: Allianzname «Pittet» = Ehefrau im HLS
+1907-einwohner-082-037,geprüft,Maurice Charles Constançon,1868–1944,042595,Q96285995,1080092846,Pastor|pasteur,hls,bestätigt: Allianzname «Wanner» = Ehefrau im HLS
+1907-einwohner-086-022,geprüft,Robert Cossy,1861–1920,004297,Q2156773,1053628471,personnalité politique|Politiker,hls,bestätigt: Allianzname «de la Harpe» = Ehefrau im HLS
+1907-einwohner-086-060,geprüft,Jules Couchoud,1861–1927,030616,Q96287119,1080462368,,hls,bestätigt: Allianzname «Oboussier» = Ehefrau im HLS
+1907-einwohner-088-084,geprüft,William Cuendet,1886–1958,027705,Q3568528,1064888283,collectionneur ou collectionneuse d'œuvres d'art|Kunstsammler|Pfarrer|curé,hls,bestätigt: Student; Theologie in Lausanne
+1907-einwohner-089-028,geprüft,Samuel Cuénoud,1838–1912,004300,Q2218099,1053633408,professeur d'université|Hochschullehrer|Politiker|personnalité politique,hls,bestätigt: Allianzname «Fevot» = Ehefrau im HLS
+1907-einwohner-089-064,geprüft,Albert Cuony,1832–1915,031781,Q96297198,1080462392,,hls,bestätigt: Sekretär der Jura-Simplon-Bahn und der SBB; «Cuony-Pillet» = Marie Pittet
+1907-einwohner-091-018,geprüft,Eugène Dandiran,1825–1912,011094,Q96298228,1080092927,,hls,bestätigt: Allianzname «Piguet» = Ehefrau im HLS
+1907-einwohner-091-065,geprüft,Constant David,1842–1911,005049,Q107014955,1076833918,,hls,bestätigt: Allianzname «Roud» = Ehefrau im HLS
+1907-einwohner-092-019,geprüft,Édouard de Cérenville,1843–1915,014316,Q3580074,188440585,professeur d'université|Hochschullehrer|personnalité politique|Politiker|médecin,hls,bestätigt: Professor der inneren Medizin; «de Cérenville-Decoppet» = Constance de Coppet
+1907-einwohner-092-036,geprüft,Aymon de Crousaz,1835–1909,044534,Q30332128,1047094541,Archivar|archiviste|Historiker|historien ou historienne,hls,bestätigt: Staatsarchivar
+1907-einwohner-093-025,geprüft,Aloïs de Meuron,1854–1934,004340,Q2839374,1053884621,personnalité politique|Politiker,hls,bestätigt: Anwalt; «de Meuron-Auberjonnois» = Marguerite Auberjonois
+1907-einwohner-093-026,geprüft,Edouard de Meuron,1863–1950,024054,Q78066467,1078433917,,hls,bestätigt: Instruktionsoffizier; der Doppelstrich wiederholt «de Meuron-Auberjonnois» = Gabrielle Auberjonois
+1907-einwohner-093-065,geprüft,Henri-Emmanuel de Roguin,1878–1949,030725,Q78070035,1081146222,,hls,bestätigt: Allianzname «d'Albis» = Ehefrau im HLS
+1907-einwohner-094-020,geprüft,Emile de Vallière,1834–1908,031698,Q78073887,1070945293,,hls,bestätigt: Ingenieur; «de Vallière-Chapuis» = Marguerite Chappuis
+1907-einwohner-094-021,geprüft,Louis de Vallière,1868–1952,031697,Q138911592,1070945315,,hls,bestätigt: Ingenieur; «de Vallière-Hawksley» = France Eve Hauskley
+1907-einwohner-094-022,geprüft,Paul de Vallière,1877–1959,041425,Q77578202,12136853X,historien ou historienne|Historiker|Bibliothekar|bibliothécaire,hls,bestätigt: Allianzname «van Muyden» = Ehefrau im HLS
+1907-einwohner-098-044,geprüft,Paul Demiéville,1855–1947,014334,Q2059261,1064720064,professeur d'université|Hochschullehrer,hls,bestätigt: Allianzname «Manuel» = Ehefrau im HLS
+1907-einwohner-098-058,geprüft,Alexandre Denéréaz,1875–1947,020561,Q117335,123301297,Komponist|compositeur ou compositrice|Schriftsteller|écrivain ou écrivaine,hls,bestätigt: Organist an Saint-François
+1907-einwohner-102-038,geprüft,Joseph Diémand,1876–1952,030633,Q96301254,1080462627,,hls,bestätigt: Allianzname «Nicole» = Ehefrau im HLS
+1907-einwohner-102-064,geprüft,Émile Dind,1855–1932,004312,Q275048,1047609002,personnalité politique|Politiker|médecin|Arzt,hls,bestätigt: Arzt und Professor der Dermatologie; «Dind-Anders» = Adèle Anderes
+1907-einwohner-104-002,geprüft,Auguste Dommer,1869–1939,031328,Q96317568,1070589780,architecte|Architekt,hls,bestätigt: Ingenieur und Professor
+1907-einwohner-105-042,geprüft,Charles Dubois,1874–1956,,Q124937304,,Architekt|architecte,wikidata,plausibel: Architekt; Ort im Jahr nicht belegt
+1907-einwohner-106-017,geprüft,Victor Duboux,1851–1919,004865,Q28112580,1053668201,Politiker|personnalité politique,hls,bestätigt: Ingenieur in Lausanne; «Duboux-Blondel» ist seine Mutter und bleibt ohne Verknüpfung
+1907-einwohner-106-041,geprüft,Alphonse Dubuis,1866–1936,004314,Q2839778,105366821X,personnalité politique|Politiker,hls,bestätigt: Anwalt in Lausanne
+1907-einwohner-107-086,geprüft,Henri Evert Dufour,1852–1910,028810,Q55675500,117660582,météorologue|Meteorologe,hls,bestätigt: Allianzname «Bergier» = Ehefrau im HLS
+1907-einwohner-107-087,geprüft,Marc Dufour,1843–1910,014341,Q121859,117660620,Politiker|médecin|Arzt|ophtalmologue|Augenarzt|personnalité politique,hls,bestätigt: Allianzname «Blumer» = Ehefrau im HLS
+1907-einwohner-108-055,geprüft,Benjamin Dumur,1838–1915,042600,Q2896062,1064704891,historien ou historienne|Historiker|juriste|Jurist,hls,bestätigt: Präsident des Bezirksgerichts Lausanne
+1907-einwohner-108-057,geprüft,Jules Dumur,1840–1920,023625,Q96363147,1068160683,,hls,bestätigt: Allianzname «Buchmann» = Ehefrau im HLS
+1907-einwohner-111-020,geprüft,Lucy Dutoit,1868–1937,031789,Q3266003,1050112172,enseignant ou enseignante|Lehrer,hls,bestätigt: am Artikel geprüft
+1907-einwohner-114-037,geprüft,Georges Épitaux,1873–1957,042637,Q3103722,13310964X,Architekt|architecte,hls,bestätigt: Allianzname «Notz» = Ehefrau im HLS
+1907-einwohner-115-015,geprüft,Paul Etier,1863–1919,004866,Q78076597,1053671563,cartographe|Kartograf,hls,bestätigt: Staatsrat («conseiller d'Etat»)
+1907-einwohner-115-072,geprüft,Eugène Failletaz,1873–1943,030752,Q15122206,12956706X,Esperantist|espérantiste|marchand ou marchande|Kaufmann,hls,bestätigt: Allianzname «Ravey» = Ehefrau im HLS
+1907-einwohner-117-020,geprüft,Georges Favey,1847–1919,042601,Q3102699,1048572331,avocat ou avocate|Rechtsanwalt,hls,bestätigt: Bundesrichter; «Favey-Bauverd»
+1907-einwohner-120-006,geprüft,Marie Feyler,1865–1947,,Q108133926,,médecin|Arzt,wikidata,bestätigt: Ärztin
+1907-einwohner-120-007,geprüft,Fernand Feyler,1863–1931,045112,Q59532431,1055246789,Journalist|journaliste|Militär|militaire|avocat ou avocate|Rechtsanwalt,hls,bestätigt: Allianzname «Colomb» = Ehefrau im HLS
+1907-einwohner-121-069,geprüft,Arthur Fonjallaz,1875–1944,015239,Q115991,123580188,personnalité politique|Politiker,hls,bestätigt: Allianzname «Gelzer» = Ehefrau im HLS
+1907-einwohner-124-078,geprüft,Arthur Freymond,1879–1970,015217,Q709408,1053874219,Politiker|personnalité politique,hls,bestätigt: Allianzname «Heubi» = Ehefrau im HLS
+1907-einwohner-127-064,geprüft,Bruno Galli-Valerio,1867–1943,041414,Q36515804,123907993,alpiniste|Bergsteiger|Entomologe|entomologiste|vétérinaire|Tierarzt|médecin|Arzt,hls,bestätigt: Professor der Medizin
+1907-einwohner-129-042,geprüft,Jules Gaudard,1833–1917,031350,Q3188607,1070598887,ingénieur civil|Bauingenieur|professeur d'université|Hochschullehrer|cadre dirig,hls,"plausibel: «ingén.-professeur», mit anderen Vornamen «Ch.-J.-W.»"
+1907-einwohner-130-029,geprüft,Adolphe Gavillet,1857–1939,022758,Q96318916,1122610947,,hls,bestätigt: Redaktor des «Grütli»; «Gavillet-Glaridon» = Elise-Rose Glardon
+1907-einwohner-131-031,geprüft,Auguste Genillard,1883–1966,030791,Q78062069,1080565302,,hls,bestätigt: Student; Ingenieurschule Lausanne
+1907-einwohner-131-053,geprüft,Paul Gentizon,1885–1955,045272,Q3371301,127517464,Journalist|journaliste,hls,bestätigt: Student; Rechtsstudium in Lausanne
+1907-einwohner-132-029,geprüft,Paul Germond,1835–1918,045816,Q78062183,108009329X,Missionar|missionnaire,hls,bestätigt: Allianzname «Marchal» = Ehefrau im HLS
+1907-einwohner-133-051,geprüft,Edmond Gilliard,1875–1969,016075,Q3047840,143708201,critique littéraire|Literaturkritiker|éditeur ou éditrice|Verleger|Hochschullehr,hls,bestätigt: Allianzname «Burnand» = Ehefrau im HLS
+1907-einwohner-135-004,geprüft,Jules Girardet,1845–1912,030713,Q136634986,1080566694,,hls,bestätigt: Allianzname «Ney» = Ehefrau im HLS
+1907-einwohner-138-007,geprüft,Jules Gonin,1870–1935,014384,Q3188627,143223348,ophtalmologue|Augenarzt|médecin|Arzt,hls,bestätigt: Allianzname «Roud» = Ehefrau im HLS
+1907-einwohner-138-008,geprüft,Edouard Gonin,1842–1926,030618,Q96319013,1080567399,,hls,bestätigt: Allianzname «Trog» = Ehefrau im HLS
+1907-einwohner-138-032,geprüft,Charles Gorgerat,1879–1950,004912,Q78062723,1053875290,personnalité politique|Politiker,hls,bestätigt: Anwalt in Lausanne
+1907-einwohner-142-045,geprüft,Henri Grobet,1864–1930,004327,Q28112676,139850139,personnalité politique|personnalité du monde des affaires|Geschäftsmann|Politike,hls,bestätigt: Allianzname «Roussy» = Ehefrau im HLS
+1907-einwohner-143-027,geprüft,Nora Gross,1871–1928,048475,Q26197165,118908081,aquarelliste|Aquarellist|Keramiker|céramiste|Maler|artiste peintre|Künstler|arti,hls,bestätigt: Malerin
+1907-einwohner-143-061,geprüft,Julien Gruaz,1868–1952,009583,Q3189513,1059653907,numismate|Numismatiker|conservateur ou conservatrice de musée|Kurator,hls,bestätigt: 1907 «adj. au Musée cantonal»
+1907-einwohner-144-074,geprüft,Robert Guex,1881–1948,016250,Q78063442,1059898802,professeur d'université|Hochschullehrer|Gerichtsschreiber|greffier|Rechtsanwalt|,hls,"plausibel: «étudiant», im HLS seit 1905 Dr. iur."
+1907-einwohner-144-082,geprüft,François Guex,1861–1918,024734,Q3084792,1049998103,Pädagoge|pédagogue,hls,"bestätigt: Direktor des Lehrerseminars, Professor der Pädagogik"
+1907-einwohner-146-067,geprüft,François Guisan,1880–1953,016251,Q1451056,102019665,Hochschullehrer|professeur d'université|juriste|Jurist,hls,"plausibel: «étudiant», im HLS seit 1905 Dr. iur."
+1907-einwohner-146-072,geprüft,René Guisan,1874–1934,011223,Q78063618,126453748,théologien ou théologienne|Theologe,hls,"bestätigt: Professor, gleiche Adresse Bourg 32 in beiden Bänden"
+1907-einwohner-154-063,geprüft,Paul Henri Hoffet,1865–1945,031395,Q72049030,1070600938,,hls,bestätigt: Allianzname «Clerc» = Ehefrau im HLS
+1907-einwohner-155-005,geprüft,Rudolf Maria Holzapfel,1874–1930,,Q87969,118553259,Philosoph|philosophe|Psychologe|psychologue|philosophe de la culture|Kulturphilo,wikidata,bestätigt: «Holzapfel-Gomperg» = Bettina Gomperz
+1907-einwohner-155-017,geprüft,Heinrich Honegger,1862–1940,043782,Q112678909,1049454316,juriste|Jurist,hls,bestätigt: Allianzname «Welti» = Ehefrau im HLS
+1907-einwohner-159-002,geprüft,Francis Isoz,1856–1910,029113,Q3081504,1046578197,Architekt|architecte,hls,bestätigt: Allianzname «Blant» = Ehefrau im HLS
+1907-einwohner-164-043,geprüft,Ferdinand Jomini,1862–1935,030715,Q78064788,1080647430,Bankier|banquier,hls,bestätigt: Allianzname «Rouge» = Ehefrau im HLS
+1907-einwohner-165-032,geprüft,Eugène Jost,1865–1946,045624,Q117994,123298024,Architekt|architecte,hls,bestätigt: Allianzname «Neukirch» = Ehefrau im HLS
+1907-einwohner-167-073,geprüft,Emil Kirchhofer,1871–1944,043798,Q96322082,1059899310,juriste|Jurist,hls,bestätigt: Allianzname «Locher» = Ehefrau im HLS
+1907-einwohner-169-059,geprüft,Charles Krafft,1863–1921,014438,Q1065192,118565958,Chirurg|chirurgien ou chirurgienne|médecin|Arzt,hls,bestätigt: Allianzname «Domela - Nieuwenhuis» = Ehefrau im HLS
+1907-einwohner-172-076,geprüft,Jean Landry,1875–1940,031499,Q971765,129424242,professeur d'université|Hochschullehrer|Ingenieur|ingénieur ou ingénieure,hls,bestätigt: Allianzname «Chossat» = Ehefrau im HLS
+1907-einwohner-173-007,geprüft,André Langié,1871–1961,,Q22695677,126690863,Kryptologe|cryptologue|Bibliothekar|bibliothécaire,wikidata,bestätigt: Archivar
+1907-einwohner-175-017,geprüft,Alphonse Laverrière,1872–1954,027378,Q116310,119326191,professeur d'université|Hochschullehrer|Stadtplaner|urbaniste|Architekt|architec,hls,bestätigt: Architekt in Lausanne
+1907-einwohner-179-042,geprüft,Jean-Jaques Lochmann,1836–1923,023980,Q78065101,1068600888,topographe|Topograf|Oberst|colonel|Ingenieur|ingénieur ou ingénieure|personnalit,hls,bestätigt: am Artikel geprüft
+1907-einwohner-181-002,geprüft,Maurice Lugeon,1870–1953,028876,Q116170,11731434X,Geologe|géologue,hls,bestätigt: Allianzname «Welti» = Ehefrau im HLS
+1907-einwohner-183-068,geprüft,Arthur Maillefer,1880–1960,041730,Q2865224,1059797216,Botaniker|botaniste|professeur d'université|Hochschullehrer,hls,bestätigt: «licencié ès-sciences»
+1907-einwohner-183-073,geprüft,Paul Maillefer,1862–1929,004336,Q119820,126680892,Historiker|personnalité politique|historien ou historienne|Politiker,hls,bestätigt: Professor der Geschichte; «Maillefer-Maillefer»: erste Frau war seine Cousine
+1907-einwohner-190-044,geprüft,Eugène Masson,1877–1944,004903,Q78066035,1053882157,personnalité politique|Politiker,hls,bestätigt: Allianzname «Chuard» = Ehefrau im HLS
+1907-einwohner-190-048,geprüft,Auguste Masson,1870–1955,030590,Q136635042,108070311X,,hls,bestätigt: Allianzname «Gerber» = Ehefrau im HLS
+1907-einwohner-190-049,geprüft,Charles Emile Masson,1864–1939,030718,Q78066030,1080703136,,hls,bestätigt: Allianzname «Imer» = Ehefrau im HLS
+1907-einwohner-192-044,geprüft,André Mayer,1886–1979,030801,Q138911485,108070339X,,hls,bestätigt: Buchbinder
+1907-einwohner-193-020,geprüft,Charles Mayor,1876–1950,020704,Q23765686,1044933941,chef ou cheffe de chœur|Chorleiter,hls,bestätigt: Allianzname «Sudheimer» = Ehefrau im HLS
+1907-einwohner-195-030,geprüft,Paul Louis Mercanton,1876–1963,028880,Q3370332,116886692,Glaziologe|glaciologue|météorologue|Meteorologe|physicien ou physicienne|Physike,hls,bestätigt: Professor für Elektrizitätslehre
+1907-einwohner-195-060,geprüft,Jean-Jacques Mercier-de Molin,1859–1932,030802,Q3166351,1023724669,philanthrope|Philanthrop|personnalité du monde des affaires|Geschäftsmann,hls,bestätigt: Allianzname «de Molin» = Ehefrau im HLS
+1907-einwohner-195-066,geprüft,André Mercier,1874–1947,016252,Q2848292,116886846,juriste|Jurist|avocat ou avocate|Rechtsanwalt,hls,bestätigt: Allianzname «Vautier» = Ehefrau im HLS
+1907-einwohner-196-056,geprüft,Viktor Merz,1865–1940,043785,Q110224722,1055297006,juriste|Jurist,hls,bestätigt: Allianzname «Spring» = Ehefrau im HLS
+1907-einwohner-199-070,geprüft,Jakob Heinrich Meyer,1856–1930,029116,Q90850770,1046853716,Architekt|architecte,hls,bestätigt: Allianzname «Raach» = Ehefrau im HLS
+1907-einwohner-202-047,geprüft,Alfred Millioud,1864–1929,031584,Q96484583,1064712673,Linguist|linguiste|Archivar|archiviste|historien ou historienne|Historiker|Schri,hls,bestätigt: Staatsarchiv
+1907-einwohner-202-058,geprüft,Maurice Millioud,1865–1925,044345,Q78066667,102183643,Soziologe|sociologue,hls,bestätigt: Allianzname «Yersin» = Ehefrau im HLS
+1907-einwohner-204-011,geprüft,Hélène Monastier,1882–1976,023038,Q3144822,1020305622,pacifiste|Pazifist|Unternehmer|entrepreneur ou entrepreneuse|Lehrer|enseignant o,hls,bestätigt: Lehrerin an der Ecole Vinet
+1907-einwohner-205-015,geprüft,Frédéric Auguste Monnier,1847–1931,032822,Q110107527,1052080618,personnalité politique|Politiker,hls,bestätigt: Allianzname «Vicarino-Hartmann» = Ehefrau im HLS
+1907-einwohner-206-049,geprüft,Marc Morel,1843–1931,004342,Q18414741,1047355035,Bankier|banquier|Rechtsanwalt|avocat ou avocate|personnalité politique|Politiker,hls,bestätigt: Allianzname «Marcel» = Ehefrau im HLS
+1907-einwohner-208-012,geprüft,Eugène Mottaz,1862–1951,031586,Q3060051,106471272X,historien ou historienne|Historiker|enseignant ou enseignante|Lehrer,hls,bestätigt: Allianzname «Thibault» = Ehefrau im HLS
+1907-einwohner-210-029,geprüft,Maurice Muret,1863–1954,014566,Q94850690,117186996,Gynäkologe|gynécologue|médecin|Arzt,hls,bestätigt: Gynäkologe; «Muret-Auberjonais» = Clarisse Auberjonois
+1907-einwohner-210-031,geprüft,Ernest Muret,1861–1940,046547,Q1125249,117610437,Linguist|linguiste|Romanist|romaniste|Hochschullehrer|chargé ou chargée de cours,hls,bestätigt: Allianzname «Mercier» = Ehefrau im HLS
+1907-einwohner-210-032,geprüft,Alois Muri,1879–1971,031821,Q78067292,1068611111,Elektrotechniker|électrotechnicien,hls,bestätigt: «empl. au téléphone»
+1907-einwohner-210-077,geprüft,Albert Naef,1862–1936,009589,Q2831427,123611695,Archäologe|archéologue|historien ou historienne de l'art|Kunsthistoriker|profess,hls,bestätigt: Allianzname «Brandt» = Ehefrau im HLS
+1907-einwohner-211-063,geprüft,Marcel Ney,1874–1928,031849,Q78067489,127839313,statisticien ou statisticienne|Statistiker,hls,bestätigt: 1896 Student; der einzige Marcel Ney
+1907-einwohner-212-057,geprüft,Léon Nicole,1887–1965,003879,Q118024,118587730,personnalité politique|Politiker,hls,bestätigt: «commis postal»: Postbeamter 1905–1919
+1907-einwohner-215-053,geprüft,Franck Olivier,1869–1964,042643,Q3082226,1014319382,administrateur ou administratrice|Administrator|philologue|Philologe|Lehrer|ense,hls,bestätigt: Philologe; «Olivier-Correvon» = Cécile Correvon
+1907-einwohner-216-047,geprüft,Isaac Oyex-Ponnaz,1858–1919,004344,Q3154758,1053890435,boucher ou bouchère|Fleischer|personnalité politique|Politiker,hls,bestätigt: Allianzname «Ponnaz» = Ehefrau im HLS
+1907-einwohner-216-053,geprüft,Émile Paccaud,1836–1915,030722,Q3588682,1080996680,personnalité politique|Politiker,hls,plausibel: ohne Beruf; der andere Emile Paccaud ist Bäcker
+1907-einwohner-220-087,geprüft,David Paschoud,1845–1924,004862,Q1176056,1053890508,personnalité politique|Politiker,hls,bestätigt: Allianzname «Lugrin» = Ehefrau im HLS
+1907-einwohner-221-084,geprüft,Gustave Payot,1884–1960,030622,Q3121287,1073456528,éditeur ou éditrice|Verleger|Buchhändler|libraire,hls,bestätigt: Student; Bruder Samuel an derselben Adresse
+1907-einwohner-221-085,geprüft,Samuel Payot,1885–1953,030623,Q78067977,105080015X,,hls,bestätigt: Buchhändler
+1907-einwohner-225-018,geprüft,Jean-Alexandre Perret,1851–1925,030635,Q78068151,1081083603,fondeur ou fondeuse|Metallgießer,hls,bestätigt: Allianzname «Laurent» = Ehefrau im HLS
+1907-einwohner-225-038,geprüft,Ernest Perrier,1881–1958,003940,Q3057124,1058599097,prêtre catholique|katholischer Priester|juriste|Jurist|personnalité politique|Po,hls,plausibel: Student; studierte in Lausanne und Zürich Recht (lic. iur. 1905)
+1907-einwohner-225-042,geprüft,Emile Perrier,1848–1924,042822,Q96366961,1059932938,juriste|Jurist,hls,bestätigt: Allianzname «Gottofrey» = Ehefrau im HLS
+1907-einwohner-227-011,geprüft,Edouard Pethoud,1877–1946,030758,Q78068314,1081084820,,hls,plausibel: Allianzname «Kasselt» = Ehefrau im HLS
+1907-einwohner-227-034,geprüft,Robert Petitmermet,1886–1976,043809,Q3436067,128075244,juriste|Jurist,hls,bestätigt: Student; Rechtsstudium in Lausanne
+1907-einwohner-229-004,geprüft,Ernest Picot,1853–1921,043789,Q112569753,1049201116,juge au Tribunal fédéral suisse|Schweizer Bundesrichter,hls,bestätigt: Allianzname «Chauvet» = Ehefrau im HLS
+1907-einwohner-233-022,geprüft,Ferdinand Porchet,1878–1951,004870,Q72048809,12666062X,,hls,bestätigt: Allianzname «Rouffy» = Ehefrau im HLS
+1907-einwohner-233-035,geprüft,Charles Frédéric Porret,1845–1921,011308,Q78068897,1080108351,théologien ou théologienne|Theologe,hls,bestätigt: Allianzname «Bonjour» = Ehefrau im HLS
+1907-einwohner-235-076,geprüft,Paul Rambert,1866–1932,016255,Q93251503,105994457X,juriste|Jurist,hls,"bestätigt: Anwalt, Professor der Rechte"
+1907-einwohner-237-001,geprüft,Oscar Rapin,1870–1941,023058,Q1573590,1029448159,personnalité politique|Politiker,hls,bestätigt: Allianzname «Hipp» = Ehefrau im HLS
+1907-einwohner-240-064,geprüft,Archibald Reiss,1875–1929,027224,Q77782,119088320,Fotograf|photographe|publiciste|Publizist|criminologue|Kriminologe|professeur d',hls,bestätigt: Professor der Polizeifotografie
+1907-einwohner-242-065,geprüft,Maxime Reymond,1872–1951,009693,Q3302675,1060075873,Journalist|journaliste|Archivar|archiviste|historien ou historienne|Historiker|p,hls,bestätigt: Allianzname «Premat» = Ehefrau im HLS
+1907-einwohner-247-078,geprüft,Ernest Roguin,1851–1947,016257,Q59528005,,professeur d'université|Hochschullehrer|juriste|Jurist,hls,bestätigt: Professor der Rechte
+1907-einwohner-248-042,geprüft,Henri Roorda,1870–1925,016163,Q3131941,138320306,chroniqueur ou chroniqueuse|auteur comique|Humorist|professeur de mathématiques|,hls,bestätigt: Mathematiklehrer; Ehefrau Emilie Ragozzi
+1907-einwohner-249-021,geprüft,Paul Rosset,1872–1954,008037,Q2062014,1046883070,personnalité politique|Politiker,hls,bestätigt: Allianzname «Jequier» = Ehefrau im HLS
+1907-einwohner-250-013,geprüft,Edmond Rossier,1865–1945,015240,Q3047979,1017255997,Journalist|journaliste|Hochschullehrer|professeur d'université|théologien ou thé,hls,bestätigt: Allianzname «Terry» = Ehefrau im HLS
+1907-einwohner-250-041,geprüft,Albert Roth-de Markus,1861–1927,009229,Q106205396,1016641281,réalisateur ou réalisatrice de cinéma|Filmregisseur|Journalist|journaliste|music,hls,bestätigt: Allianzname «de Markus» = Ehefrau im HLS
+1907-einwohner-251-028,geprüft,François Rouge,1830–1914,030626,Q138758628,,,hls,bestätigt: Allianzname «Bruckmann» = Ehefrau im HLS
+1907-einwohner-252-027,geprüft,César Roux,1857–1934,014606,Q118027,117597899,professeur d'université|Hochschullehrer|chirurgien ou chirurgienne|Chirurg|médec,hls,"bestätigt: Allianzname «Begoune», «Bégoune» = Ehefrau im HLS"
+1907-einwohner-254-036,geprüft,Robert Rychner,1851–1922,030759,Q78070543,1081161434,,hls,bestätigt: Allianzname «Rapin» = Ehefrau im HLS
+1907-einwohner-255-024,geprüft,Edouard-Constant Sandoz,1853–1928,029932,Q1287609,129610321,entrepreneur ou entrepreneuse|Unternehmer,hls,bestätigt: Allianzname «David» = Ehefrau im HLS
+1907-einwohner-256-014,geprüft,Albert Savary,1871–1954,030690,Q110550928,1081162104,,hls,bestätigt: Allianzname «Champion» = Ehefrau im HLS
+1907-einwohner-257-063,geprüft,Charles-Auguste Scheuchzer,1878–1960,,Q30250573,1181350034,Erfinder|inventeur|entrepreneur ou entrepreneuse|Unternehmer,wikidata,plausibel: Mechaniker; später Unternehmer
+1907-einwohner-258-056,geprüft,Franz Schmid,1841–1923,004687,Q1448915,1053285094,Politiker|compositeur ou compositrice|Komponist|Richter|juge|juge fédéral|Bundes,hls,bestätigt: am Artikel geprüft
+1907-einwohner-260-006,geprüft,André Schnetzler,1855–1911,008041,Q2652723,104430846X,personnalité politique|Politiker,hls,bestätigt: Allianzname «Vincent» = Ehefrau im HLS
+1907-einwohner-261-014,geprüft,Emil Schurter,1864–1921,043783,Q99984160,1059945746,Jurist|juriste,hls,bestätigt: Allianzname «Ziegler» = Ehefrau im HLS
+1907-einwohner-262-024,geprüft,Henri Secretan,1856–1916,014637,Q2949463,1027700772,auteur ou autrice|Autor|médecin|Arzt,hls,"bestätigt: Arzt in Lausanne, ledig"
+1907-einwohner-262-035,geprüft,Édouard Secretan,1848–1917,004365,Q3580032,121534472,Journalist|journaliste|juriste|Jurist|personnalité politique|Politiker,hls,bestätigt: Allianzname «Chappuis» = Ehefrau im HLS
+1907-einwohner-262-043,geprüft,Eugène Secretan,1839–1919,049514,Q3060169,1059654504,Journalist|journaliste|Hochschullehrer|professeur d'université|éditeur associé|R,hls,bestätigt: Allianzname «Terrisse» = Ehefrau im HLS
+1907-einwohner-263-021,geprüft,Elisa Serment,1865–1957,009389,Q96381738,1062530144,féministe|Feminist|suffragiste|Suffragist|militant ou militante|Aktivist|infirmi,hls,"bestätigt: wohnt bei der Mutter, «Serment-Francillon»"
+1907-einwohner-264-084,geprüft,Agostino Soldati,1857–1938,003540,Q94915390,1062500245,juriste|Jurist|personnalité politique|Politiker,hls,bestätigt: Allianzname «Hubbard» = Ehefrau im HLS
+1907-einwohner-267-055,geprüft,Heinrich Stilling,1853–1911,014654,Q1598968,117259543,philanthrope|Philanthrop|Akademiker|universitaire|pathologiste|Pathologe|profess,hls,bestätigt: Allianzname «Dor» = Ehefrau im HLS
+1907-einwohner-267-072,geprüft,Joseph Stockmar,1851–1919,004752,Q2366670,1052619592,Politiker|personnalité politique,hls,bestätigt: Allianzname «Walser» = Ehefrau im HLS
+1907-einwohner-267-079,geprüft,Alfred Stooss,1860–1925,043793,Q58507942,1059945193,Richter|juge,hls,bestätigt: Bundesrichter; «Stooss-Béchéraz» = Susanne Bécherraz
+1907-einwohner-270-051,geprüft,Edouard Tallichet,1828–1911,016009,Q55675129,117198714,éditeur associé|Redakteur,hls,bestätigt: Direktor der «Bibliothèque universelle»
+1907-einwohner-272-043,geprüft,Henri Thélin,1867–1963,004368,Q78073004,1054262934,personnalité politique|Politiker|Richter|juge,hls,bestätigt: Anwalt in Lausanne
+1907-einwohner-272-047,geprüft,Adrien Thélin,1842–1922,004367,Q377222,1054262918,personnalité politique|Politiker,hls,bestätigt: Allianzname «Faraudo» = Ehefrau im HLS
+1907-einwohner-274-066,geprüft,Charles François Trachsel,1816–1907,031440,Q52154839,1018548122,numismate|Numismatiker|Philosoph|philosophe,hls,"bestätigt: Sprachlehrer, gleiche Adresse in beiden Bänden"
+1907-einwohner-276-052,geprüft,Alfred Tzaut,1868–1938,031923,Q78073744,127120971,ingénieur mécanicien|Maschinenbauingenieur,hls,bestätigt: Allianzname «Martin» = Ehefrau im HLS
+1907-einwohner-277-028,geprüft,Albert Ursprung,1862–1935,003801,Q17305231,117315737,juge fédéral|Bundesrichter|personnalité politique|Politiker|Richter|juge,hls,bestätigt: Allianzname «Burger» = Ehefrau im HLS
+1907-einwohner-278-026,geprüft,Berthold van Muyden,1852–1912,031587,Q828100,1055171754,Politiker|personnalité politique|historien ou historienne|Historiker,hls,bestätigt: Allianzname «Morel» = Ehefrau im HLS
+1907-einwohner-278-029,geprüft,Fédor van Muyden,1845–1919,030721,Q78067312,1080996133,,hls,bestätigt: am Artikel geprüft; «van Muyden-Sautter» ist seine Mutter
+1907-einwohner-281-043,geprüft,Paul Vionnet,1830–1914,027237,Q3372386,122126912,Pfarrer|curé|Pastor|pasteur|Fotograf|photographe,hls,bestätigt: «ancien pasteur»; «Vionnet-Kleffler» = Eléonore Keffler
+1907-einwohner-282-001,geprüft,Henri Viret,1882–1974,004378,Q78074198,1054265259,personnalité politique|Politiker,hls,bestätigt: Allianzname «Tétaz» = Ehefrau im HLS
+1907-einwohner-282-005,geprüft,Ferdinand Virieux,1855–1924,004864,Q96411180,1054265275,,hls,bestätigt: Allianzname «Chevalley» = Ehefrau im HLS
+1907-einwohner-282-035,geprüft,Roger Vittoz,1863–1925,,Q3439557,172923352,médecin généraliste|Hausarzt|Psychiater|psychiatre|médecin|Arzt,wikidata,bestätigt: Arzt
+1907-einwohner-284-023,geprüft,Charles Vuillermet,1849–1918,035089,Q2960404,1072172747,dessinateur ou dessinatrice|Zeichner|artiste peintre|Maler,hls,bestätigt: Maler
+1907-einwohner-284-024,geprüft,Joseph Vuillermet,1846–1913,,Q3185764,1089642504,artiste peintre|Maler,wikidata,"bestätigt: Maler, wohnt bei Charles Vuillermet"
+1907-einwohner-284-037,geprüft,Henri Vuilleumier,1841–1925,011330,Q3132167,107095697X,théologien ou théologienne|Theologe|historien ou historienne|Historiker|Pastor|p,hls,bestätigt: Allianzname «Gaulis» = Ehefrau im HLS
+1907-einwohner-286-033,geprüft,Hans Weber,1839–1918,003805,Q17305236,1050805860,Journalist|journaliste|juriste|Jurist|personnalité politique|Politiker|Rechtsanw,hls,bestätigt: Allianzname «Wagner» = Ehefrau im HLS
+1907-einwohner-287-012,geprüft,Theodor Weiss,1868–1936,043795,Q94900083,1049453921,juriste|Jurist|Richter|juge,hls,bestätigt: Allianzname «Leresche» = Ehefrau im HLS
+1907-einwohner-287-036,geprüft,Oswald Welti,1843–1932,027238,Q53508255,1046083678,imprimeur ou imprimeuse|Fotograf|photographe|illustrateur ou illustratrice scien,hls,bestätigt: Allianzname «Trachsel» = Ehefrau im HLS
+1907-einwohner-288-077,geprüft,Ernest Wilczek,1867–1948,043190,Q3057217,11758035X,collectionneur ou collectionneuse scientifique|wissenschaftlicher Sammler|Mykolo,hls,bestätigt: Allianzname «Huth» = Ehefrau im HLS
+1907-einwohner-289-050,geprüft,Jean Wintsch,1880–1943,023123,Q20165090,119226111,médecin|Arzt,hls,bestätigt: Allianzname «Maleeff» = Ehefrau im HLS
+1907-einwohner-291-017,geprüft,Eugène Würgler,1880–1945,027239,Q54396682,1046083694,Fotograf|photographe,hls,bestätigt: Allianzname «Bory» = Ehefrau im HLS
+1907-einwohner-294-039,geprüft,Louis Zwahlen,1857–1919,030751,Q3263337,1082225800,ferronnier|Eisenarbeiter|entrepreneur ou entrepreneuse|Unternehmer|personnalité ,hls,"bestätigt: Allianzname «Girardet», «Jordan - Roussy» = Ehefrau im HLS"
+1907-gemeinden-674-091,geprüft,Frédéric Rouge,1867–1950,022613,Q1471617,1025264541,artiste peintre|Maler,hls,plausibel: Maler in Aigle; im HLS seit 1903 in Ollon
+1907-gemeinden-678-118,geprüft,Louis Chamorel,1879–1966,004288,Q1730951,105362512X,Politiker|Landwirt|agriculteur ou agricultrice|personnalité politique,hls,bestätigt: Landwirt in Les Posses bei Bex
+1907-gemeinden-681-048-d6,geprüft,Auguste Rollier,1874–1954,014593,Q9162084,116603208,Klimatologe|climatologue|chirurgien ou chirurgienne|Chirurg|médecin|Arzt,hls,bestätigt: Klinik in Leysin
+1907-gemeinden-682-033,geprüft,Fritz Morin,1852–1925,014560,Q96484637,1047616432,médecin|Arzt,hls,bestätigt: Mitbegründer des Kurorts Leysin
+1907-gemeinden-684-081,geprüft,Frédéric Rouge,1867–1950,022613,Q1471617,1025264541,artiste peintre|Maler,hls,"bestätigt: Maler, seit 1903 in Ollon"
+1907-gemeinden-687-083,geprüft,Henri Chenaux,1864–1935,004290,Q99305192,1053625170,personnalité politique|Politiker,hls,bestätigt: Präsident des Gemeinderats Villeneuve
+1907-gemeinden-688-027,geprüft,Henri Chenaux,1864–1935,004290,Q99305192,1053625170,personnalité politique|Politiker,hls,plausibel: Leiter der Sekundarschule Villeneuve; im HLS nicht erwähnt
+1907-gemeinden-713-006,geprüft,John-Henri Mermoud,1863–1934,004339,Q78066379,1053884583,personnalité politique|Politiker,hls,bestätigt: Geometer in L'Isle
+1907-gemeinden-713-007,geprüft,John-Henri Mermoud,1863–1934,004339,Q78066379,1053884583,personnalité politique|Politiker,hls,bestätigt: Geometer in L'Isle
+1907-gemeinden-714-096,geprüft,Paul Pittet,1869–1941,004353,Q78068709,1053895755,personnalité politique|Politiker,hls,bestätigt: Gemeindepräsident von Moiry
+1907-gemeinden-720-013,geprüft,Jules Roulet,1849–1918,004358,Q78070283,1054260699,Politiker|personnalité politique,hls,bestätigt: Friedensrichter in Echallens
+1907-gemeinden-720-099,geprüft,Emmanuel Dupraz,1853–1930,009672,Q110452160,1070134848,historien ou historienne de l'Église|Kirchenhistoriker|prêtre catholique|katholi,hls,bestätigt: Pfarrer in Echallens 1885–1912
+1907-gemeinden-721-056,geprüft,Jules Roulet,1849–1918,004358,Q78070283,1054260699,Politiker|personnalité politique,hls,bestätigt: Friedensrichter in Echallens
+1907-gemeinden-732-005,geprüft,Henri Simon,1868–1932,004366,Q1428142,105426211X,manager général|Geschäftsleiter|personnalité politique|Politiker,hls,bestätigt: Stadtrat von Grandson
+1907-gemeinden-741-066,geprüft,Louis Perriraz,1869–1961,011273,Q96366927,1061158985,théologien ou théologienne|Theologe,hls,bestätigt: Pfarrer in Sainte-Croix 1904–1912
+1907-gemeinden-743-039,geprüft,Charles Meylan,1868–1941,,Q16027649,139744177,Lichenologe|lichénologue|Bryologe|bryologiste|botaniste|Mykologe|mycologue|Botan,wikidata,bestätigt: La Chaux bei Sainte-Croix
+1907-gemeinden-744-045,geprüft,Louis Perriraz,1869–1961,011273,Q96366927,1061158985,théologien ou théologienne|Theologe,hls,bestätigt: Pfarrer in Sainte-Croix 1904–1912
+1907-gemeinden-744-063,geprüft,Louis Jaccard,1848–1908,030681,Q1871744,1080647325,Politiker|personnalité politique,hls,bestätigt: Regierungsstatthalter («préfet») in Sainte-Croix
+1907-gemeinden-746-033,geprüft,Hermann Thorens,1856–1943,030687,Q78073048,107094520X,,hls,bestätigt: Spieldosenfabrik in Sainte-Croix
+1907-gemeinden-746-064,geprüft,Hermann Thorens,1856–1943,030687,Q78073048,107094520X,,hls,bestätigt: Spieldosenfabrik in Sainte-Croix
+1907-gemeinden-752-009-d5,geprüft,Ferdinand Porchet,1878–1951,004870,Q72048809,12666062X,,hls,bestätigt: Gemeinderat in Prilly
+1907-gemeinden-752-033,geprüft,Anthelme Boucher,1856–1936,030692,Q78058710,1070586277,,hls,bestätigt: Ingenieur in Prilly
+1907-gemeinden-753-096,geprüft,Etienne Guillemin,1832–1907,032020,Q78063561,1045650358,,hls,bestätigt: Pully
+1907-gemeinden-771-099-d1,geprüft,Maurice Bujard,1870–1953,004869,Q78059576,1053344805,viticulteur ou viticultrice|Winzer|personnalité politique|Politiker,hls,plausibel: Gemeinderat in Lutry; im HLS erst ab 1913 Gemeindepräsident
+1907-gemeinden-776-039,geprüft,Alfred Jaton,1862–1936,004329,Q78064583,1053877331,géomètre|Geodät|personnalité politique|Politiker|cartographe|Kartograf,hls,bestätigt: Grossrat in Morges
+1907-gemeinden-777-020,geprüft,Alfred Oulevay,1868–1927,030585,Q136636731,1080996672,,hls,bestätigt: Biscuitfabrik in Morges
+1907-gemeinden-780-051,geprüft,Alfred Jaton,1862–1936,004329,Q78064583,1053877331,géomètre|Geodät|personnalité politique|Politiker|cartographe|Kartograf,hls,bestätigt: Grossrat in Morges
+1907-gemeinden-783-065,geprüft,Émile Küpfer,1872–1964,,Q137112771,1323879641,historien ou historienne|Historiker|enseignant ou enseignante|Lehrer,wikidata,bestätigt: Lehrer für Latein und Griechisch in Morges
+1907-gemeinden-784-002,geprüft,Auguste Laufer,1861–1918,034366,Q4255244,1044931108,compositeur ou compositrice|Komponist,hls,plausibel: Morges; die Zeile nennt keinen Beruf
+1907-gemeinden-785-071,geprüft,Auguste Forel,1848–1931,014365,Q22530,118534327,collectionneur ou collectionneuse de plantes|Pflanzensammler|Physiologe|physiolo,hls,bestätigt: in Chigny bei Morges
+1907-gemeinden-793-133,geprüft,Eugène Bugnon,1842–1915,004282,Q78059531,1053344775,personnalité politique|Politiker,hls,bestätigt: Gemeindepräsident von Saint-Prex
+1907-gemeinden-806-036,geprüft,Louis Déglon,1827–1907,004306,Q96300002,1053634366,Politiker|personnalité politique,hls,bestätigt: Gemeindepräsident von Curtilles
+1907-gemeinden-810-006,geprüft,Ulysse Crisinel,1871–1924,004299,Q68950793,1053628595,Politiker|personnalité politique,hls,bestätigt: Grossrat in Martherenges
+1907-gemeinden-810-012,geprüft,Ulysse Crisinel,1871–1924,004299,Q68950793,1053628595,Politiker|personnalité politique,hls,bestätigt: Grossrat in Martherenges
+1907-gemeinden-815-011,geprüft,Gustave Falconnier,1845–1913,,Q15818696,1164479474,designer ou designeuse|Designer|personnalité politique|Politiker|Architekt|archi,wikidata,bestätigt: Architekt in Nyon
 1907-gemeinden-821-011,wahrscheinlich,Charles Fauconnet,1877–1962,031842,,,Politik,hls,
-1907-gemeinden-830-063,wahrscheinlich,Hippolyte Aubert,1865–1923,,Q34834508,117765821,historien ou historienne,wikidata,
-1907-gemeinden-834-061,möglich,Jean Yersin,1864–1934,004377,Q99305202,1050015258,Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-gemeinden-834-091,möglich,Jean Yersin,1864–1934,004377,Q99305202,1050015258,Politik|Wirtschaft und Beruf|Politiker,hls,
-1907-gemeinden-835-112,wahrscheinlich,Eugène Olivier,1868–1955,014577,Q78103386,1064712762,Bildung und Wissenschaft|Wirtschaft und Beruf,hls,
-1907-gemeinden-840-002,möglich,Louis Reymond,1874–1959,004356,Q99305199,1053923767,Politik,hls,
-1907-gemeinden-849-025-d2,möglich,Charles Maillefer,1841–1920,030668,Q136635035,1080702008,Wirtschaft und Beruf,hls,
-1907-gemeinden-849-067-d13,möglich,Charles Maillefer,1841–1920,030668,Q136635035,1080702008,Wirtschaft und Beruf,hls,
-1907-gemeinden-859-021,wahrscheinlich,Emile Béranger,1865–1933,041409,Q96251912,1080092536,Künste und Literaturen|Religion|Soziale Bewegungen,hls,
-1907-gemeinden-864-015,wahrscheinlich,Ferdinand Cornaz,1863–1935,004844,Q78060623,1053626568,Politik|Politiker,hls,
-1907-gemeinden-864-018,möglich,Gustave Assal,1867–1922,043158,Q96345088,1053271999,Politik|Wirtschaft und Beruf,hls,
-1907-gemeinden-864-037,wahrscheinlich,Louis Bosset,1880–1950,010435,Q1871541,124994733,Bildung und Wissenschaft|Politik|architecte,hls,
-1907-gemeinden-868-065,möglich,Emile Perrin,1855–1915,030810,Q136640752,1081084707,Wirtschaft und Beruf,hls,
-1907-gemeinden-879-002,möglich,Jules Mayor,1884–1935,004905,Q99305230,1053883919,Politiker,wikidata,
-1907-gemeinden-879-003,wahrscheinlich,Ernest Rubattel,1865–1908,004360,Q78070295,1054260796,personnalité politique,wikidata,
-1907-gemeinden-879-009,möglich,Jules Mayor,1884–1935,004905,Q99305230,1053883919,Politiker,wikidata,
-1907-gemeinden-888-017,wahrscheinlich,Charles Fricker,1867–1924,004868,Q96364345,1053874243,Politik,hls,
-1907-gemeinden-888-020,wahrscheinlich,Pierre François Roch,1865–1956,030673,Q138758626,,Wirtschaft und Beruf,hls,
-1907-gemeinden-896-028,wahrscheinlich,Louis Henri Maillard,1838–1923,045845,Q15621531,1046617478,Wirtschaft und Beruf|architecte,hls,
-1907-gemeinden-903-023,wahrscheinlich,Auguste Boulenaz,1868–1941,030782,Q78058719,1080391622,Wirtschaft und Beruf,hls,
-1907-gemeinden-903-047,wahrscheinlich,Jules Cambon,1845–1935,,Q706123,117669229,Bankier,wikidata,
-1907-gemeinden-904-006,wahrscheinlich,André Schnetzler,1855–1911,008041,Q2652723,104430846X,Politiker,wikidata,
-1907-gemeinden-907-043,möglich,Ernest Muret,1861–1940,046547,Q1125249,117610437,professeur d'université,wikidata,
-1907-gemeinden-907-047,möglich,Henri Rossier,1835–1928,029052,Q78070174,136308023,Religion|écrivain ou écrivaine,hls,
-1907-gemeinden-910-020,wahrscheinlich,Henri Plumhof,1836–1914,047541,Q3131798,1047600315,Künste und Literaturen|compositeur ou compositrice,hls,
-1907-gemeinden-913-020,wahrscheinlich,Ernest Burnat,1833–1922,019401,Q28693408,1046110292,Bildung und Wissenschaft|Wirtschaft und Beruf|architecte,hls,
-1907-gemeinden-913-081,möglich,Alfred Pilliod,1866–1921,004351,Q78068629,1053895682,Politik|Politiker,hls,
-1907-gemeinden-914-042,möglich,Alfred Pilliod,1866–1921,004351,Q78068629,1053895682,Politik|Politiker,hls,
-1907-gemeinden-916-138,wahrscheinlich,Adolphe Burnat,1872–1946,019402,Q28659626,1046110276,Politik|Wirtschaft und Beruf|architecte,hls,
-1907-gemeinden-919-024,wahrscheinlich,Alexandre Emery,1850–1931,004316,Q15137829,1053671482,Politik|Wirtschaft und Beruf,hls,
-1907-gemeinden-919-025,wahrscheinlich,Gustave Bettex,1868–1921,004270,Q1334890,126192669,Politik|Wirtschaft und Beruf,hls,
-1907-gemeinden-931-047,wahrscheinlich,Louis DuPasquier,1851–1931,030644,Q110452162,1080525416,Wirtschaft und Beruf,hls,
-1907-gemeinden-943-003,wahrscheinlich,Albert Pérusset,1862–1937,030671,Q78068270,1081084731,Wirtschaft und Beruf,hls,
-1907-gemeinden-956-032,wahrscheinlich,François Grin,1846–1934,,Q137945247,,Theologe,wikidata,
+1907-gemeinden-830-063,geprüft,Hippolyte Aubert,1865–1923,,Q34834508,117765821,Archivar|archiviste|Historiker|historien ou historienne,wikidata,plausibel: Rentner in Crassier
+1907-gemeinden-834-061,geprüft,Jean Yersin,1864–1934,004377,Q99305202,1050015258,personnalité politique|Politiker,hls,"bestätigt: Gemeindepräsident von Prangins, Gut Pont-Farbel"
+1907-gemeinden-834-091,geprüft,Jean Yersin,1864–1934,004377,Q99305202,1050015258,personnalité politique|Politiker,hls,"bestätigt: Gemeindepräsident von Prangins, Gut Pont-Farbel"
+1907-gemeinden-835-112,geprüft,Eugène Olivier,1868–1955,014577,Q78103386,1064712762,médecin|Arzt|historien ou historienne|Historiker,hls,bestätigt: Landarzt in Trélex 1905–1910
+1907-gemeinden-840-002,geprüft,Louis Reymond,1874–1959,004356,Q99305199,1053923767,personnalité politique|Politiker,hls,bestätigt: Notar in Orbe
+1907-gemeinden-849-025-d2,geprüft,Charles Maillefer,1841–1920,030668,Q136635035,1080702008,,hls,bestätigt: Fabrikant in Romainmôtier
+1907-gemeinden-849-067-d13,geprüft,Charles Maillefer,1841–1920,030668,Q136635035,1080702008,,hls,bestätigt: Fabrikant in Romainmôtier
+1907-gemeinden-859-021,geprüft,Emile Béranger,1865–1933,041409,Q96251912,1080092536,,hls,bestätigt: Pfarrer in Mézières 1892–1917
+1907-gemeinden-864-015,geprüft,Ferdinand Cornaz,1863–1935,004844,Q78060623,1053626568,personnalité politique|Politiker,hls,bestätigt: Politiker in Payerne
+1907-gemeinden-864-018,geprüft,Gustave Assal,1867–1922,043158,Q96345088,1053271999,,hls,bestätigt: Stadtrat von Payerne
+1907-gemeinden-864-037,geprüft,Louis Bosset,1880–1950,010435,Q1871541,124994733,Archäologe|archéologue|Architekt|architecte,hls,bestätigt: Architekt in Payerne seit 1903
+1907-gemeinden-868-065,geprüft,Emile Perrin,1855–1915,030810,Q136640752,1081084707,,hls,bestätigt: Spirituosenhändler in Payerne
+1907-gemeinden-879-003,geprüft,Ernest Rubattel,1865–1908,004360,Q78070295,1054260796,Politiker|personnalité politique,hls,"bestätigt: Gemeindepräsident von Villarzel, Nationalrat"
+1907-gemeinden-888-017,geprüft,Charles Fricker,1867–1924,004868,Q96364345,1053874243,,hls,bestätigt: Notar in Rolle
+1907-gemeinden-888-020,geprüft,Pierre François Roch,1865–1956,030673,Q138758626,,,hls,bestätigt: Fabrikant in Rolle
+1907-gemeinden-896-028,geprüft,Louis Henri Maillard,1838–1923,045845,Q15621531,1046617478,Architekt|architecte,hls,bestätigt: Architekt in Vevey
+1907-gemeinden-903-023,geprüft,Auguste Boulenaz,1868–1941,030782,Q78058719,1080391622,,hls,bestätigt: Bauunternehmer in Vevey
+1907-gemeinden-907-047,geprüft,Henri Rossier,1835–1928,029052,Q78070174,136308023,Prediger|prédicateur|collectionneur ou collectionneuse d'œuvres d'art|Kunstsamml,hls,bestätigt: Arzt in Vevey
+1907-gemeinden-910-020,geprüft,Henri Plumhof,1836–1914,047541,Q3131798,1047600315,chef ou cheffe d'orchestre ou de chœur|Geiger|violoniste|Dirigent|organiste|Orga,hls,bestätigt: Organist in Vevey
+1907-gemeinden-913-020,geprüft,Ernest Burnat,1833–1922,019401,Q28693408,1046110292,Architekt|architecte,hls,plausibel: Vevey; die Zeile nennt keinen Beruf
+1907-gemeinden-913-081,geprüft,Alfred Pilliod,1866–1921,004351,Q78068629,1053895682,personnalité politique|Politiker,hls,bestätigt: Grossrat in Blonay
+1907-gemeinden-914-042,geprüft,Alfred Pilliod,1866–1921,004351,Q78068629,1053895682,personnalité politique|Politiker,hls,bestätigt: Grossrat in Blonay
+1907-gemeinden-916-138,geprüft,Adolphe Burnat,1872–1946,019402,Q28659626,1046110276,Architekt|architecte,hls,bestätigt: Architekt in La Tour-de-Peilz
+1907-gemeinden-919-024,geprüft,Alexandre Emery,1850–1931,004316,Q15137829,1053671482,personnalité politique|Politiker,hls,bestätigt: Gemeindepräsident von Le Châtelard
+1907-gemeinden-919-025,geprüft,Gustave Bettex,1868–1921,004270,Q1334890,126192669,personnalité politique|Politiker,hls,bestätigt: Exekutive von Le Châtelard seit 1905
+1907-gemeinden-931-047,geprüft,Louis DuPasquier,1851–1931,030644,Q110452162,1080525416,,hls,bestätigt: Kalkwerke in Veytaux
+1907-gemeinden-943-003,geprüft,Albert Pérusset,1862–1937,030671,Q78068270,1081084731,,hls,plausibel: «directeur» in Yverdon
