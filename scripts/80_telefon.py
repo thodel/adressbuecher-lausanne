@@ -7,7 +7,7 @@ Eintrag im PTT-Telefonbuch und schreibt ihn nach web/telefon.csv:
 
 1. **nummer** — die im Adressbuch gedruckte Nummer (aus data/qwen/<Band>/entries.csv, Feld `phone`)
    steht im Telefonbuch derselben Gemeinde, höchstens 5 Jahre entfernt, und der Familienname passt.
-2. sonst die Verknüpfung von «Vernetzte Schweiz» (links/ptt_ab.csv.gz) mit ihrer Stufe
+2. sonst die Verknüpfung von «Vernetzte Schweiz» (links/ptt_ab/) mit ihrer Stufe
    **sicher / wahrscheinlich / möglich**; bei mehreren die beste Stufe, dann das nächste Jahr.
 3. sonst **name**: im Telefonbuch der Gemeinde (höchstens 5 Jahre entfernt) steht genau eine Person mit diesem
    Familiennamen und passendem Vornamen (gleich oder Abkürzung).
@@ -49,11 +49,14 @@ def git_show(vs: Path, commit: str, path: str) -> bytes:
 
 
 def ptt_ab_links(vs: Path, commit: str) -> str:
-    """links/ptt_ab.csv liegt in Vernetzte Schweiz seit a2071a8 gepackt; ältere Commits haben noch die .csv."""
-    try:
-        return gzip.decompress(git_show(vs, commit, "links/ptt_ab.csv.gz")).decode("utf-8")
-    except subprocess.CalledProcessError:
-        return git_show(vs, commit, "links/ptt_ab.csv").decode("utf-8")
+    """Die Paare liegen seit 16.12.2026 je Stadt (links/ptt_ab/<Stadt>.csv.gz), davor in einer Datei, vor a2071a8 ungepackt."""
+    for path in (f"links/ptt_ab/{CITY}.csv.gz", "links/ptt_ab.csv.gz", "links/ptt_ab.csv"):
+        try:
+            data = git_show(vs, commit, path)
+        except subprocess.CalledProcessError:
+            continue
+        return (gzip.decompress(data) if path.endswith(".gz") else data).decode("utf-8")
+    raise SystemExit(f"Keine Paare (links/ptt_ab) in {vs} @ {commit}")
 
 
 def fold(s: str) -> str:
@@ -165,7 +168,7 @@ def main() -> None:
         w.writerows(rows)
     (OUT.parent / "telefon_source.txt").write_text(
         f"web/telefon.csv aus thodel/vernetzte-schweiz @ {commit}\n"
-        "(data/norm/ptt_entries.csv.gz, links/ptt_ab.csv.gz, links/entities.csv.gz) mit scripts/80_telefon.py\n",
+        "(data/norm/ptt_entries.csv.gz, links/ptt_ab/, links/entities.csv.gz) mit scripts/80_telefon.py\n",
         encoding="utf-8")
     print(f"{len(entries)} Einträge mit Telefon: " + ", ".join(f"{k} {v}" for k, v in sorted(stats.items())) + f" → {OUT}")
 
