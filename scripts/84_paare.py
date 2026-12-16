@@ -15,7 +15,8 @@ Beide Einträge stehen im alphabetischen Teil und sind gegenseitig der beste Tre
   der Heirat nicht «Bolomey-Demont», sondern «…-Bolomey».
 
 Dazu kommen die Paare einer am HLS-Artikel geprüften Person (10_authority_links.csv). Die übrigen Waadtländer Gemeinden
-stehen nur im Band 1907 und haben keine Paare. Stichprobe am Text der Einträge: siehe README.
+stehen nur im Band 1907 und haben keine Paare. Stufe: «sicher» wie in web/baende.csv, sonst «wahrscheinlich» (auch was
+dort «möglich» heisst, hat die Regel hier bestanden). Stichprobe am Text der Einträge: siehe README.
 """
 from __future__ import annotations
 
@@ -94,7 +95,7 @@ def main() -> None:
         return list(csv.DictReader(Path(p).open(encoding="utf-8")))
     entries = {r["entry_id"]: r for r in read(CSV_DIR / "04_entries.csv")}
     female = women(list(entries.values()))
-    out = {k: {"entry_id": k[0], "other_id": k[1], "tier": r["tier"], "evidence": r["evidence"]}
+    out = {k: {"entry_id": k[0], "other_id": k[1], "tier": "sicher" if r["tier"] == "sicher" else "wahrscheinlich", "evidence": r["evidence"]}
            for k, r in mutual(read("web/baende.csv")).items() if keeps(r, entries[k[0]], entries[k[1]], female)}
     hls = reviewed(read(CSV_DIR / "10_authority_links.csv"))
     for a, b in hls:

@@ -78,6 +78,9 @@ class Pairs(unittest.TestCase):
 
 
 class Published(unittest.TestCase):
+    def test_pairs_use_known_tiers(self):
+        self.assertEqual({r["tier"] for r in read("data/csv/33_paare.csv")}, {"sicher", "wahrscheinlich"})  # cluster.py kennt nur diese
+
     def test_links_follow_the_verdicts(self):
         want = {(e, c["hls_id"] or c["qid"], gp.TIER[c["verdict"]])
                 for c in read("data/csv/32_hls_check.csv") for e in c["entry_ids"].split()}

@@ -80,7 +80,7 @@ Häuserverzeichnis; `python -m unittest discover -s tests`.
   **313 Personen an 554 Einträgen** (329 Zeilen bestätigt, 28 plausibel), 25 Zeilen als falsch verworfen, meist Vater,
   Witwe oder Namensvetter. Nur ein Kandidat bleibt ungeprüft: Charles Fauconnet in Nyon fehlt noch in der
   Personenliste von «Vernetzte Schweiz».
-- **Paare 1896–1907:** 2 705, davon 1 215 sicher und 1 416 wahrscheinlich. Regel im Kopf von `scripts/84_paare.py`.
+- **Paare 1896–1907:** 2 705, davon 1 215 sicher und 1 490 wahrscheinlich. Regel im Kopf von `scripts/84_paare.py`.
   Stichprobe am Text der Einträge, vom Modell gelesen: 40 zufällige Paare, alle stimmig; 40 ohne gleich geschriebenen
   Allianznamen, 2 bis 3 davon fraglich. Nicht gepaart sind Dienstboten und Taglöhner ohne gleiche Strasse.
 

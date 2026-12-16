@@ -54,11 +54,11 @@ entry_id,other_id,tier,evidence
 1896-einwohner-020-052,1907-einwohner-028-039,sicher,vorname+3;allianz;beruf
 1896-einwohner-020-053,1907-einwohner-028-041,sicher,vorname+3;allianz;strasse;nr
 1896-einwohner-020-065,1907-einwohner-028-063,wahrscheinlich,vorname+1;allianz;strasse
-1896-einwohner-020-068,1907-einwohner-028-065,möglich,vorname+3
+1896-einwohner-020-068,1907-einwohner-028-065,wahrscheinlich,vorname+3
 1896-einwohner-020-080,1907-einwohner-029-003,wahrscheinlich,vorname+3;allianz
 1896-einwohner-020-081,1907-einwohner-029-004,wahrscheinlich,vorname+2;allianz
 1896-einwohner-021-008,1907-einwohner-029-024,wahrscheinlich,vorname+3;beruf
-1896-einwohner-021-020,1907-einwohner-029-037,möglich,vorname+1;allianz
+1896-einwohner-021-020,1907-einwohner-029-037,wahrscheinlich,vorname+1;allianz
 1896-einwohner-021-033,1907-einwohner-029-058,wahrscheinlich,vorname+2;allianz
 1896-einwohner-021-051,1907-einwohner-030-019,wahrscheinlich,vorname+3;allianz
 1896-einwohner-021-067,1907-einwohner-030-046,wahrscheinlich,vorname+3;allianz
@@ -79,7 +79,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-022-073,1907-einwohner-031-090,sicher,vorname+3;allianz;beruf
 1896-einwohner-022-077,1907-einwohner-032-009,sicher,vorname+3;allianz;beruf
 1896-einwohner-022-081,1907-einwohner-032-017,wahrscheinlich,vorname+3;allianz
-1896-einwohner-022-085,1907-einwohner-032-024,möglich,vorname+1;allianz
+1896-einwohner-022-085,1907-einwohner-032-024,wahrscheinlich,vorname+1;allianz
 1896-einwohner-022-094,1907-einwohner-032-037,sicher,vorname+3;strasse;nr
 1896-einwohner-023-001,1907-einwohner-032-040,wahrscheinlich,vorname+3;allianz
 1896-einwohner-023-004,1907-einwohner-032-051,sicher,vorname+3;allianz;beruf
@@ -114,7 +114,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-024-077,1907-einwohner-034-089,sicher,vorname+3;allianz;beruf
 1896-einwohner-024-080,1907-einwohner-035-007,wahrscheinlich,vorname+3;allianz
 1896-einwohner-024-081,1907-einwohner-035-008,sicher,vorname+3;allianz;beruf
-1896-einwohner-024-092,1907-einwohner-035-025,möglich,vorname+1;allianz
+1896-einwohner-024-092,1907-einwohner-035-025,wahrscheinlich,vorname+1;allianz
 1896-einwohner-025-012,1907-einwohner-035-052,wahrscheinlich,vorname+3;beruf
 1896-einwohner-025-013,1907-einwohner-035-058,sicher,vorname+3;allianz;beruf;strasse;nr
 1896-einwohner-025-018,1907-einwohner-035-074,wahrscheinlich,vorname+2;beruf
@@ -154,7 +154,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-027-047,1907-einwohner-039-041,sicher,person geprüft
 1896-einwohner-027-048,1907-einwohner-039-042,wahrscheinlich,vorname+2;allianz
 1896-einwohner-027-053,1907-einwohner-039-049,wahrscheinlich,vorname+2;allianz
-1896-einwohner-027-060,1907-einwohner-039-057,möglich,vorname+3
+1896-einwohner-027-060,1907-einwohner-039-057,wahrscheinlich,vorname+3
 1896-einwohner-027-062,1907-einwohner-039-073,wahrscheinlich,vorname+3;beruf
 1896-einwohner-028-003,1907-einwohner-040-018,wahrscheinlich,vorname+2;allianz
 1896-einwohner-028-005,1907-einwohner-040-020,sicher,vorname+3;allianz;strasse
@@ -190,7 +190,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-030-059,1907-einwohner-043-073,sicher,vorname+3;beruf;strasse;nr
 1896-einwohner-030-071,1907-einwohner-044-009,wahrscheinlich,vorname+3;allianz
 1896-einwohner-030-073,1907-einwohner-044-011,sicher,vorname+3;strasse;nr
-1896-einwohner-030-074,1907-einwohner-044-012,möglich,vorname+1;allianz
+1896-einwohner-030-074,1907-einwohner-044-012,wahrscheinlich,vorname+1;allianz
 1896-einwohner-030-086,1907-einwohner-044-026,wahrscheinlich,vorname+3;beruf
 1896-einwohner-030-089,1907-einwohner-044-025,wahrscheinlich,vorname+3;allianz
 1896-einwohner-031-001,1907-einwohner-044-028,wahrscheinlich,vorname+1;allianz;beruf
@@ -286,7 +286,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-036-081,1907-einwohner-051-064,wahrscheinlich,vorname+3;allianz
 1896-einwohner-036-082,1907-einwohner-051-066,sicher,vorname+3;allianz;beruf
 1896-einwohner-037-005,1907-einwohner-051-075,sicher,vorname+3;strasse;nr
-1896-einwohner-037-020,1907-einwohner-052-024,möglich,vorname+3
+1896-einwohner-037-020,1907-einwohner-052-024,wahrscheinlich,vorname+3
 1896-einwohner-037-028,1907-einwohner-052-041,wahrscheinlich,vorname+3;allianz
 1896-einwohner-037-030,1907-einwohner-052-038,wahrscheinlich,vorname+2;allianz
 1896-einwohner-037-031,1907-einwohner-052-044,sicher,vorname+3;allianz;beruf
@@ -294,7 +294,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-037-079,1907-einwohner-053-031,sicher,vorname+3;allianz;beruf
 1896-einwohner-037-086,1907-einwohner-053-035,wahrscheinlich,vorname+3;allianz
 1896-einwohner-037-088,1907-einwohner-053-041,wahrscheinlich,vorname+3;allianz
-1896-einwohner-037-090,1907-einwohner-053-052,möglich,vorname+1;allianz
+1896-einwohner-037-090,1907-einwohner-053-052,wahrscheinlich,vorname+1;allianz
 1896-einwohner-037-091,1907-einwohner-053-053,wahrscheinlich,vorname+3;allianz
 1896-einwohner-038-002,1907-einwohner-053-061,wahrscheinlich,vorname+3;allianz
 1896-einwohner-038-003,1907-einwohner-053-063,wahrscheinlich,vorname+3;allianz
@@ -336,7 +336,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-040-020,1907-einwohner-057-005,sicher,vorname+3;beruf;strasse
 1896-einwohner-040-024,1907-einwohner-057-009,wahrscheinlich,vorname+3;allianz
 1896-einwohner-040-028,1907-einwohner-057-016,sicher,vorname+3;allianz;beruf
-1896-einwohner-040-030,1907-einwohner-057-019,möglich,vorname+1;allianz
+1896-einwohner-040-030,1907-einwohner-057-019,wahrscheinlich,vorname+1;allianz
 1896-einwohner-040-031,1907-einwohner-057-020,sicher,vorname+3;allianz;beruf
 1896-einwohner-040-033,1907-einwohner-057-022,sicher,vorname+3;allianz;strasse
 1896-einwohner-040-037,1907-einwohner-057-030,sicher,vorname+2;allianz;beruf
@@ -378,10 +378,10 @@ entry_id,other_id,tier,evidence
 1896-einwohner-042-046,1907-einwohner-060-048,wahrscheinlich,vorname+2;beruf
 1896-einwohner-042-047,1907-einwohner-060-049,wahrscheinlich,vorname+3;allianz
 1896-einwohner-042-053,1907-einwohner-060-055,sicher,vorname+3;beruf;strasse
-1896-einwohner-042-054,1907-einwohner-060-054,möglich,vorname+1;allianz
+1896-einwohner-042-054,1907-einwohner-060-054,wahrscheinlich,vorname+1;allianz
 1896-einwohner-042-060,1907-einwohner-060-062,wahrscheinlich,vorname+3;beruf
 1896-einwohner-042-075,1907-einwohner-060-070,sicher,vorname+2;allianz;beruf;strasse;nr
-1896-einwohner-042-076,1907-einwohner-060-071,möglich,vorname+1;allianz
+1896-einwohner-042-076,1907-einwohner-060-071,wahrscheinlich,vorname+1;allianz
 1896-einwohner-042-088,1907-einwohner-061-020,wahrscheinlich,vorname+3;beruf
 1896-einwohner-043-003,1907-einwohner-061-012,wahrscheinlich,vorname+2;allianz
 1896-einwohner-043-004,1907-einwohner-061-014,wahrscheinlich,vorname+3;allianz
@@ -440,7 +440,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-046-060,1907-einwohner-065-087,sicher,vorname+3;allianz;beruf
 1896-einwohner-046-069,1907-einwohner-066-017,wahrscheinlich,vorname+3;allianz
 1896-einwohner-046-072,1907-einwohner-066-020,sicher,vorname+3;allianz;beruf;strasse
-1896-einwohner-046-079,1907-einwohner-066-028,möglich,vorname+3
+1896-einwohner-046-079,1907-einwohner-066-028,wahrscheinlich,vorname+3
 1896-einwohner-046-090,1907-einwohner-066-046,wahrscheinlich,vorname+3;allianz
 1896-einwohner-047-006,1907-einwohner-066-054,wahrscheinlich,vorname+3;allianz
 1896-einwohner-047-016,1907-einwohner-066-067,wahrscheinlich,vorname+3;beruf
@@ -501,7 +501,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-051-080,1907-einwohner-073-065,wahrscheinlich,vorname+3;allianz
 1896-einwohner-052-031,1907-einwohner-074-030,sicher,vorname+2;allianz;strasse
 1896-einwohner-052-033,1907-einwohner-074-031,sicher,vorname+3;allianz;beruf
-1896-einwohner-052-035,1907-einwohner-074-039,möglich,vorname+1;allianz
+1896-einwohner-052-035,1907-einwohner-074-039,wahrscheinlich,vorname+1;allianz
 1896-einwohner-052-045,1907-einwohner-074-047,wahrscheinlich,vorname+3;beruf
 1896-einwohner-052-055,1907-einwohner-074-057,sicher,vorname+3;allianz;beruf
 1896-einwohner-052-056,1907-einwohner-074-058,wahrscheinlich,vorname+3;allianz
@@ -530,7 +530,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-053-074,1907-einwohner-076-018,sicher,person geprüft
 1896-einwohner-053-078,1907-einwohner-076-019,wahrscheinlich,vorname+2;allianz
 1896-einwohner-054-001,1907-einwohner-076-020,sicher,vorname+3;allianz;beruf
-1896-einwohner-054-008,1907-einwohner-076-033,möglich,vorname+1;allianz
+1896-einwohner-054-008,1907-einwohner-076-033,wahrscheinlich,vorname+1;allianz
 1896-einwohner-054-009,1907-einwohner-076-036,wahrscheinlich,vorname+1;allianz;strasse
 1896-einwohner-054-012,1907-einwohner-076-041,wahrscheinlich,vorname+3;allianz
 1896-einwohner-054-013,1907-einwohner-076-040,sicher,vorname+3;allianz;beruf;strasse
@@ -559,9 +559,9 @@ entry_id,other_id,tier,evidence
 1896-einwohner-055-061,1907-einwohner-078-068,sicher,vorname+3;beruf;strasse;nr
 1896-einwohner-055-065,1907-einwohner-078-086,wahrscheinlich,vorname+2;beruf
 1896-einwohner-055-072,1907-einwohner-079-007,sicher,person geprüft
-1896-einwohner-055-078,1907-einwohner-079-019,möglich,vorname+3
+1896-einwohner-055-078,1907-einwohner-079-019,wahrscheinlich,vorname+3
 1896-einwohner-055-081,1907-einwohner-079-025,wahrscheinlich,vorname+3;beruf
-1896-einwohner-055-082,1907-einwohner-079-026,möglich,vorname+1;allianz
+1896-einwohner-055-082,1907-einwohner-079-026,wahrscheinlich,vorname+1;allianz
 1896-einwohner-055-085,1907-einwohner-079-029,wahrscheinlich,vorname+3;beruf
 1896-einwohner-055-091,1907-einwohner-079-044,wahrscheinlich,vorname+3;beruf
 1896-einwohner-055-095,1907-einwohner-079-046,wahrscheinlich,vorname+3;allianz
@@ -589,13 +589,13 @@ entry_id,other_id,tier,evidence
 1896-einwohner-057-055,1907-einwohner-081-059,wahrscheinlich,vorname+2;allianz
 1896-einwohner-057-067,1907-einwohner-081-072,wahrscheinlich,vorname+3;allianz
 1896-einwohner-058-004,1907-einwohner-082-019,sicher,vorname+2;allianz;beruf
-1896-einwohner-058-007,1907-einwohner-082-025,möglich,vorname+1;allianz
+1896-einwohner-058-007,1907-einwohner-082-025,wahrscheinlich,vorname+1;allianz
 1896-einwohner-058-009,1907-einwohner-082-026,wahrscheinlich,vorname+3;beruf
 1896-einwohner-058-049,1907-einwohner-082-068,sicher,vorname+3;allianz;beruf
 1896-einwohner-058-057,1907-einwohner-083-011,wahrscheinlich,vorname+3;beruf
 1896-einwohner-058-061,1907-einwohner-083-032,wahrscheinlich,vorname+3;beruf
 1896-einwohner-058-084,1907-einwohner-083-018,sicher,vorname+2;allianz;strasse
-1896-einwohner-058-088,1907-einwohner-083-020,möglich,vorname+1;allianz
+1896-einwohner-058-088,1907-einwohner-083-020,wahrscheinlich,vorname+1;allianz
 1896-einwohner-058-090,1907-einwohner-083-024,sicher,vorname+1;allianz;beruf;strasse
 1896-einwohner-058-092,1907-einwohner-083-030,sicher,vorname+3;allianz;strasse;nr
 1896-einwohner-059-002,1907-einwohner-083-034,wahrscheinlich,vorname+2;beruf
@@ -666,7 +666,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-062-082,1907-einwohner-089-020,wahrscheinlich,vorname+3;beruf
 1896-einwohner-062-086,1907-einwohner-089-029,wahrscheinlich,vorname+3;beruf
 1896-einwohner-062-095,1907-einwohner-089-028,sicher,person geprüft
-1896-einwohner-062-096,1907-einwohner-089-030,möglich,vorname+1;allianz
+1896-einwohner-062-096,1907-einwohner-089-030,wahrscheinlich,vorname+1;allianz
 1896-einwohner-062-101,1907-einwohner-089-023,sicher,vorname+3;beruf;strasse
 1896-einwohner-063-001,1907-einwohner-089-036,sicher,vorname+2;allianz;beruf
 1896-einwohner-063-011,1907-einwohner-089-050,sicher,vorname+3;strasse;nr
@@ -710,8 +710,8 @@ entry_id,other_id,tier,evidence
 1896-einwohner-065-078,1907-einwohner-092-047,wahrscheinlich,vorname+3;beruf
 1896-einwohner-065-090,1907-einwohner-092-056,wahrscheinlich,vorname+3;allianz
 1896-einwohner-066-008,1907-einwohner-095-058,sicher,vorname+3;strasse;nr
-1896-einwohner-066-012,1907-einwohner-095-063,möglich,vorname+1;allianz
-1896-einwohner-066-018,1907-einwohner-095-067,möglich,vorname+1;allianz
+1896-einwohner-066-012,1907-einwohner-095-063,wahrscheinlich,vorname+1;allianz
+1896-einwohner-066-018,1907-einwohner-095-067,wahrscheinlich,vorname+1;allianz
 1896-einwohner-066-019,1907-einwohner-095-068,wahrscheinlich,vorname+2;allianz
 1896-einwohner-066-026,1907-einwohner-092-069,sicher,vorname+3;allianz;beruf
 1896-einwohner-066-038,1907-einwohner-093-001,sicher,vorname+2;allianz;beruf
@@ -727,7 +727,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-067-038,1907-einwohner-097-002,sicher,vorname+3;allianz;beruf;strasse
 1896-einwohner-067-039,1907-einwohner-097-003,sicher,vorname+2;allianz;strasse
 1896-einwohner-067-040,1907-einwohner-097-004,wahrscheinlich,vorname+3;allianz
-1896-einwohner-067-042,1907-einwohner-097-006,möglich,vorname+1;allianz
+1896-einwohner-067-042,1907-einwohner-097-006,wahrscheinlich,vorname+1;allianz
 1896-einwohner-067-043,1907-einwohner-097-008,wahrscheinlich,vorname+3;allianz
 1896-einwohner-067-044,1907-einwohner-097-017,sicher,vorname+2;allianz;beruf
 1896-einwohner-067-045,1907-einwohner-097-020,sicher,vorname+2;allianz;strasse
@@ -824,7 +824,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-073-080,1907-einwohner-104-041,sicher,vorname+3;allianz;beruf
 1896-einwohner-073-090,1907-einwohner-104-055,sicher,vorname+3;allianz;beruf
 1896-einwohner-073-091,1907-einwohner-104-057,wahrscheinlich,vorname+2;allianz
-1896-einwohner-073-096,1907-einwohner-104-061,möglich,vorname+3
+1896-einwohner-073-096,1907-einwohner-104-061,wahrscheinlich,vorname+3
 1896-einwohner-073-097,1907-einwohner-104-062,sicher,vorname+3;strasse;nr
 1896-einwohner-073-098,1907-einwohner-104-064,sicher,vorname+3;strasse;nr
 1896-einwohner-074-004,1907-einwohner-104-066,wahrscheinlich,vorname+3;beruf
@@ -887,17 +887,17 @@ entry_id,other_id,tier,evidence
 1896-einwohner-076-085,1907-einwohner-108-056,sicher,vorname+3;beruf;strasse
 1896-einwohner-076-088,1907-einwohner-108-057,sicher,person geprüft
 1896-einwohner-076-089,1907-einwohner-108-059,sicher,vorname+2;allianz;beruf
-1896-einwohner-077-024,1907-einwohner-108-080,möglich,vorname+1;allianz
+1896-einwohner-077-024,1907-einwohner-108-080,wahrscheinlich,vorname+1;allianz
 1896-einwohner-077-026,1907-einwohner-109-005,wahrscheinlich,vorname+3;beruf
 1896-einwohner-077-032,1907-einwohner-109-008,sicher,vorname+3;beruf;strasse
 1896-einwohner-077-039,1907-einwohner-109-012,sicher,vorname+3;strasse;nr
 1896-einwohner-077-041,1907-einwohner-109-016,sicher,vorname+3;allianz;beruf
 1896-einwohner-077-042,1907-einwohner-109-019,wahrscheinlich,vorname+2;allianz
 1896-einwohner-077-052,1907-einwohner-109-030,wahrscheinlich,vorname+2;strasse;nr
-1896-einwohner-077-057,1907-einwohner-109-038,möglich,vorname+1;allianz
+1896-einwohner-077-057,1907-einwohner-109-038,wahrscheinlich,vorname+1;allianz
 1896-einwohner-077-058,1907-einwohner-109-039,sicher,vorname+3;allianz;strasse
 1896-einwohner-077-078,1907-einwohner-109-072,sicher,vorname+1;allianz;strasse;nr
-1896-einwohner-077-080,1907-einwohner-109-074,möglich,vorname+1;allianz
+1896-einwohner-077-080,1907-einwohner-109-074,wahrscheinlich,vorname+1;allianz
 1896-einwohner-077-082,1907-einwohner-109-075,wahrscheinlich,vorname+3;allianz
 1896-einwohner-077-083,1907-einwohner-109-077,wahrscheinlich,vorname+2;allianz
 1896-einwohner-078-010,1907-einwohner-110-006,wahrscheinlich,vorname+1;allianz;beruf
@@ -944,14 +944,14 @@ entry_id,other_id,tier,evidence
 1896-einwohner-080-092,1907-einwohner-113-065,wahrscheinlich,vorname+3;allianz
 1896-einwohner-080-095,1907-einwohner-113-066,sicher,vorname+3;allianz;beruf;strasse
 1896-einwohner-080-097,1907-einwohner-113-073,sicher,vorname+1;allianz;beruf;strasse
-1896-einwohner-081-002,1907-einwohner-113-077,möglich,vorname+1;allianz
-1896-einwohner-081-004,1907-einwohner-113-079,möglich,vorname+1;allianz
+1896-einwohner-081-002,1907-einwohner-113-077,wahrscheinlich,vorname+1;allianz
+1896-einwohner-081-004,1907-einwohner-113-079,wahrscheinlich,vorname+1;allianz
 1896-einwohner-081-006,1907-einwohner-113-083,wahrscheinlich,vorname+3;allianz
 1896-einwohner-081-013,1907-einwohner-114-001,wahrscheinlich,vorname+2;beruf
 1896-einwohner-081-023,1907-einwohner-114-012,sicher,vorname+1;allianz;strasse;nr
 1896-einwohner-081-039,1907-einwohner-114-029,wahrscheinlich,vorname+3;allianz
 1896-einwohner-081-063,1907-einwohner-114-049,sicher,vorname+3;allianz;beruf
-1896-einwohner-081-066,1907-einwohner-114-052,möglich,vorname+1;allianz
+1896-einwohner-081-066,1907-einwohner-114-052,wahrscheinlich,vorname+1;allianz
 1896-einwohner-081-069,1907-einwohner-114-053,sicher,vorname+3;allianz;beruf
 1896-einwohner-081-083,1907-einwohner-114-061,wahrscheinlich,vorname+3;allianz
 1896-einwohner-081-085,1907-einwohner-114-065,sicher,vorname+3;strasse;nr
@@ -959,7 +959,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-082-008,1907-einwohner-114-085,wahrscheinlich,vorname+3;allianz
 1896-einwohner-082-009,1907-einwohner-114-087,sicher,vorname+2;allianz;strasse;nr
 1896-einwohner-082-010,1907-einwohner-114-088,sicher,vorname+3;allianz;beruf
-1896-einwohner-082-011,1907-einwohner-114-089,möglich,vorname+1;allianz
+1896-einwohner-082-011,1907-einwohner-114-089,wahrscheinlich,vorname+1;allianz
 1896-einwohner-082-012,1907-einwohner-115-001,sicher,vorname+3;allianz;beruf
 1896-einwohner-082-028,1907-einwohner-115-022,sicher,vorname+3;beruf;strasse
 1896-einwohner-082-037,1907-einwohner-115-032,wahrscheinlich,vorname+3;beruf
@@ -994,7 +994,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-085-003,1907-einwohner-119-013,sicher,vorname+2;allianz;beruf
 1896-einwohner-085-004,1907-einwohner-119-016,sicher,vorname+3;allianz;beruf;strasse
 1896-einwohner-085-024,1907-einwohner-119-046,wahrscheinlich,vorname+3;beruf
-1896-einwohner-085-039,1907-einwohner-119-076,möglich,vorname+3
+1896-einwohner-085-039,1907-einwohner-119-076,wahrscheinlich,vorname+3
 1896-einwohner-085-047,1907-einwohner-120-005,wahrscheinlich,vorname+3;allianz
 1896-einwohner-085-060,1907-einwohner-120-020,wahrscheinlich,vorname+3;allianz
 1896-einwohner-085-062,1907-einwohner-120-022,sicher,vorname+3;allianz;beruf
@@ -1004,7 +1004,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-085-066,1907-einwohner-120-030,wahrscheinlich,vorname+3;beruf
 1896-einwohner-085-093,1907-einwohner-120-071,sicher,vorname+3;allianz;strasse
 1896-einwohner-086-003,1907-einwohner-120-082,sicher,vorname+3;allianz;beruf;strasse
-1896-einwohner-086-009,1907-einwohner-121-002,möglich,vorname+1;allianz
+1896-einwohner-086-009,1907-einwohner-121-002,wahrscheinlich,vorname+1;allianz
 1896-einwohner-086-017,1907-einwohner-121-019,wahrscheinlich,vorname+3;allianz
 1896-einwohner-086-043,1907-einwohner-121-067,wahrscheinlich,vorname+3;beruf
 1896-einwohner-086-068,1907-einwohner-122-012,wahrscheinlich,vorname+3;allianz
@@ -1033,7 +1033,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-088-066,1907-einwohner-124-057,wahrscheinlich,vorname+3;beruf
 1896-einwohner-088-084,1907-einwohner-124-065,wahrscheinlich,vorname+2;strasse;nr
 1896-einwohner-088-089,1907-einwohner-124-074,wahrscheinlich,vorname+3;beruf
-1896-einwohner-088-094,1907-einwohner-124-077,möglich,vorname+1;allianz
+1896-einwohner-088-094,1907-einwohner-124-077,wahrscheinlich,vorname+1;allianz
 1896-einwohner-088-097,1907-einwohner-124-081,wahrscheinlich,vorname+2;allianz
 1896-einwohner-089-017,1907-einwohner-125-003,sicher,vorname+2;allianz;beruf
 1896-einwohner-089-020,1907-einwohner-125-014,sicher,vorname+3;allianz;beruf
@@ -1062,7 +1062,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-090-070,1907-einwohner-127-058,sicher,vorname+3;strasse;nr
 1896-einwohner-090-072,1907-einwohner-127-065,wahrscheinlich,vorname+3;allianz
 1896-einwohner-090-080,1907-einwohner-127-083,sicher,vorname+3;allianz;beruf
-1896-einwohner-091-001,1907-einwohner-128-003,möglich,vorname+1;allianz
+1896-einwohner-091-001,1907-einwohner-128-003,wahrscheinlich,vorname+1;allianz
 1896-einwohner-091-017,1907-einwohner-128-012,wahrscheinlich,vorname+3;allianz
 1896-einwohner-091-020,1907-einwohner-128-018,wahrscheinlich,vorname+2;beruf
 1896-einwohner-091-023,1907-einwohner-128-021,sicher,vorname+2;allianz;beruf;strasse
@@ -1090,7 +1090,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-092-076,1907-einwohner-130-036,wahrscheinlich,vorname+3;allianz
 1896-einwohner-092-079,1907-einwohner-130-037,wahrscheinlich,vorname+3;allianz
 1896-einwohner-092-088,1907-einwohner-130-044,sicher,vorname+2;allianz;beruf
-1896-einwohner-092-089,1907-einwohner-130-047,möglich,vorname+1;allianz
+1896-einwohner-092-089,1907-einwohner-130-047,wahrscheinlich,vorname+1;allianz
 1896-einwohner-092-090,1907-einwohner-130-048,sicher,vorname+3;allianz;beruf
 1896-einwohner-093-001,1907-einwohner-130-051,wahrscheinlich,vorname+2;allianz
 1896-einwohner-093-028,1907-einwohner-131-002,sicher,vorname+3;allianz;beruf;strasse
@@ -1140,11 +1140,11 @@ entry_id,other_id,tier,evidence
 1896-einwohner-096-070,1907-einwohner-135-064,sicher,vorname+3;strasse;nr
 1896-einwohner-096-081,1907-einwohner-136-002,wahrscheinlich,vorname+3;beruf
 1896-einwohner-096-090,1907-einwohner-136-012,sicher,vorname+3;allianz;beruf
-1896-einwohner-097-002,1907-einwohner-136-021,möglich,vorname+1;allianz
+1896-einwohner-097-002,1907-einwohner-136-021,wahrscheinlich,vorname+1;allianz
 1896-einwohner-097-005,1907-einwohner-136-025,wahrscheinlich,vorname+3;beruf
 1896-einwohner-097-037,1907-einwohner-136-061,wahrscheinlich,vorname+3;allianz
 1896-einwohner-097-054,1907-einwohner-136-079,sicher,vorname+3;strasse;nr
-1896-einwohner-097-060,1907-einwohner-136-091,möglich,vorname+3
+1896-einwohner-097-060,1907-einwohner-136-091,wahrscheinlich,vorname+3
 1896-einwohner-097-075,1907-einwohner-137-024,wahrscheinlich,vorname+3;beruf
 1896-einwohner-097-079,1907-einwohner-137-009,wahrscheinlich,vorname+3;allianz
 1896-einwohner-097-080,1907-einwohner-137-011,wahrscheinlich,vorname+2;allianz
@@ -1152,9 +1152,9 @@ entry_id,other_id,tier,evidence
 1896-einwohner-097-084,1907-einwohner-137-021,sicher,vorname+2;allianz;beruf
 1896-einwohner-097-095,1907-einwohner-137-039,wahrscheinlich,vorname+3;allianz
 1896-einwohner-098-001,1907-einwohner-137-042,sicher,vorname+3;allianz;beruf
-1896-einwohner-098-006,1907-einwohner-137-053,möglich,vorname+1;allianz
+1896-einwohner-098-006,1907-einwohner-137-053,wahrscheinlich,vorname+1;allianz
 1896-einwohner-098-010,1907-einwohner-137-063,wahrscheinlich,vorname+3;allianz
-1896-einwohner-098-012,1907-einwohner-137-065,möglich,vorname+3
+1896-einwohner-098-012,1907-einwohner-137-065,wahrscheinlich,vorname+3
 1896-einwohner-098-014,1907-einwohner-137-069,wahrscheinlich,vorname+3;allianz
 1896-einwohner-098-023,1907-einwohner-138-007,sicher,person geprüft
 1896-einwohner-098-026,1907-einwohner-138-004,sicher,vorname+3;beruf;strasse;nr
@@ -1194,7 +1194,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-100-036,1907-einwohner-141-013,wahrscheinlich,vorname+3;allianz
 1896-einwohner-100-039,1907-einwohner-141-020,sicher,vorname+3;allianz;strasse;nr
 1896-einwohner-100-044,1907-einwohner-141-029,wahrscheinlich,vorname+3;allianz
-1896-einwohner-100-058,1907-einwohner-141-040,möglich,vorname+3
+1896-einwohner-100-058,1907-einwohner-141-040,wahrscheinlich,vorname+3
 1896-einwohner-100-062,1907-einwohner-141-050,wahrscheinlich,vorname+3;allianz
 1896-einwohner-100-070,1907-einwohner-141-062,sicher,vorname+3;allianz;strasse;nr
 1896-einwohner-100-071,1907-einwohner-141-063,wahrscheinlich,vorname+3;allianz
@@ -1216,7 +1216,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-101-083,1907-einwohner-143-029,wahrscheinlich,vorname+3;beruf
 1896-einwohner-102-001,1907-einwohner-143-024,wahrscheinlich,vorname+3;beruf
 1896-einwohner-102-002,1907-einwohner-143-031,wahrscheinlich,vorname+3;allianz
-1896-einwohner-102-005,1907-einwohner-143-037,möglich,vorname+3
+1896-einwohner-102-005,1907-einwohner-143-037,wahrscheinlich,vorname+3
 1896-einwohner-102-008,1907-einwohner-143-041,wahrscheinlich,vorname+2;allianz
 1896-einwohner-102-021,1907-einwohner-143-061,sicher,person geprüft
 1896-einwohner-102-027,1907-einwohner-143-068,sicher,vorname+3;allianz;beruf
@@ -1227,12 +1227,12 @@ entry_id,other_id,tier,evidence
 1896-einwohner-102-047,1907-einwohner-144-003,wahrscheinlich,vorname+3;allianz
 1896-einwohner-102-050,1907-einwohner-144-011,wahrscheinlich,vorname+3;allianz
 1896-einwohner-102-052,1907-einwohner-144-007,wahrscheinlich,vorname+3;beruf
-1896-einwohner-102-076,1907-einwohner-144-048,möglich,vorname+1;allianz
+1896-einwohner-102-076,1907-einwohner-144-048,wahrscheinlich,vorname+1;allianz
 1896-einwohner-102-081,1907-einwohner-144-056,wahrscheinlich,vorname+3;allianz
 1896-einwohner-103-014,1907-einwohner-144-079,wahrscheinlich,vorname+3;allianz
 1896-einwohner-103-015,1907-einwohner-144-082,sicher,person geprüft
 1896-einwohner-103-017,1907-einwohner-144-083,wahrscheinlich,vorname+3;allianz
-1896-einwohner-103-018,1907-einwohner-144-086,möglich,vorname+1;allianz
+1896-einwohner-103-018,1907-einwohner-144-086,wahrscheinlich,vorname+1;allianz
 1896-einwohner-103-019,1907-einwohner-145-001,wahrscheinlich,vorname+3;allianz
 1896-einwohner-103-021,1907-einwohner-145-002,wahrscheinlich,vorname+3;allianz
 1896-einwohner-103-022,1907-einwohner-145-004,wahrscheinlich,vorname+3;allianz
@@ -1285,16 +1285,16 @@ entry_id,other_id,tier,evidence
 1896-einwohner-106-080,1907-einwohner-149-078,sicher,vorname+3;beruf;strasse
 1896-einwohner-107-006,1907-einwohner-150-018,wahrscheinlich,vorname+3;allianz
 1896-einwohner-107-020,1907-einwohner-150-027,wahrscheinlich,vorname+3;beruf
-1896-einwohner-107-024,1907-einwohner-150-033,möglich,vorname+3
+1896-einwohner-107-024,1907-einwohner-150-033,wahrscheinlich,vorname+3
 1896-einwohner-107-029,1907-einwohner-150-036,sicher,vorname+3;allianz;beruf
 1896-einwohner-107-034,1907-einwohner-150-044,wahrscheinlich,vorname+3;allianz
 1896-einwohner-107-048,1907-einwohner-150-050,wahrscheinlich,vorname+3;allianz
 1896-einwohner-107-051,1907-einwohner-150-052,wahrscheinlich,vorname+3;allianz
 1896-einwohner-107-061,1907-einwohner-150-063,wahrscheinlich,vorname+3;allianz
-1896-einwohner-107-067,1907-einwohner-150-071,möglich,vorname+1;allianz
+1896-einwohner-107-067,1907-einwohner-150-071,wahrscheinlich,vorname+1;allianz
 1896-einwohner-107-070,1907-einwohner-150-072,sicher,vorname+3;allianz;beruf;strasse
 1896-einwohner-107-083,1907-einwohner-150-084,wahrscheinlich,vorname+3;beruf
-1896-einwohner-107-088,1907-einwohner-150-088,möglich,vorname+3
+1896-einwohner-107-088,1907-einwohner-150-088,wahrscheinlich,vorname+3
 1896-einwohner-108-002,1907-einwohner-151-013,sicher,vorname+3;beruf;strasse;nr
 1896-einwohner-108-005,1907-einwohner-151-018,wahrscheinlich,vorname+3;allianz
 1896-einwohner-108-010,1907-einwohner-151-023,sicher,vorname+3;strasse;nr
@@ -1336,7 +1336,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-110-074,1907-einwohner-154-058,sicher,vorname+3;allianz;strasse;nr
 1896-einwohner-111-001,1907-einwohner-154-078,wahrscheinlich,vorname+3;allianz
 1896-einwohner-111-009,1907-einwohner-155-003,sicher,vorname+3;allianz;beruf
-1896-einwohner-111-021,1907-einwohner-155-017,möglich,vorname+3
+1896-einwohner-111-021,1907-einwohner-155-017,wahrscheinlich,vorname+3
 1896-einwohner-111-043,1907-einwohner-155-051,sicher,vorname+3;beruf;strasse;nr
 1896-einwohner-111-044,1907-einwohner-155-043,wahrscheinlich,vorname+2;beruf
 1896-einwohner-111-051,1907-einwohner-155-054,wahrscheinlich,vorname+2;allianz
@@ -1362,7 +1362,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-112-089,1907-einwohner-157-054,wahrscheinlich,vorname+3;beruf
 1896-einwohner-112-091,1907-einwohner-157-053,wahrscheinlich,vorname+3;allianz
 1896-einwohner-112-092,1907-einwohner-157-055,wahrscheinlich,vorname+2;allianz
-1896-einwohner-112-094,1907-einwohner-157-056,möglich,vorname+1;allianz
+1896-einwohner-112-094,1907-einwohner-157-056,wahrscheinlich,vorname+1;allianz
 1896-einwohner-112-097,1907-einwohner-157-058,sicher,vorname+3;allianz;beruf
 1896-einwohner-113-013,1907-einwohner-157-073,sicher,vorname+3;allianz;strasse
 1896-einwohner-113-024,1907-einwohner-158-002,wahrscheinlich,vorname+3;beruf
@@ -1380,7 +1380,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-114-040,1907-einwohner-159-052,wahrscheinlich,vorname+3;beruf
 1896-einwohner-114-049,1907-einwohner-159-077,sicher,vorname+2;allianz;strasse
 1896-einwohner-114-078,1907-einwohner-160-036,sicher,vorname+3;strasse;nr
-1896-einwohner-114-087,1907-einwohner-160-057,möglich,vorname+1;allianz
+1896-einwohner-114-087,1907-einwohner-160-057,wahrscheinlich,vorname+1;allianz
 1896-einwohner-114-088,1907-einwohner-160-058,wahrscheinlich,vorname+2;allianz
 1896-einwohner-115-005,1907-einwohner-160-064,wahrscheinlich,vorname+3;beruf
 1896-einwohner-115-020,1907-einwohner-160-079,wahrscheinlich,vorname+3;allianz
@@ -1459,9 +1459,9 @@ entry_id,other_id,tier,evidence
 1896-einwohner-122-036,1907-einwohner-170-029,sicher,vorname+3;allianz;strasse
 1896-einwohner-122-039,1907-einwohner-170-032,sicher,vorname+3;allianz;strasse;nr
 1896-einwohner-122-056,1907-einwohner-170-042,wahrscheinlich,vorname+3;beruf
-1896-einwohner-122-065,1907-einwohner-170-060,möglich,vorname+1;allianz
+1896-einwohner-122-065,1907-einwohner-170-060,wahrscheinlich,vorname+1;allianz
 1896-einwohner-122-073,1907-einwohner-170-071,wahrscheinlich,vorname+3;beruf
-1896-einwohner-122-079,1907-einwohner-170-074,möglich,vorname+1;allianz
+1896-einwohner-122-079,1907-einwohner-170-074,wahrscheinlich,vorname+1;allianz
 1896-einwohner-122-080,1907-einwohner-170-076,sicher,vorname+2;allianz;beruf
 1896-einwohner-123-001,1907-einwohner-171-018,wahrscheinlich,vorname+3;beruf
 1896-einwohner-123-028,1907-einwohner-171-040,wahrscheinlich,vorname+2;allianz
@@ -1494,7 +1494,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-125-072,1907-einwohner-174-017,wahrscheinlich,vorname+3;allianz
 1896-einwohner-125-080,1907-einwohner-174-028,wahrscheinlich,vorname+3;beruf
 1896-einwohner-126-016,1907-einwohner-175-010,wahrscheinlich,vorname+3;beruf
-1896-einwohner-126-023,1907-einwohner-174-057,möglich,vorname+1;allianz
+1896-einwohner-126-023,1907-einwohner-174-057,wahrscheinlich,vorname+1;allianz
 1896-einwohner-126-024,1907-einwohner-174-060,wahrscheinlich,vorname+3;allianz
 1896-einwohner-126-032,1907-einwohner-174-069,sicher,vorname+2;beruf;strasse
 1896-einwohner-126-034,1907-einwohner-174-071,sicher,vorname+3;allianz;beruf
@@ -1543,7 +1543,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-129-034,1907-einwohner-179-022,wahrscheinlich,vorname+2;beruf
 1896-einwohner-129-036,1907-einwohner-179-023,wahrscheinlich,vorname+3;allianz
 1896-einwohner-129-047,1907-einwohner-179-036,wahrscheinlich,vorname+3;allianz
-1896-einwohner-129-061,1907-einwohner-179-053,möglich,vorname+3
+1896-einwohner-129-061,1907-einwohner-179-053,wahrscheinlich,vorname+3
 1896-einwohner-129-065,1907-einwohner-179-056,sicher,vorname+3;allianz;beruf
 1896-einwohner-129-068,1907-einwohner-179-061,sicher,vorname+3;allianz;beruf;strasse;nr
 1896-einwohner-129-079,1907-einwohner-179-072,sicher,vorname+3;allianz;beruf
@@ -1646,7 +1646,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-136-080,1907-einwohner-189-018,sicher,vorname+3;allianz;beruf;strasse
 1896-einwohner-136-081,1907-einwohner-189-021,sicher,vorname+3;allianz;beruf;strasse;nr
 1896-einwohner-136-082,1907-einwohner-189-022,sicher,vorname+3;allianz;beruf
-1896-einwohner-136-083,1907-einwohner-189-026,möglich,vorname+1;allianz
+1896-einwohner-136-083,1907-einwohner-189-026,wahrscheinlich,vorname+1;allianz
 1896-einwohner-136-085,1907-einwohner-189-028,sicher,vorname+3;allianz;beruf
 1896-einwohner-136-088,1907-einwohner-188-041,wahrscheinlich,vorname+3;beruf
 1896-einwohner-136-089,1907-einwohner-189-029,sicher,vorname+3;allianz;strasse
@@ -1726,7 +1726,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-141-043,1907-einwohner-195-060,sicher,person geprüft
 1896-einwohner-141-045,1907-einwohner-195-063,wahrscheinlich,vorname+3;allianz
 1896-einwohner-141-051,1907-einwohner-195-070,wahrscheinlich,vorname+3;beruf
-1896-einwohner-141-056,1907-einwohner-195-077,möglich,vorname+1;allianz
+1896-einwohner-141-056,1907-einwohner-195-077,wahrscheinlich,vorname+1;allianz
 1896-einwohner-141-073,1907-einwohner-196-007,sicher,vorname+3;allianz;beruf;strasse
 1896-einwohner-141-082,1907-einwohner-196-034,wahrscheinlich,vorname+3;allianz
 1896-einwohner-141-085,1907-einwohner-196-046,sicher,vorname+3;allianz;beruf
@@ -1880,13 +1880,13 @@ entry_id,other_id,tier,evidence
 1896-einwohner-152-027,1907-einwohner-212-044,sicher,vorname+3;allianz;beruf
 1896-einwohner-152-030,1907-einwohner-212-047,wahrscheinlich,vorname+3;beruf
 1896-einwohner-152-044,1907-einwohner-212-066,sicher,vorname+3;allianz;beruf
-1896-einwohner-152-060,1907-einwohner-213-003,möglich,vorname+3
+1896-einwohner-152-060,1907-einwohner-213-003,wahrscheinlich,vorname+3
 1896-einwohner-152-064,1907-einwohner-213-011,sicher,vorname+2;allianz;beruf;strasse;nr
 1896-einwohner-152-065,1907-einwohner-213-013,wahrscheinlich,vorname+3;allianz
 1896-einwohner-152-074,1907-einwohner-213-025,wahrscheinlich,vorname+3;allianz
 1896-einwohner-152-082,1907-einwohner-213-041,sicher,vorname+2;allianz;strasse
 1896-einwohner-152-086,1907-einwohner-213-051,wahrscheinlich,vorname+2;allianz
-1896-einwohner-152-091,1907-einwohner-213-059,möglich,vorname+1;allianz
+1896-einwohner-152-091,1907-einwohner-213-059,wahrscheinlich,vorname+1;allianz
 1896-einwohner-153-014,1907-einwohner-213-078,wahrscheinlich,vorname+3;allianz
 1896-einwohner-153-036,1907-einwohner-214-018,sicher,vorname+3;allianz;beruf
 1896-einwohner-153-040,1907-einwohner-214-030,sicher,vorname+3;beruf;strasse;nr
@@ -1968,11 +1968,11 @@ entry_id,other_id,tier,evidence
 1896-einwohner-158-042,1907-einwohner-220-032,sicher,vorname+3;allianz;beruf;strasse
 1896-einwohner-158-049,1907-einwohner-220-044,sicher,vorname+3;allianz;beruf
 1896-einwohner-158-067,1907-einwohner-220-066,sicher,vorname+2;allianz;beruf
-1896-einwohner-158-069,1907-einwohner-220-070,möglich,vorname+1;allianz
+1896-einwohner-158-069,1907-einwohner-220-070,wahrscheinlich,vorname+1;allianz
 1896-einwohner-158-081,1907-einwohner-220-087,sicher,person geprüft
-1896-einwohner-158-083,1907-einwohner-221-004,möglich,vorname+1;allianz
+1896-einwohner-158-083,1907-einwohner-221-004,wahrscheinlich,vorname+1;allianz
 1896-einwohner-158-089,1907-einwohner-221-014,sicher,vorname+3;beruf;strasse;nr
-1896-einwohner-158-090,1907-einwohner-221-018,möglich,vorname+3
+1896-einwohner-158-090,1907-einwohner-221-018,wahrscheinlich,vorname+3
 1896-einwohner-159-016,1907-einwohner-221-061,sicher,vorname+3;allianz;beruf
 1896-einwohner-159-026,1907-einwohner-221-064,sicher,vorname+3;strasse;nr
 1896-einwohner-159-027,1907-einwohner-221-067,sicher,vorname+3;allianz;strasse;nr
@@ -2031,7 +2031,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-163-020,1907-einwohner-227-003,sicher,vorname+2;allianz;strasse;nr
 1896-einwohner-163-037,1907-einwohner-227-024,sicher,vorname+2;allianz;beruf;strasse;nr
 1896-einwohner-163-042,1907-einwohner-227-029,wahrscheinlich,vorname+3;beruf
-1896-einwohner-163-055,1907-einwohner-227-048,möglich,vorname+3
+1896-einwohner-163-055,1907-einwohner-227-048,wahrscheinlich,vorname+3
 1896-einwohner-163-056,1907-einwohner-227-052,wahrscheinlich,vorname+3;beruf
 1896-einwohner-163-062,1907-einwohner-227-060,wahrscheinlich,vorname+3;allianz
 1896-einwohner-163-064,1907-einwohner-227-062,wahrscheinlich,vorname+2;allianz
@@ -2102,9 +2102,9 @@ entry_id,other_id,tier,evidence
 1896-einwohner-168-068,1907-einwohner-234-051,wahrscheinlich,vorname+3;beruf
 1896-einwohner-168-074,1907-einwohner-234-064,sicher,vorname+3;allianz;beruf;strasse
 1896-einwohner-168-075,1907-einwohner-234-065,sicher,vorname+3;allianz;beruf
-1896-einwohner-168-078,1907-einwohner-234-071,möglich,vorname+3
+1896-einwohner-168-078,1907-einwohner-234-071,wahrscheinlich,vorname+3
 1896-einwohner-168-080,1907-einwohner-234-076,wahrscheinlich,vorname+3;beruf
-1896-einwohner-168-086,1907-einwohner-234-086,möglich,vorname+3
+1896-einwohner-168-086,1907-einwohner-234-086,wahrscheinlich,vorname+3
 1896-einwohner-169-006,1907-einwohner-235-001,wahrscheinlich,vorname+3;allianz
 1896-einwohner-169-008,1907-einwohner-235-002,wahrscheinlich,vorname+3;allianz
 1896-einwohner-169-012,1907-einwohner-235-016,wahrscheinlich,vorname+3;beruf
@@ -2137,7 +2137,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-170-049,1907-einwohner-237-007,sicher,vorname+2;allianz;strasse;nr
 1896-einwohner-170-053,1907-einwohner-237-015,sicher,vorname+3;allianz;beruf
 1896-einwohner-170-058,1907-einwohner-237-022,wahrscheinlich,vorname+3;allianz
-1896-einwohner-170-060,1907-einwohner-237-024,möglich,vorname+1;allianz
+1896-einwohner-170-060,1907-einwohner-237-024,wahrscheinlich,vorname+1;allianz
 1896-einwohner-170-062,1907-einwohner-237-026,sicher,vorname+3;allianz;strasse;nr
 1896-einwohner-170-069,1907-einwohner-237-045,sicher,vorname+3;allianz;beruf
 1896-einwohner-170-073,1907-einwohner-237-058,sicher,vorname+3;allianz;beruf
@@ -2200,7 +2200,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-175-015,1907-einwohner-242-066,sicher,vorname+3;allianz;strasse
 1896-einwohner-175-016,1907-einwohner-242-067,sicher,vorname+3;allianz;strasse
 1896-einwohner-175-017,1907-einwohner-242-068,wahrscheinlich,vorname+3;allianz
-1896-einwohner-175-022,1907-einwohner-242-077,möglich,vorname+3
+1896-einwohner-175-022,1907-einwohner-242-077,wahrscheinlich,vorname+3
 1896-einwohner-175-030,1907-einwohner-242-085,sicher,vorname+3;allianz;beruf
 1896-einwohner-175-053,1907-einwohner-243-016,sicher,vorname+3;beruf;strasse;nr
 1896-einwohner-175-061,1907-einwohner-243-023,wahrscheinlich,vorname+3;allianz
@@ -2208,7 +2208,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-175-065,1907-einwohner-243-029,sicher,vorname+3;allianz;beruf
 1896-einwohner-175-071,1907-einwohner-243-039,wahrscheinlich,vorname+3;allianz
 1896-einwohner-176-008,1907-einwohner-243-087,sicher,vorname+3;allianz;strasse;nr
-1896-einwohner-176-011,1907-einwohner-244-004,möglich,vorname+1;allianz
+1896-einwohner-176-011,1907-einwohner-244-004,wahrscheinlich,vorname+1;allianz
 1896-einwohner-176-018,1907-einwohner-244-008,wahrscheinlich,vorname+3;beruf
 1896-einwohner-176-031,1907-einwohner-244-019,sicher,vorname+3;allianz;strasse
 1896-einwohner-176-033,1907-einwohner-244-020,wahrscheinlich,vorname+2;allianz
@@ -2474,9 +2474,9 @@ entry_id,other_id,tier,evidence
 1896-einwohner-197-005,1907-einwohner-268-075,sicher,vorname+3;beruf;strasse
 1896-einwohner-197-016,1907-einwohner-268-088,sicher,vorname+3;strasse;nr
 1896-einwohner-197-025,1907-einwohner-268-082,sicher,vorname+3;beruf;strasse
-1896-einwohner-197-053,1907-einwohner-269-038,möglich,vorname+3
-1896-einwohner-197-054,1907-einwohner-269-040,möglich,vorname+3
-1896-einwohner-197-055,1907-einwohner-269-043,möglich,vorname+3
+1896-einwohner-197-053,1907-einwohner-269-038,wahrscheinlich,vorname+3
+1896-einwohner-197-054,1907-einwohner-269-040,wahrscheinlich,vorname+3
+1896-einwohner-197-055,1907-einwohner-269-043,wahrscheinlich,vorname+3
 1896-einwohner-197-056,1907-einwohner-269-045,wahrscheinlich,vorname+3;allianz
 1896-einwohner-197-060,1907-einwohner-269-053,sicher,vorname+3;beruf;strasse;nr
 1896-einwohner-197-084,1907-einwohner-270-005,wahrscheinlich,vorname+3;beruf
@@ -2567,7 +2567,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-204-015,1907-einwohner-278-037,sicher,vorname+3;strasse;nr
 1896-einwohner-204-024,1907-einwohner-278-042,sicher,vorname+3;allianz;beruf;strasse
 1896-einwohner-204-025,1907-einwohner-278-045,sicher,vorname+3;allianz;strasse
-1896-einwohner-204-028,1907-einwohner-278-047,möglich,vorname+3
+1896-einwohner-204-028,1907-einwohner-278-047,wahrscheinlich,vorname+3
 1896-einwohner-204-034,1907-einwohner-278-031,wahrscheinlich,vorname+3;beruf
 1896-einwohner-204-039,1907-einwohner-278-026,sicher,person geprüft
 1896-einwohner-204-040,1907-einwohner-278-029,sicher,person geprüft
@@ -2658,10 +2658,10 @@ entry_id,other_id,tier,evidence
 1896-einwohner-213-011,1907-einwohner-289-006,sicher,vorname+3;allianz;beruf;strasse
 1896-einwohner-213-016,1907-einwohner-289-016,wahrscheinlich,vorname+2;allianz
 1896-einwohner-213-036,1907-einwohner-289-028,wahrscheinlich,vorname+3;allianz
-1896-einwohner-213-038,1907-einwohner-289-030,möglich,vorname+1;allianz
+1896-einwohner-213-038,1907-einwohner-289-030,wahrscheinlich,vorname+1;allianz
 1896-einwohner-213-042,1907-einwohner-289-033,wahrscheinlich,vorname+2;beruf
 1896-einwohner-213-052,1907-einwohner-289-043,sicher,vorname+3;allianz;beruf
-1896-einwohner-213-056,1907-einwohner-289-049,möglich,vorname+3
+1896-einwohner-213-056,1907-einwohner-289-049,wahrscheinlich,vorname+3
 1896-einwohner-213-059,1907-einwohner-289-051,wahrscheinlich,vorname+3;beruf
 1896-einwohner-213-060,1907-einwohner-289-053,wahrscheinlich,vorname+3;allianz
 1896-einwohner-213-076,1907-einwohner-289-061,wahrscheinlich,vorname+3;allianz
@@ -2689,7 +2689,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-216-066,1907-einwohner-293-036,wahrscheinlich,vorname+3;allianz
 1896-einwohner-216-067,1907-einwohner-293-037,sicher,vorname+3;allianz;beruf
 1896-einwohner-216-069,1907-einwohner-293-039,wahrscheinlich,vorname+3;allianz
-1896-einwohner-216-076,1907-einwohner-293-044,möglich,vorname+3
+1896-einwohner-216-076,1907-einwohner-293-044,wahrscheinlich,vorname+3
 1896-einwohner-216-082,1907-einwohner-293-045,wahrscheinlich,vorname+3;beruf
 1896-einwohner-217-002,1907-einwohner-293-062,wahrscheinlich,vorname+3;beruf
 1896-einwohner-217-007,1907-einwohner-293-067,wahrscheinlich,vorname+3;allianz
@@ -2699,7 +2699,7 @@ entry_id,other_id,tier,evidence
 1896-einwohner-217-051,1907-einwohner-294-028,wahrscheinlich,vorname+3;allianz
 1896-einwohner-217-052,1907-einwohner-294-030,wahrscheinlich,vorname+3;beruf
 1896-einwohner-217-055,1907-einwohner-294-038,sicher,vorname+3;strasse;nr
-1896-einwohner-217-061,1907-einwohner-294-044,möglich,vorname+1;allianz
+1896-einwohner-217-061,1907-einwohner-294-044,wahrscheinlich,vorname+1;allianz
 1896-einwohner-217-063,1907-einwohner-294-046,sicher,vorname+3;allianz;strasse;nr
 1896-einwohner-217-064,1907-einwohner-294-039,sicher,person geprüft
 1896-einwohner-217-069,1907-einwohner-294-053,wahrscheinlich,vorname+3;allianz
