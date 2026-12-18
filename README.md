@@ -31,7 +31,8 @@ Flagging wie bei Aarau, Basel, Baden und Bern. Karte: `karte.html`.
   vernetzte-schweiz läuft:
   - `telefon.csv` (`scripts/80_telefon.py --vs …`): Einträge mit ☎ → PTT-Telefonbuch (gedruckte Nummer + Name,
     sonst Verknüpfung von Vernetzte Schweiz); Quelle und Commit in `telefon_source.txt`.
-  - `baende.csv` (`scripts/81_baende.py`): dieselbe Person im anderen Band.
+  - `baende.csv` (`scripts/81_baende.py`): dieselbe Person im anderen Band. Seit 18.12.2026 prüft `scripts/baende_netz.py` jeden
+    Verweis (wie in Zürich, braucht numpy): 9360 → 8391; `data/csv/33_paare.csv` ist noch aus den alten Verweisen (Vernetzte Schweiz ist darauf gepinnt).
   - `normdaten.csv` (`scripts/82_normdaten.py --vs …`): geprüfte Personen aus `10_authority_links.csv`, dazu ungeprüfte
     Kandidaten aus HLS/DHS und Wikidata.
   - `geo/` (`scripts/10_geo.py streets`): Strassen nach OpenStreetMap (Nominatim, Cache in `geo/nominatim_cache.json`).
