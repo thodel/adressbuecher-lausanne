@@ -22,7 +22,7 @@ CITIES = [  # (Schlüssel, Name, URL); Städte nach Alphabet, Bestände einer St
     ("basel-frueh", "Basel 1789–1850", "https://thodel.github.io/adressbuecher-basel-frueh/"),
     ("basel", "Basel 1841–1914", "https://thodel.github.io/adressbuecher-basel/"),
     ("bern-frueh", "Bern 1795–1848", "https://thodel.github.io/adressbuecher-bern-frueh/"),
-    ("bern", "Bern 1861–1900", "https://thodel.github.io/adressbuecher-bern/"),
+    ("bern", "Bern 1860–1914", "https://thodel.github.io/adressbuecher-bern/"),
     ("lausanne", "Lausanne 1896–1907", "https://thodel.github.io/adressbuecher-lausanne/"),
     ("zuerich", "Zürich 1859–1945", "https://thodel.github.io/adressbuecher-zuerich/"),
 ]
